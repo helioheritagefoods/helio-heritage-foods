@@ -135,16 +135,19 @@
 
 
 
-    .reviews{padding:56px 0;background:rgba(255,255,255,.9);border-top:1px solid #d6e0e4;border-bottom:1px solid #d6e0e4}
-    .reviews-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}
-    .reviews-copy{max-width:660px}
-    .reviews-copy .section-kicker{margin:0 0 8px}
-    .reviews-copy h2{margin:0 0 8px;font-size:22px;font-weight:700}
-    .reviews-copy p{margin:0;color:#586873}
-    .reviews-link{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:10px 18px;border:1px solid #b64b48;border-radius:3px;color:#b64b48;font-weight:700;text-align:center;white-space:nowrap}
-    .reviews-link:hover{background:#b64b48;color:#fff}
-    @media(max-width:640px){.reviews{padding:42px 0}.reviews-inner{align-items:flex-start;flex-direction:column;gap:18px}.reviews-copy h2{font-size:18px}.reviews-link{white-space:normal}}
-
+    /* Google reviews live inside the contact note, using the panel's open space. */
+    .contact-reviews{position:relative;margin-top:76px;padding-top:25px;border-top:1px solid #ffffff35;max-width:470px}
+    .contact-reviews .section-kicker{color:#e0b66d;margin:0 0 7px;font-size:10px;letter-spacing:.16em}
+    .contact-reviews h3{font-size:21px;line-height:1.35;margin:0 0 9px;max-width:390px}
+    .contact-reviews>p:not(.section-kicker){max-width:390px;margin:0 0 18px;color:#c7b9a9;font-size:13px;line-height:1.7}
+    .contact-reviews .reviews-link{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 14px;border:1px solid #d28a7e;border-radius:2px;color:#f1c3b9;font-size:11px;font-weight:700}
+    .contact-reviews .reviews-link:hover{background:#b64b48;color:#fff}
+    .contact-reviews-doodle{position:absolute;right:0;top:20px;width:76px;height:54px;color:#d28a7e;opacity:.65;pointer-events:none}
+    .contact-reviews-doodle svg{width:100%;height:100%}
+    .contact-reviews-doodle path{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    @media(max-width:900px){.contact-reviews{margin-top:46px}}
+    @media(max-width:640px){.contact-reviews{margin-top:36px;padding-top:20px}.contact-reviews h3{font-size:19px}.contact-reviews-doodle{width:56px;right:0;top:17px;opacity:.45}}
+    
     /* White Japanese notebook: one consistent text scale and ruled-paper canvas. */
     :root{
       --ink:#26313b;--ink-soft:#26313b;--paper:#ffffff;--white:#ffffff;
@@ -274,33 +277,29 @@
       font-family:"Kalam","Noto Sans Devanagari",sans-serif;
     }
 
-    /* Hand-drawn notebook doodles: playful margins, never competing with content. */
-    .doodle{position:absolute;z-index:2;pointer-events:none;user-select:none;color:var(--chilli);opacity:.78}
+    /* Small, loose pen marks stay in the margins and clear of reading areas. */
+    .doodle{position:absolute;z-index:0;pointer-events:none;user-select:none;color:#b64b48;opacity:.38}
     .doodle svg{display:block;width:100%;height:100%;overflow:visible}
-    .doodle path,.doodle circle,.doodle ellipse,.doodle line,.doodle polyline{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-    .doodle-note{font-size:13px;line-height:1.2;letter-spacing:.015em;white-space:nowrap;transform:rotate(-8deg)}
-    .doodle-hero{width:190px;height:190px;right:7%;top:22%;color:#b64b48;transform:rotate(7deg)}
-    .doodle-hero .doodle-note{position:absolute;right:-28px;bottom:-8px;color:#61775d}
-    .doodle-spark{width:68px;height:68px;right:3%;top:24px;color:#b64b48;transform:rotate(9deg)}
+    .doodle path,.doodle circle,.doodle ellipse,.doodle line,.doodle polyline{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .doodle-note{font-size:11px;line-height:1.2;letter-spacing:.01em;white-space:nowrap;font-style:italic;color:#61775d}
+    .doodle-hero{width:118px;height:118px;right:3%;top:8%;color:#b64b48;transform:rotate(5deg);opacity:.32}
+    .doodle-hero .doodle-note{position:absolute;right:-5px;bottom:-5px;transform:rotate(-7deg)}
+    .doodle-spark{width:48px;height:48px;right:3%;top:12px;color:#b64b48;transform:rotate(7deg);opacity:.45}
     .doodle-product-note{position:absolute;right:0;top:-22px;color:#61775d}
-    .doodle-margin{width:94px;height:94px;right:2%;bottom:20px;color:#b64b48;transform:rotate(-8deg)}
-    .doodle-margin .doodle-note{position:absolute;left:-55px;top:4px;color:#61775d}
-    .doodle-trade{width:108px;height:108px;right:8%;top:-18px;color:#b64b48;transform:rotate(8deg)}
-    .hero,.products,.story,.trade,.reviews{position:relative}
-    .products>.wrap,.story>.wrap,.trade>.wrap,.reviews>.wrap{position:relative}
-    .hero-inner{z-index:3}
+    .doodle-margin{width:0;height:0;display:none}
+    .doodle-trade{width:78px;height:78px;right:3%;bottom:8%;top:auto;color:#b64b48;transform:rotate(5deg);opacity:.28}
+    .hero,.products,.story,.trade{position:relative}
+    .hero-inner{z-index:1;position:relative}
+    .products>.wrap,.story>.wrap,.trade>.wrap{position:relative}
     @media(max-width:760px){
-      .doodle-hero{width:105px;height:105px;right:3%;top:5%;opacity:.42}
-      .doodle-hero .doodle-note{font-size:10px;right:-10px}
-      .doodle-spark{width:44px;height:44px;right:0;top:10px}
-      .doodle-product-note{right:0;top:-18px;font-size:11px}
-      .doodle-margin{width:65px;height:65px;right:0;bottom:0;opacity:.55}
-      .doodle-trade{width:72px;height:72px;right:0;top:-8px;opacity:.5}
-      .doodle-margin .doodle-note{font-size:10px;left:-45px}
+      .doodle-hero{width:72px;height:72px;right:2%;top:5%;opacity:.25}
+      .doodle-spark{width:34px;height:34px;right:2%;top:6px}
+      .doodle-product-note{font-size:10px;top:-17px}
+      .doodle-trade{width:52px;height:52px;right:2%;bottom:3%;opacity:.2}
     }
     @media(prefers-reduced-motion:no-preference){
-      .doodle-hero{animation:doodle-float 7s ease-in-out infinite}
-      @keyframes doodle-float{0%,100%{translate:0 0}50%{translate:0 -5px}}
+      .doodle-hero{animation:doodle-float 9s ease-in-out infinite}
+      @keyframes doodle-float{0%,100%{translate:0 0}50%{translate:0 -3px}}
     }
 
   </style>
@@ -363,16 +362,16 @@
         <div class="contact-links"><a href="https://wa.me/919405118424" target="_blank" rel="noopener noreferrer"><span><small>WHATSAPP</small>+91 94051 18424</span><span>↗</span></a><a href="tel:+919405118424"><span><small>PHONE</small>+91 94051 18424</span><span>↗</span></a><a href="mailto:info@helioheritagefoods.in"><span><small>EMAIL</small>info@helioheritagefoods.in</span><span>↗</span></a></div>
         <p class="address">House No. 1405, Gat No. 103/4,<br>At/Post Turambe, Taluka Radhanagari,<br>District Kolhapur, Maharashtra – 416208, India.<br><a href="https://www.google.com/maps/search/?api=1&query=House+No.+1405%2C+Gat+No.+103%2F4%2C+Turambe%2C+Radhanagari%2C+Kolhapur%2C+Maharashtra+416208+India" target="_blank" rel="noopener noreferrer"><strong data-en="VIEW LOCATION ↗" data-mr="पत्ता बघा ↗">VIEW LOCATION ↗</strong></a></p>
       </div>
-      <div class="contact-form-note"><p class="section-kicker" style="color:var(--saffron)" data-en="A QUICK MESSAGE IS ENOUGH" data-mr="एक मेसेज करा, झालं!">A QUICK MESSAGE IS ENOUGH</p><h3 data-en="Tell us what you're looking for." data-mr="काय पाहिजे ते सांगा.">Tell us what you're looking for.</h3><p data-en="Product, pack size, quantity or business requirement — send us a WhatsApp message and we'll take it from there." data-mr="कुठलं उत्पादन, किती ग्रॅमचा पॅक, किती नग किंवा व्यवसायासाठी काय गरज आहे — व्हॉट्सॲपवर कळवा. आम्ही लवकरच तुमच्याशी बोलतो.">Product, pack size, quantity or business requirement — send us a WhatsApp message and we'll take it from there.</p><a class="btn btn-primary" href="https://wa.me/919405118424?text=Hello%20Helio%20Heritage%20Foods%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer"><span data-en="MESSAGE HELIO" data-mr="हेलिओला मेसेज करा">MESSAGE HELIO</span><span>↗</span></a></div>
+      <div class="contact-form-note"><p class="section-kicker" style="color:var(--saffron)" data-en="A QUICK MESSAGE IS ENOUGH" data-mr="एक मेसेज करा, झालं!">A QUICK MESSAGE IS ENOUGH</p><h3 data-en="Tell us what you're looking for." data-mr="काय पाहिजे ते सांगा.">Tell us what you're looking for.</h3><p data-en="Product, pack size, quantity or business requirement — send us a WhatsApp message and we'll take it from there." data-mr="कुठलं उत्पादन, किती ग्रॅमचा पॅक, किती नग किंवा व्यवसायासाठी काय गरज आहे — व्हॉट्सॲपवर कळवा. आम्ही लवकरच तुमच्याशी बोलतो.">Product, pack size, quantity or business requirement — send us a WhatsApp message and we'll take it from there.</p><a class="btn btn-primary" href="https://wa.me/919405118424?text=Hello%20Helio%20Heritage%20Foods%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener noreferrer"><span data-en="MESSAGE HELIO" data-mr="हेलिओला मेसेज करा">MESSAGE HELIO</span><span>↗</span></a>
+        <div class="contact-reviews" id="reviews" aria-labelledby="reviews-title">
+          <div class="contact-reviews-doodle" aria-hidden="true"><svg viewBox="0 0 92 64"><path d="M8 42c7-17 21-28 37-29 15-2 29 5 38 17M13 47c9-15 21-23 34-24 13-1 24 5 31 15"/><path d="M65 8c8 2 14 8 17 15m-1-14 1 14-13-4"/><path d="M18 10l2 4m-9 9 5 1"/></svg></div>
+          <p class="section-kicker" data-en="GOOGLE REVIEWS" data-mr="गुगलवरील अभिप्राय">GOOGLE REVIEWS</p>
+          <h3 id="reviews-title" data-en="Have you tried Helio? Share your experience." data-mr="हेलिओची उत्पादनं वापरलीत? तुमचा अनुभव सांगा.">Have you tried Helio? Share your experience.</h3>
+          <p data-en="Read customer feedback on our Google Business Profile, or leave a review to help others discover us." data-mr="आमच्या Google Business Profile वर ग्राहकांचे अभिप्राय वाचा किंवा तुमचा अनुभव लिहून इतरांनाही आम्हाला शोधायला मदत करा.">Read customer feedback on our Google Business Profile, or leave a review to help others discover us.</p>
+          <a class="reviews-link" href="https://share.google/LFORDeZz5wcxneoJ2" target="_blank" rel="noopener noreferrer" data-en="VIEW GOOGLE REVIEWS ↗" data-mr="गुगलवरील अभिप्राय पाहा ↗">VIEW GOOGLE REVIEWS ↗</a>
+        </div></div>
     </div></section>
-    <section class="reviews" id="reviews" aria-labelledby="reviews-title"><div class="wrap reviews-inner">
-      <div class="reviews-copy">
-        <p class="section-kicker" data-en="GOOGLE REVIEWS" data-mr="गुगलवरील अभिप्राय">GOOGLE REVIEWS</p>
-        <h2 id="reviews-title" data-en="Have you tried Helio? Share your experience." data-mr="हेलिओची उत्पादनं वापरलीत? तुमचा अनुभव सांगा.">Have you tried Helio? Share your experience.</h2>
-        <p data-en="Read customer feedback on our Google Business Profile, or leave a review to help others discover us." data-mr="आमच्या Google Business Profile वर ग्राहकांचे अभिप्राय वाचा किंवा तुमचा अनुभव लिहून इतरांनाही आम्हाला शोधायला मदत करा.">Read customer feedback on our Google Business Profile, or leave a review to help others discover us.</p>
-      </div>
-      <a class="reviews-link" href="https://share.google/LFORDeZz5wcxneoJ2" target="_blank" rel="noopener noreferrer" data-en="VIEW GOOGLE REVIEWS ↗" data-mr="गुगलवरील अभिप्राय पाहा ↗">VIEW GOOGLE REVIEWS ↗</a>
-    </div></section>
+
   </main>
   <footer class="footer"><div class="wrap footer-inner"><strong>HELIO HERITAGE FOODS</strong><span data-en="Authentic taste. Thoughtful choices. · Turambe, Kolhapur" data-mr="अस्सल चव. मनापासून निवड. · तुरंबे, कोल्हापूर">Authentic taste. Thoughtful choices. · Turambe, Kolhapur</span><a href="#home" data-en="BACK TO TOP ↑" data-mr="वर चला ↑">BACK TO TOP ↑</a><span>© <span id="year"></span> Helio Heritage Foods</span></div></footer>
   <script>
