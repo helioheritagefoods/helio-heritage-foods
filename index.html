@@ -273,6 +273,36 @@
     body.lang-mr,body.lang-mr :where(h1,h2,h3,h4,p,a,button,small,strong,span,li,label,input,select,textarea){
       font-family:"Kalam","Noto Sans Devanagari",sans-serif;
     }
+
+    /* Hand-drawn notebook doodles: playful margins, never competing with content. */
+    .doodle{position:absolute;z-index:2;pointer-events:none;user-select:none;color:var(--chilli);opacity:.78}
+    .doodle svg{display:block;width:100%;height:100%;overflow:visible}
+    .doodle path,.doodle circle,.doodle ellipse,.doodle line,.doodle polyline{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    .doodle-note{font-size:13px;line-height:1.2;letter-spacing:.015em;white-space:nowrap;transform:rotate(-8deg)}
+    .doodle-hero{width:190px;height:190px;right:7%;top:22%;color:#b64b48;transform:rotate(7deg)}
+    .doodle-hero .doodle-note{position:absolute;right:-28px;bottom:-8px;color:#61775d}
+    .doodle-spark{width:68px;height:68px;right:3%;top:24px;color:#b64b48;transform:rotate(9deg)}
+    .doodle-product-note{position:absolute;right:0;top:-22px;color:#61775d}
+    .doodle-margin{width:94px;height:94px;right:2%;bottom:20px;color:#b64b48;transform:rotate(-8deg)}
+    .doodle-margin .doodle-note{position:absolute;left:-55px;top:4px;color:#61775d}
+    .doodle-trade{width:108px;height:108px;right:8%;top:-18px;color:#b64b48;transform:rotate(8deg)}
+    .hero,.products,.story,.trade,.reviews{position:relative}
+    .products>.wrap,.story>.wrap,.trade>.wrap,.reviews>.wrap{position:relative}
+    .hero-inner{z-index:3}
+    @media(max-width:760px){
+      .doodle-hero{width:105px;height:105px;right:3%;top:5%;opacity:.42}
+      .doodle-hero .doodle-note{font-size:10px;right:-10px}
+      .doodle-spark{width:44px;height:44px;right:0;top:10px}
+      .doodle-product-note{right:0;top:-18px;font-size:11px}
+      .doodle-margin{width:65px;height:65px;right:0;bottom:0;opacity:.55}
+      .doodle-trade{width:72px;height:72px;right:0;top:-8px;opacity:.5}
+      .doodle-margin .doodle-note{font-size:10px;left:-45px}
+    }
+    @media(prefers-reduced-motion:no-preference){
+      .doodle-hero{animation:doodle-float 7s ease-in-out infinite}
+      @keyframes doodle-float{0%,100%{translate:0 0}50%{translate:0 -5px}}
+    }
+
   </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"LocalBusiness","name":"Helio Heritage Foods","alternateName":"हेलिओ हेरिटेज फूड्स","url":"https://helioheritagefoods.in/","description":"Spices and modern seasonings from Turambe, Radhanagari, Kolhapur, Maharashtra.","telephone":"+919405118424","email":"info@helioheritagefoods.in","address":{"@type":"PostalAddress","streetAddress":"House No. 1405, Gat No. 103/4, Turambe","addressLocality":"Radhanagari","addressRegion":"Maharashtra","postalCode":"416208","addressCountry":"IN"},"areaServed":{"@type":"AdministrativeArea","name":"Kolhapur, Maharashtra"}}
@@ -289,14 +319,22 @@
     </nav>
   </div></header>
   <main id="main">
-    <section class="hero" id="home"><div class="wrap hero-inner">
+    <section class="hero" id="home">
+      <div class="doodle doodle-hero" aria-hidden="true">
+        <svg viewBox="0 0 190 190"><path d="M95 18c-9 22-7 39 5 54 11 15 13 34 2 52-9 15-9 30-1 47M95 18c-8 8-17 12-29 13m29-13c9 9 19 13 31 14M100 72c-21-5-35-17-39-36m41 38c19-9 29-23 31-42M102 122c-20-2-35-11-43-27m44 28c18-8 28-21 31-38M101 158c-16-1-27-8-34-20m35 20c14-7 23-17 26-30"/><path d="M24 83l7 7m-7-7 10-2M151 51l8-6m-8 6 10 5M47 150l-8 8m8-8-1 11"/></svg>
+        <span class="doodle-note" data-en="a pinch of joy" data-mr="चिमूटभर आनंद">a pinch of joy</span>
+      </div>
+      <div class="wrap hero-inner">
       <p class="eyebrow" data-en="ROOTED IN KOLHAPUR · MADE FOR EVERYDAY FLAVOUR" data-mr="कोल्हापूरच्या मातीतलं · रोजच्या जेवणातली चव">ROOTED IN KOLHAPUR · MADE FOR EVERYDAY FLAVOUR</p>
       <h1 data-en="A little more <em>flavour.</em><br>A lot more feeling." data-mr="प्रत्येक घासाला <em>आपली अस्सल चव.</em><br>खाल्ल्यावर पुन्हा आठवण यावी अशी.">A little more <em>flavour.</em><br>A lot more feeling.</h1>
       <p class="hero-copy" data-en="From familiar Indian spices to the seasonings that bring a café favourite to life — discover a thoughtful range from Helio Heritage Foods, Turambe, Kolhapur." data-mr="घरच्या रोजच्या स्वयंपाकातले मसाले असोत किंवा कॅफेतल्या पदार्थांना झकास चव देणारी सीझनिंग्ज — हेलिओ हेरिटेज फूड्सची निवडक उत्पादनं पाहा.">From familiar Indian spices to the seasonings that bring a café favourite to life — discover a thoughtful range from Helio Heritage Foods, Turambe, Kolhapur.</p>
       <div class="actions"><a class="btn btn-primary" href="https://wa.me/919405118424?text=Hello%20Helio%20Heritage%20Foods%2C%20please%20share%20your%20product%20range%20and%20prices." target="_blank" rel="noopener noreferrer"><span data-en="ENQUIRE ON WHATSAPP" data-mr="व्हॉट्सॲपवर बोलूया">ENQUIRE ON WHATSAPP</span><span>↗</span></a><a class="btn btn-outline" href="#products"><span data-en="EXPLORE THE RANGE" data-mr="उत्पादनं पाहा">EXPLORE THE RANGE</span><span>↓</span></a></div>
       <div class="hero-note"><span data-en="A family-run venture" data-mr="कुटुंबानं सुरू केलेला उपक्रम">A family-run venture</span><span data-en="Turambe, Kolhapur, Maharashtra" data-mr="तुरंबे, कोल्हापूर, महाराष्ट्र">Turambe, Kolhapur, Maharashtra</span><span data-en="Retail & wholesale enquiries" data-mr="किरकोळ आणि घाऊक चौकशी">Retail & wholesale enquiries</span></div>
     </div></section>
-    <section class="section products" id="products"><div class="wrap">
+    <section class="section products" id="products">
+      <div class="doodle doodle-spark" aria-hidden="true"><svg viewBox="0 0 68 68"><path d="M34 4c2 18 9 25 27 30-18 3-25 10-27 29C31 44 24 37 6 34 24 31 31 24 34 4Z"/><path d="M10 10l5 5m38 38 5 5M56 10l-5 5M12 55l5-5"/></svg></div>
+      <div class="wrap">
+      <span class="doodle-note doodle-product-note" data-en="picked with care ↗" data-mr="निवड जपूनच ↗">picked with care ↗</span>
       <div class="section-head"><div><p class="section-kicker" data-en="THE HELIO RANGE" data-mr="हेलिओची उत्पादनं">THE HELIO RANGE</p><h2 data-en="Good things, <br>in good measure." data-mr="चवीची निवड, <br>मनापासून.">Good things, <br>in good measure.</h2></div><p data-en="A focused collection of five everyday favourites and modern kitchen essentials. Ask us for current pack sizes, availability and pricing." data-mr="रोजच्या स्वयंपाकासाठी आणि आजच्या आधुनिक किचनसाठी पाच निवडक उत्पादनं. पॅक, उपलब्धता आणि दर काय आहेत, ते जाणून घ्यायला आम्हाला थेट संपर्क करा.">A focused collection of five everyday favourites and modern kitchen essentials. Ask us for current pack sizes, availability and pricing.</p></div>
       <div class="product-list">
         <article class="product"><span class="product-no">01 / POWDER</span><span class="product-symbol" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M8 27c5-1 7-8 13-8 4 0 5 4 9 3 4-1 5-7 10-7M8 27c-2 4 1 8 5 8 4 0 5-4 9-4 4 0 5 4 9 3 4-1 5-5 9-6M17 20l-3-5m14 7 2-7m-6 15 1 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 27c4 1 6 4 5 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span><h3 data-en="Turmeric Powder" data-mr="हळद पावडर">Turmeric Powder</h3><p data-en="A golden everyday essential for dals, curries and home cooking." data-mr="वरण, आमटीपासून रोजच्या भाजीपर्यंत — स्वयंपाकाला छान रंग आणि चव देणारी हळद.">A golden everyday essential for dals, curries and home cooking.</p><p class="mr-name" lang="mr">हळद</p><a class="product-link" href="https://wa.me/919405118424?text=Please%20share%20Turmeric%20Powder%20price%20and%20availability." target="_blank" rel="noopener noreferrer" data-en="ASK ABOUT THIS ↗" data-mr="दर विचारा ↗">ASK ABOUT THIS ↗</a></article>
@@ -308,12 +346,15 @@
       <p class="product-foot" data-en="No online price list at this stage. Message us for current pricing, pack options and availability." data-mr="सध्या वेबसाइटवर दर दिलेले नाहीत. पॅकचे पर्याय, आजचे दर आणि उपलब्धता जाणून घ्यायला आम्हाला मेसेज करा.">No online price list at this stage. Message us for current pricing, pack options and availability.</p>
     </div></section>
     <section class="section story" id="story"><div class="wrap story-grid">
+      <div class="doodle doodle-margin" aria-hidden="true"><svg viewBox="0 0 94 94"><path d="M12 69c14-22 26-34 39-40 9-4 18-2 27 5M20 78c15-19 29-29 42-33 8-2 14-1 20 3"/><path d="M68 24l12 10-16 3M28 20l-7 9 12 1"/></svg><span class="doodle-note" data-en="made with care" data-mr="जपून केलेलं">made with care</span></div>
       <div><p class="section-kicker" data-en="A LOCAL ROOT, A WIDER TABLE" data-mr="आपल्या भागातून, आपल्या सगळ्यांसाठी">A LOCAL ROOT, A WIDER TABLE</p><h2 data-en="Tradition gives us our starting point." data-mr="आपली माती, आपली चव.">Tradition gives us our starting point.</h2></div>
       <div class="story-copy"><p data-en="Helio Heritage Foods is a family-run food venture based in Turambe, in the Kolhapur region of Maharashtra. We bring together the familiar flavours of Indian kitchens and the seasonings finding their way into today's cafés and homes." data-mr="हेलिओ हेरिटेज फूड्स हा कोल्हापूर जिल्ह्यातल्या तुरंबे इथला कुटुंबानं सुरू केलेला खाद्यव्यवसाय आहे. आपल्या घरातल्या ओळखीच्या चवी आणि आजच्या कॅफे-घरांमध्ये वापरली जाणारी नवी सीझनिंग्ज — दोन्ही एकत्र आणायचा आमचा प्रयत्न आहे.">Helio Heritage Foods is a family-run food venture based in Turambe, in the Kolhapur region of Maharashtra. We bring together the familiar flavours of Indian kitchens and the seasonings finding their way into today's cafés and homes.</p><p data-en="Our approach is simple: choose products thoughtfully, communicate clearly, and build trust through consistency. We are growing step by step, with care for the people and kitchens we serve." data-mr="आमचं काम साधं आहे: चांगली उत्पादनं निवडायची, माहिती स्पष्ट द्यायची आणि कामात सातत्य ठेवून विश्वास कमवायचा. तुमच्या गरजा समजून घेत आम्ही हळूहळू, पण नीट पुढं जातोय.">Our approach is simple: choose products thoughtfully, communicate clearly, and build trust through consistency. We are growing step by step, with care for the people and kitchens we serve.</p>
         <div class="principles"><div class="principle"><strong data-en="Thoughtful range" data-mr="निवडक उत्पादनं">Thoughtful range</strong><span data-en="Everyday spices and modern seasonings" data-mr="रोजचे मसाले आणि नवी सीझनिंग्ज">Everyday spices and modern seasonings</span></div><div class="principle"><strong data-en="Clear conversations" data-mr="स्पष्ट बोलणं">Clear conversations</strong><span data-en="Honest details on price and availability" data-mr="दर आणि उपलब्धतेची खरीखुरी माहिती">Honest details on price and availability</span></div><div class="principle"><strong data-en="Growing with care" data-mr="जपून वाढणारा प्रवास">Growing with care</strong><span data-en="A local venture building lasting relationships" data-mr="आपल्या माणसांशी विश्वासाचं नातं">A local venture building lasting relationships</span></div></div>
       </div>
     </div></section>
-    <section class="section trade" id="trade"><div class="wrap trade-grid">
+    <section class="section trade" id="trade">
+      <div class="doodle doodle-trade" aria-hidden="true"><svg viewBox="0 0 108 108"><path d="M14 79c13-22 29-36 48-42 11-4 22-3 33 2M17 88c16-19 31-30 48-35 9-3 17-2 25 1"/><path d="M81 23l14 16-19 4M24 20l5 12 12-4"/></svg></div>
+      <div class="wrap trade-grid">
       <div><p class="section-kicker" style="color:var(--saffron)" data-en="FOR CAFÉS, SHOPS & FOOD BUSINESSES" data-mr="कॅफे, दुकानं आणि खाद्यव्यवसायांसाठी">FOR CAFÉS, SHOPS & FOOD BUSINESSES</p><h2 data-en="Good partnerships are built one order at a time." data-mr="चांगलं काम एका ऑर्डरनं सुरू होतं.">Good partnerships are built one order at a time.</h2><p class="trade-copy" data-en="Looking for seasonings for your menu, spices for your shelves or a dependable local supplier to speak with? Tell us what you use and the quantities you have in mind. We welcome conversations with cafés, restaurants, retailers, caterers and emerging food businesses." data-mr="मेनूसाठी खास सीझनिंग्ज पाहिजेत, दुकानासाठी मसाले हवेत किंवा जवळचा विश्वासू पुरवठादार शोधताय? काय पाहिजे आणि किती प्रमाणात पाहिजे ते आम्हाला सांगा. कॅफे, हॉटेलं, दुकानं, केटरर्स आणि नव्यानं सुरू झालेल्या खाद्यव्यवसायांशी बोलायला आम्हाला नक्की आवडेल.">Looking for seasonings for your menu, spices for your shelves or a dependable local supplier to speak with? Tell us what you use and the quantities you have in mind. We welcome conversations with cafés, restaurants, retailers, caterers and emerging food businesses.</p><div class="trade-types"><span data-en="Cafés" data-mr="कॅफे">Cafés</span><span data-en="Restaurants" data-mr="हॉटेलं">Restaurants</span><span data-en="Retail shops" data-mr="दुकानं">Retail shops</span><span data-en="Caterers" data-mr="केटरर्स">Caterers</span><span data-en="Food startups" data-mr="नवे खाद्यव्यवसाय">Food startups</span></div></div>
       <div class="trade-cta"><p data-en="Share your product list, estimated monthly requirement and delivery location. We’ll discuss current availability and pricing with you directly." data-mr="कुठली उत्पादनं हवीत, महिन्याला किती माल लागेल आणि कुठं पोचवायचा आहे ते आम्हाला कळवा. दर आणि उपलब्धतेबद्दल आपण थेट बोलूया.">Share your product list, estimated monthly requirement and delivery location. We’ll discuss current availability and pricing with you directly.</p><a class="btn btn-primary" href="https://wa.me/919405118424?text=Hello%20Helio%20Heritage%20Foods%2C%20I%20am%20interested%20in%20a%20business%20or%20wholesale%20enquiry." target="_blank" rel="noopener noreferrer"><span data-en="START A BUSINESS ENQUIRY" data-mr="व्यावसायिक चौकशीसाठी मेसेज करा">START A BUSINESS ENQUIRY</span><span>↗</span></a></div>
     </div></section>
