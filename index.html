@@ -132,6 +132,126 @@
       .contact-form-note{padding:23px}
     }
 
+
+    /* White Japanese notebook: one consistent text scale and ruled-paper canvas. */
+    :root{
+      --ink:#26313b;--ink-soft:#26313b;--paper:#ffffff;--white:#ffffff;
+      --muted:#586873;--line:#dce5e9;--saffron:#b64b48;--chilli:#b64b48;--leaf:#526b59;
+      --serif:"Noto Sans","Noto Sans Devanagari",sans-serif;
+      --sans:"Noto Sans","Noto Sans Devanagari",sans-serif;
+      --mr:"Noto Sans Devanagari","Noto Sans",sans-serif;
+    }
+    html{background:#fff;scroll-padding-top:84px}
+    body{
+      color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.85;
+      background-color:#fff;
+      background-image:linear-gradient(90deg,transparent 0 54px,rgba(190,75,75,.22) 54px 55px,transparent 55px),
+        repeating-linear-gradient(to bottom,#fff 0 31px,#dce8ed 31px 32px);
+      background-size:100% 100%,100% 32px;background-attachment:local;
+    }
+    /* Keep every text element on the same readable 16px scale. Weight, not size, creates hierarchy. */
+    body :where(h1,h2,h3,h4,p,a,button,small,strong,span,li,label,input,select,textarea){
+      font-family:var(--sans);font-size:16px;line-height:1.85;
+    }
+    body.lang-mr :where(h1,h2,h3,h4,p,a,button,small,strong,span,li,label,input,select,textarea){
+      font-family:var(--mr);font-size:16px;line-height:1.85;
+    }
+    .wrap{width:min(1080px,calc(100% - 76px))}
+    .topbar{background:rgba(255,255,255,.96);color:var(--ink);border-bottom:1px solid #d6e0e4;backdrop-filter:blur(8px)}
+    .wordmark strong,.wordmark small{font-size:16px;line-height:1.85;letter-spacing:.04em;color:var(--ink)}
+    .mark{border:1px solid var(--chilli);border-radius:3px;color:var(--chilli);font-family:var(--sans);font-size:16px}
+    .navlinks{gap:20px}
+    .navlinks a,.lang,.mobile-menu{color:var(--ink);font-size:16px;border-radius:3px}
+    .lang,.mobile-menu{border:1px solid #cbd8dd;background:#fff;padding:7px 12px}
+    .hero,.products,.story,.trade,.contact,.footer{
+      background:transparent!important;color:var(--ink);border-color:#d6e0e4;
+    }
+    .hero{min-height:0;overflow:hidden;border-bottom:1px solid #d6e0e4}
+    .hero:before,.hero:after{display:none}
+    .hero-inner{max-width:850px;padding:76px 0 82px}
+    .eyebrow,.section-kicker{color:var(--chilli);font-size:16px;letter-spacing:.02em;font-weight:700}
+    .hero h1,.section-head h2,.story h2,.trade h2,.contact h2,.contact-form-note h3{
+      color:var(--ink);font-family:var(--sans);font-size:16px;font-weight:800;line-height:1.85;letter-spacing:0;margin:0;
+    }
+    .hero h1 em{color:var(--chilli);font-style:normal}
+    .hero-copy,.section-head>p,.story-copy p,.trade-copy,.trade-cta p,.contact-intro,.address,
+    .product p,.product-foot,.principle span,.contact-form-note p{
+      color:#4f5f68;font-size:16px;line-height:1.85;
+    }
+    .hero-note{color:#586873;font-size:16px;line-height:1.85}
+    .hero-note span:before{color:var(--chilli)}
+    .btn{min-height:48px;padding:9px 15px;border:1px solid #cbd8dd;border-radius:3px;font-size:16px;line-height:1.85;letter-spacing:0}
+    .btn-primary{background:#b64b48;color:#fff;border-color:#b64b48}
+    .btn-primary:hover{background:#963d3a}
+    .btn-outline{color:var(--ink);border-color:#aebdc3}
+    .btn-outline:hover{color:var(--chilli);border-color:var(--chilli)}
+    .section{padding:64px 0}
+    .section-head{align-items:start;margin-bottom:30px}
+    .section-kicker{margin:0 0 10px}
+    .products{border-top:1px solid #d6e0e4;border-bottom:1px solid #d6e0e4}
+    .product-list{border-color:#d6e0e4}
+    .product{min-height:0;padding-top:22px;padding-bottom:24px;border-color:#d6e0e4}
+    .product-no,.product-link,.product .mr-name{font-size:16px;line-height:1.85}
+    .product-symbol{width:48px;height:48px;margin:16px 0;background:#f7f7f4;border:1px solid #e0e7e9;border-radius:3px;color:var(--chilli)}
+    .product h3{font-size:16px;font-weight:800;line-height:1.85;margin:0 0 5px}
+    .product .mr-name{color:var(--chilli)}
+    .product-link{color:var(--chilli);font-weight:700}
+    .story{border-bottom:1px solid #d6e0e4}
+    .story-grid,.trade-grid,.contact-grid{gap:44px}
+    .principles{border-color:#d6e0e4}
+    .principle{padding-top:14px}
+    .principle strong,.principle span{font-size:16px;line-height:1.85}
+    .trade{border-top:1px solid #d6e0e4;border-bottom:1px solid #d6e0e4}
+    .trade .section-kicker{color:var(--chilli)!important}
+    .trade-copy,.trade-cta p{color:#4f5f68}
+    .trade-types{gap:8px}
+    .trade-types span{border:1px solid #cbd8dd;border-radius:3px;color:var(--ink);font-size:16px;padding:4px 10px}
+    .trade-cta{border-color:#cbd8dd}
+    .contact{border-top:1px solid #d6e0e4}
+    .contact .section-kicker{color:var(--chilli)}
+    .contact-intro,.address{color:#4f5f68}
+    .contact-links a{border-color:#d6e0e4;font-size:16px}
+    .contact-links small{font-size:16px;letter-spacing:0;text-transform:none;font-weight:700}
+    .contact-form-note{background:#fff;border:1px solid #cbd8dd;border-left:3px solid var(--chilli);color:var(--ink);padding:24px}
+    .contact-form-note h3,.contact-form-note p{font-size:16px;line-height:1.85}
+    .footer{border-top:1px solid #d6e0e4;padding:18px 0}
+    .footer-inner,.footer strong,.footer a{font-size:16px;line-height:1.85}
+    .footer strong{color:var(--ink);letter-spacing:0}
+    .footer a{color:var(--chilli)}
+    body.lang-mr{font-family:var(--mr)}
+    @media(max-width:900px){
+      .wrap{width:min(100% - 64px,1080px)}
+      .product-list{grid-template-columns:repeat(2,1fr)}
+      .product:nth-child(2),.product:nth-child(4){border-right:0}
+      .product:nth-child(3){padding-left:0}
+      .product:nth-child(5){border-right:0}
+      .story-grid,.trade-grid,.contact-grid{grid-template-columns:1fr;gap:28px}
+      .trade-cta{border-left:0;border-top:1px solid #cbd8dd;padding:22px 0 0}
+      .section-head{flex-direction:column;gap:10px}
+    }
+    @media(max-width:640px){
+      .wrap{width:calc(100% - 48px)}
+      body{background-image:linear-gradient(90deg,transparent 0 24px,rgba(190,75,75,.20) 24px 25px,transparent 25px),repeating-linear-gradient(to bottom,#fff 0 31px,#dce8ed 31px 32px)}
+      .nav{min-height:68px}
+      .navlinks{background:#fff;border-top:1px solid #d6e0e4}
+      .navlinks a{color:var(--ink);border-bottom:1px solid #e5ebed}
+      .navlinks .lang{color:var(--ink)}
+      .hero-inner{padding:54px 0 60px}
+      .hero h1,.section-head h2,.story h2,.trade h2,.contact h2{font-size:16px;line-height:1.85}
+      .hero-copy,.section-head>p{font-size:16px}
+      .section{padding:48px 0}
+      .product{min-height:0;padding:18px 10px 20px 0}
+      .product:not(:first-child){padding-left:10px}
+      .product:nth-child(odd){padding-left:0}
+      .product:nth-child(5){grid-column:1/-1;border-top:1px solid #d6e0e4;padding-left:0}
+      .product h3,.product p,.product .mr-name{font-size:16px}
+      .principles{grid-template-columns:1fr}
+      .principle{padding:12px 0;border-bottom:1px solid #e0e7e9}
+      .contact-form-note{padding:20px}
+      .footer-inner{align-items:flex-start;flex-direction:column;gap:5px}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
   </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"LocalBusiness","name":"Helio Heritage Foods","alternateName":"हेलिओ हेरिटेज फूड्स","url":"https://helioheritagefoods.in/","description":"Spices and modern seasonings from Turambe, Radhanagari, Kolhapur, Maharashtra.","telephone":"+919405118424","email":"info@helioheritagefoods.in","address":{"@type":"PostalAddress","streetAddress":"House No. 1405, Gat No. 103/4, Turambe","addressLocality":"Radhanagari","addressRegion":"Maharashtra","postalCode":"416208","addressCountry":"IN"},"areaServed":{"@type":"AdministrativeArea","name":"Kolhapur, Maharashtra"}}
