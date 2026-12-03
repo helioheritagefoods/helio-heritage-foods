@@ -495,7 +495,7 @@
     </div></section>
 
   </main>
-  <footer class="footer"><div class="wrap footer-inner"><strong>HELIO HERITAGE FOODS</strong><span data-en="Authentic taste. Thoughtful choices. · Turambe, Kolhapur" data-mr="अस्सल चव. मनापासून निवड. · तुरंबे, कोल्हापूर">Authentic taste. Thoughtful choices. · Turambe, Kolhapur</span><a href="privacy.html" data-en="PRIVACY POLICY" data-mr="गोपनीयता धोरण">PRIVACY POLICY</a><a href="terms.html" data-en="TERMS" data-mr="वापराच्या अटी">TERMS</a><a href="#home" data-en="BACK TO TOP ↑" data-mr="वर जा ↑">BACK TO TOP ↑</a><span>© 2026 Helio Heritage Foods</span></div></footer>
+  <footer class="footer"><div class="wrap footer-inner"><strong>HELIO HERITAGE FOODS</strong><span data-en="Authentic taste. Thoughtful choices. · Turambe, Kolhapur" data-mr="अस्सल चव. मनापासून निवड. · तुरंबे, कोल्हापूर">Authentic taste. Thoughtful choices. · Turambe, Kolhapur</span><a href="privacy.html" data-en="PRIVACY POLICY" data-mr="गोपनीयता धोरण">PRIVACY POLICY</a><a href="terms.html" data-en="TERMS" data-mr="वापराच्या अटी">TERMS</a><a href="#home" data-en="BACK TO TOP ↑" data-mr="वर जा ↑">BACK TO TOP ↑</a><span>© <span id="year">2026</span> Helio Heritage Foods</span></div></footer>
   <script>
     (() => {
       const body = document.body;
@@ -519,7 +519,7 @@
         toggle.textContent = next === 'mr' ? 'English' : 'मराठी';
         toggle.setAttribute('aria-label', next === 'mr' ? 'Switch to English' : 'Switch to Marathi');
         document.querySelectorAll('[data-placeholder-en][data-placeholder-mr]').forEach(el => {
-          el.placeholder = el.dataset[next];
+          el.placeholder = el.dataset[next === 'mr' ? 'placeholderMr' : 'placeholderEn'] || '';
         });
         document.querySelectorAll('[data-aria-en][data-aria-mr]').forEach(el => {
           el.setAttribute('aria-label', el.dataset[next === 'mr' ? 'ariaMr' : 'ariaEn']);
