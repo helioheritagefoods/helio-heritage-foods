@@ -818,6 +818,51 @@ a:hover,.product-link:hover{color:#000000}
   .product-choice-list{grid-template-columns:1fr!important}
 }
 
+
+/* Wider enquiry card: put the introduction above a full-width horizontal form. */
+@media(min-width:901px){
+  .contact-grid{grid-template-columns:minmax(250px,.7fr) minmax(0,1.6fr)!important;gap:36px!important}
+}
+.contact-form-note{
+  display:block!important;
+  width:100%!important;
+  min-width:0!important;
+  padding:24px!important;
+}
+.contact-form-note .enquiry-intro{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)!important;
+  align-items:center!important;
+  gap:18px!important;
+  margin:0 0 16px!important;
+}
+.contact-form-note .enquiry-intro .section-kicker{grid-column:1/-1!important;margin:0!important}
+.contact-form-note .enquiry-intro h3{margin:0!important}
+.contact-form-note .enquiry-intro>p:last-child{margin:0!important}
+.whatsapp-enquiry-form{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  width:100%!important;
+  gap:12px!important;
+  margin:0!important;
+}
+.whatsapp-enquiry-form>label{grid-column:auto!important;min-width:0!important}
+.whatsapp-enquiry-form>.product-picker{grid-column:1/-1!important;width:100%!important}
+.whatsapp-enquiry-form>label:has(textarea){grid-column:1/-1!important}
+.whatsapp-enquiry-form>button{grid-column:1/-1!important;justify-self:start!important}
+.product-choice-list{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+@media(max-width:900px){
+  .contact-form-note .enquiry-intro{grid-template-columns:1fr!important;gap:6px!important}
+  .whatsapp-enquiry-form{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .product-choice-list{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+}
+@media(max-width:520px){
+  .contact-form-note{padding:16px!important}
+  .whatsapp-enquiry-form{grid-template-columns:1fr!important}
+  .whatsapp-enquiry-form>label,.whatsapp-enquiry-form>label:has(textarea){grid-column:1/-1!important}
+  .product-choice-list{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"LocalBusiness","name":"Helio Heritage Foods","alternateName":"हेलिओ हेरिटेज फूड्स","url":"https://helioheritagefoods.in/","description":"Kolhapuri masalas, spices and café seasonings from Turambe, Kolhapur. Retail and wholesale enquiries welcome.","telephone":"+91 94051 18424","email":"info@helioheritagefoods.com","address":{"@type":"PostalAddress","streetAddress":"House No. 1405, Gat No. 103/4, Turambe","addressLocality":"Radhanagari","addressRegion":"Maharashtra","postalCode":"416208","addressCountry":"IN"},"areaServed":{"@type":"AdministrativeArea","name":"Kolhapur, Maharashtra"}}
