@@ -721,6 +721,40 @@ a:hover,.product-link:hover{color:#000000}
   border:1px solid #8A8178!important;
 }
 
+
+/* Compact enquiry form: reduce vertical scrolling while keeping every product selectable. */
+.contact-form-note{
+  padding:clamp(14px,2vw,22px)!important;
+  gap:16px!important;
+}
+.enquiry-intro .section-kicker{margin-bottom:6px!important}
+.enquiry-intro h3{font-size:clamp(19px,1.6vw,23px)!important;line-height:1.2!important;margin-bottom:6px!important}
+.whatsapp-enquiry-form{gap:7px!important}
+.whatsapp-enquiry-form>label{gap:4px!important}
+.whatsapp-enquiry-form input,
+.whatsapp-enquiry-form select{min-height:32px!important;height:32px!important;padding:4px 7px!important;font-size:12px!important}
+.whatsapp-enquiry-form textarea{min-height:54px!important;height:54px!important;padding:7px!important;font-size:12px!important}
+.product-picker{padding:8px!important;margin:0!important}
+.product-picker legend{font-size:12px!important}
+.product-picker .picker-hint{font-size:11px!important;margin:2px 0 6px!important}
+.product-choice-list{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:5px!important}
+.product-choice{padding:5px!important;border-radius:5px!important}
+.product-choice>input[type="checkbox"]{margin:0 4px 0 0!important;vertical-align:middle}
+.product-choice-name{display:inline!important;font-size:10px!important;line-height:1.2!important}
+.product-specs{grid-template-columns:minmax(0,1fr) 54px!important;gap:4px!important;margin-top:4px!important}
+.product-specs .product-weight{grid-column:1!important}
+.product-specs select,.product-specs input{height:28px!important;min-height:28px!important;padding:2px 5px!important;font-size:10px!important}
+.product-specs .product-custom-weight{grid-column:1/-1!important}
+.whatsapp-enquiry-form>button{padding:10px 14px!important;font-size:12px!important}
+@media(max-width:900px){
+  .product-choice-list{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+@media(max-width:640px){
+  .contact-form-note{padding:14px!important}
+  .product-choice-list{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .product-specs{grid-template-columns:minmax(0,1fr) 58px!important}
+}
+
 </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"LocalBusiness","name":"Helio Heritage Foods","alternateName":"हेलिओ हेरिटेज फूड्स","url":"https://helioheritagefoods.in/","description":"Kolhapuri masalas, spices and café seasonings from Turambe, Kolhapur. Retail and wholesale enquiries welcome.","telephone":"+91 94051 18424","email":"info@helioheritagefoods.com","address":{"@type":"PostalAddress","streetAddress":"House No. 1405, Gat No. 103/4, Turambe","addressLocality":"Radhanagari","addressRegion":"Maharashtra","postalCode":"416208","addressCountry":"IN"},"areaServed":{"@type":"AdministrativeArea","name":"Kolhapur, Maharashtra"}}
