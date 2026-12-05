@@ -303,7 +303,7 @@
     }
 
 
-.range-group-heading{margin:48px 0 20px;padding-top:26px;border-top:1px solid #d6e0e4}.range-group-heading h3{margin:0;font-size:16px;font-weight:800}.first-range-group{margin:0 0 18px;padding:0;border:0}.kolhapuri-list{grid-template-columns:repeat(5,minmax(0,1fr))}.kolhapuri-list .product{padding-left:14px;padding-right:14px}.kolhapuri-list .product:nth-child(5){grid-column:auto;border-right:1px solid #d6e0e4}.kolhapuri-list .product:nth-child(10){border-right:0}.pack-sizes{font-weight:700}.price-list-button{margin-top:10px}.testimonial-placeholder{margin-top:32px;padding:20px 22px;border:1px dashed #cbd8dd;background:rgba(255,255,255,.65)}.testimonial-placeholder h3{margin:0 0 5px;font-size:16px}.testimonial-placeholder p:last-child{margin:0;color:#4f5f68}.whatsapp-enquiry-form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.whatsapp-enquiry-form label{display:grid;gap:4px;font-weight:700}.whatsapp-enquiry-form label:nth-last-of-type(1),.whatsapp-enquiry-form label:nth-last-of-type(2){grid-column:1/-1}.whatsapp-enquiry-form input,.whatsapp-enquiry-form select,.whatsapp-enquiry-form textarea{width:100%;min-width:0;padding:10px;border:1px solid #cbd8dd;border-radius:3px;background:#fff;color:var(--ink);font:inherit}.whatsapp-enquiry-form textarea{resize:vertical}.whatsapp-enquiry-form button{grid-column:1/-1;cursor:pointer}.price-list-button{max-width:100%}@media(max-width:900px){.kolhapuri-list{grid-template-columns:repeat(2,minmax(0,1fr))}.kolhapuri-list .product:nth-child(5){border-right:1px solid #d6e0e4}.kolhapuri-list .product:nth-child(even){border-right:0}}@media(max-width:640px){.whatsapp-enquiry-form{grid-template-columns:1fr}.whatsapp-enquiry-form label{grid-column:1/-1}.range-group-heading{margin-top:36px}.testimonial-placeholder{padding:16px}}
+.range-group-heading{margin:48px 0 20px;padding-top:26px;border-top:1px solid #d6e0e4}.range-group-heading h3{margin:0;font-size:16px;font-weight:800}.first-range-group{margin:0 0 18px;padding:0;border:0}.kolhapuri-list{grid-template-columns:repeat(5,minmax(0,1fr))}.kolhapuri-list .product{padding-left:14px;padding-right:14px}.kolhapuri-list .product:nth-child(5){grid-column:auto;border-right:1px solid #d6e0e4}.kolhapuri-list .product:nth-child(10){border-right:0}.pack-sizes{font-weight:700}.price-list-button{margin-top:10px}.whatsapp-enquiry-form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}.whatsapp-enquiry-form label{display:grid;gap:4px;font-weight:700}.whatsapp-enquiry-form label:nth-last-of-type(1),.whatsapp-enquiry-form label:nth-last-of-type(2){grid-column:1/-1}.whatsapp-enquiry-form input,.whatsapp-enquiry-form select,.whatsapp-enquiry-form textarea{width:100%;min-width:0;padding:10px;border:1px solid #cbd8dd;border-radius:3px;background:#fff;color:var(--ink);font:inherit}.whatsapp-enquiry-form textarea{resize:vertical}.whatsapp-enquiry-form button{grid-column:1/-1;cursor:pointer}.price-list-button{max-width:100%}@media(max-width:900px){.kolhapuri-list{grid-template-columns:repeat(2,minmax(0,1fr))}.kolhapuri-list .product:nth-child(5){border-right:1px solid #d6e0e4}.kolhapuri-list .product:nth-child(even){border-right:0}}@media(max-width:640px){.whatsapp-enquiry-form{grid-template-columns:1fr}.whatsapp-enquiry-form label{grid-column:1/-1}.range-group-heading{margin-top:36px}}
   
     /* Warm heritage accents, while preserving the ruled notebook canvas and Kalam voice. */
     :root{--ink:#302923;--ink-soft:#40352d;--paper:#fbf8f1;--white:#fffdf8;--muted:#74685c;--line:#e5dacb;--saffron:#d6a13b;--chilli:#b84d3b;--leaf:#667653}
@@ -440,6 +440,79 @@
     @media(max-width:640px){.wrap{width:calc(100% - 36px)}.nav{min-height:68px}.navlinks{top:68px;background:rgba(250,246,240,.98);backdrop-filter:blur(12px);padding:14px 18px 18px}.navlinks .lang{align-self:flex-start;margin:12px 0 0}.navlinks .nav-enquire{align-self:flex-start;margin-top:10px;padding:0 22px}.hero{min-height:560px}.hero-inner{padding:80px 0 90px}.hero h1{font-size:clamp(43px,12vw,62px)}.hero-copy{font-size:15px}.trust-strip{padding:12px 0}.trust-grid{grid-template-columns:1fr;gap:5px}.trust-grid>div{min-height:38px}.trust-grid strong{font-size:11px}.section{padding:72px 0}.catalog-tools{align-items:stretch;flex-direction:column}.catalog-search{max-width:none}.enquiry-list-trigger{align-self:flex-start}.product-catalog{grid-template-columns:1fr}.product{padding:22px!important}.product h3{font-size:23px}.product-actions{grid-template-columns:1fr 1fr}.filter-pill{min-height:44px;padding:9px 13px}.principles{grid-template-columns:1fr}.trade-grid{gap:34px}.trade-cta{border-left:0;border-top:1px solid #6d5545;padding:28px 0 0}.floating-whatsapp{right:14px;bottom:14px;min-height:50px;padding:0 15px}.enquiry-drawer{padding:22px 18px;gap:16px}.drawer-item{align-items:flex-start;flex-direction:column}.drawer-item-controls{width:100%}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 
+  
+    /* Focused layout tidy-up: consistent width, rhythm, cards, contact and footer. */
+    html{scroll-behavior:smooth;scroll-padding-top:88px}
+    .wrap{width:min(1140px,calc(100% - 48px));max-width:1140px;margin-inline:auto}
+    .section,.contact{padding:88px 0}
+    .section-head{margin-bottom:30px;gap:28px}
+    .section-head>p{max-width:460px}
+    .catalog-note{margin:0 0 24px;color:#786b5e;font-size:12px;line-height:1.7}
+    .catalog-heritage-notes,.range-group-heading{display:none!important}
+    .product-catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;gap:20px;border:0}
+    .product-catalog>.product{height:100%;min-width:0;min-height:250px;padding:24px!important;display:flex;flex-direction:column;align-items:flex-start;gap:0;border:1px solid #e5dacb!important;border-radius:12px;background:#fffdf8;box-shadow:none}
+    .product-catalog>.product:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(48,41,35,.07)}
+    .product-category{margin:0 0 14px;padding:4px 9px;font-size:9px;letter-spacing:.045em}
+    .product-catalog>.product h3{margin:0 0 4px;font-size:20px;line-height:1.35;overflow-wrap:anywhere}
+    .product-catalog>.product .mr-name{margin:0 0 9px;color:#8f4035;font-family:var(--mr);font-size:13px;line-height:1.6}
+    .product-catalog>.product>p:not(.mr-name){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:3.4em;margin:0;color:#6d6258;font-size:12px;line-height:1.7}
+    .product-catalog>.product .product-link{display:inline-flex;align-items:center;min-height:44px;margin-top:auto;padding-top:14px;color:var(--chilli);font-size:10px;font-weight:800;letter-spacing:.06em}
+    .product-catalog>.product .product-link:hover{text-decoration:underline;text-underline-offset:4px}
+    .contact-grid{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);align-items:start;gap:56px}
+    .contact-links{gap:8px;margin-top:24px}
+    .contact-links a{align-items:center;min-height:58px}
+    .contact-form-note{min-width:0;padding:28px}
+    .whatsapp-enquiry-form{gap:12px}
+    .whatsapp-enquiry-form input,.whatsapp-enquiry-form select{height:48px;min-height:48px;padding:0 13px;border:1px solid #d9cdbd;border-radius:6px;background:#fffefa;font:13px/1.4 var(--sans)}
+    .whatsapp-enquiry-form textarea{min-height:88px;padding:11px 13px;border:1px solid #d9cdbd;border-radius:6px;background:#fffefa;font:13px/1.5 var(--sans)}
+    .whatsapp-enquiry-form label{min-width:0}
+    .whatsapp-enquiry-form input:focus,.whatsapp-enquiry-form select:focus,.whatsapp-enquiry-form textarea:focus{outline:2px solid rgba(184,77,59,.22);outline-offset:1px;border-color:var(--chilli)}
+    .footer{padding:28px 0}
+    .footer-business{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.5fr) auto;align-items:center;gap:28px;font-size:12px;line-height:1.65}
+    .footer-identity{display:grid;gap:5px;min-width:0}
+    .footer-identity strong{font-size:15px;letter-spacing:.025em}
+    .footer-identity>span{overflow-wrap:anywhere}
+    .udyam-footer{font-size:11px}
+    .footer-links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:9px 18px;min-width:0}
+    .footer-links a{font-size:11px;color:inherit;white-space:nowrap}
+    .footer-links a:hover,.footer-meta a:hover{color:var(--chilli);text-decoration:underline;text-underline-offset:3px}
+    .footer-meta{display:grid;justify-items:end;gap:5px;white-space:nowrap;text-align:right;font-size:11px}
+    .footer-meta a{color:var(--chilli)}
+    @media(max-width:900px){
+      .wrap{width:min(100% - 40px,1140px)}
+      .product-catalog{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .contact-grid{gap:30px}
+      .footer-business{grid-template-columns:1fr 1fr;gap:18px}
+      .footer-links{grid-column:1/-1;grid-row:2;justify-content:flex-start}
+      .footer-meta{grid-column:2;grid-row:1;align-self:start}
+    }
+    @media(max-width:640px){
+      .wrap{width:calc(100% - 32px)}
+      .section,.contact{padding:64px 0}
+      .section-head{gap:12px;margin-bottom:24px}
+      .product-catalog{grid-template-columns:minmax(0,1fr);gap:12px}
+      .product-catalog>.product{min-height:0;padding:20px!important}
+      .product-catalog>.product h3{font-size:19px}
+      .catalog-note{margin-bottom:18px}
+      .contact-grid{grid-template-columns:minmax(0,1fr);gap:30px}
+      .contact-form-note{padding:20px 16px}
+      .whatsapp-enquiry-form{grid-template-columns:minmax(0,1fr)}
+      .whatsapp-enquiry-form label,.whatsapp-enquiry-form label:nth-last-of-type(1),.whatsapp-enquiry-form label:nth-last-of-type(2){grid-column:1}
+      .whatsapp-enquiry-form input,.whatsapp-enquiry-form select{width:100%;max-width:100%}
+      .footer-business{grid-template-columns:minmax(0,1fr);gap:14px}
+      .footer-links{grid-column:1;grid-row:auto;justify-content:flex-start;gap:10px 16px}
+      .footer-links a{white-space:normal}
+      .footer-meta{grid-column:1;grid-row:auto;justify-items:start;text-align:left}
+    }
+    @media(max-width:414px){
+      .wrap{width:calc(100% - 28px)}
+      .product-catalog>.product{padding:18px!important}
+      .catalog-filters{gap:7px}
+      .filter-pill{padding:8px 11px;font-size:10px}
+      .footer-links{gap:9px 13px}
+      .footer-identity,.footer-meta{overflow-wrap:anywhere}
+    }
+
   </style>
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"LocalBusiness","name":"Helio Heritage Foods","alternateName":"हेलिओ हेरिटेज फूड्स","url":"https://helioheritagefoods.in/","description":"Kolhapuri masalas, spices and café seasonings from Turambe, Kolhapur. Retail and wholesale enquiries welcome.","telephone":"+91 94051 18424","email":"info@helioheritagefoods.com","address":{"@type":"PostalAddress","streetAddress":"House No. 1405, Gat No. 103/4, Turambe","addressLocality":"Radhanagari","addressRegion":"Maharashtra","postalCode":"416208","addressCountry":"IN"},"areaServed":{"@type":"AdministrativeArea","name":"Kolhapur, Maharashtra"}}
@@ -475,6 +548,7 @@
       <div class="wrap">
       <span class="doodle-note doodle-product-note" data-en="picked with care ↗" data-mr="निवड नेहमी जपूनच ↗">picked with care ↗</span>
       <div class="section-head"><div><p class="section-kicker" data-en="THE HELIO RANGE" data-mr="हेलिओची उत्पादनं">THE HELIO RANGE</p><h2 data-en="Good things, <br>in good measure." data-mr="चव निवडतो, <br>मनापासून.">Good things, <br>in good measure.</h2></div><p data-en="A growing collection of everyday spices, café seasonings and familiar Kolhapuri masalas. Ask us for current pack sizes, availability and pricing." data-mr="रोजच्या स्वयंपाकात लागणारे मसाले, कॅफेसाठीची सीझनिंग्ज आणि खास कोल्हापुरी मसाले — हे सगळं एकाच ठिकाणी. पॅक, उपलब्धता आणि दरांसाठी आम्हाला थेट विचारा.">A growing collection of everyday spices, café seasonings and familiar Kolhapuri masalas. Ask us for current pack sizes, availability and pricing.</p></div>
+      <p class="catalog-note" data-en="Pack sizes, current availability and pricing are confirmed on enquiry." data-mr="पॅकचं वजन, सध्याची उपलब्धता आणि दर चौकशी केल्यावर कळवले जातील.">Pack sizes, current availability and pricing are confirmed on enquiry.</p>
       <div class="catalog-toolbar"><div class="catalog-filters" role="group" aria-label="Filter products"><button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true" data-en="All (15)" data-mr="सर्व (१५)">All (15)</button><button type="button" class="filter-pill" data-filter="everyday" aria-pressed="false" data-en="Everyday Powders" data-mr="रोजचे मसाले">Everyday Powders</button><button type="button" class="filter-pill" data-filter="kolhapuri" aria-pressed="false" data-en="Kolhapuri Masalas" data-mr="कोल्हापुरी मसाले">Kolhapuri Masalas</button><button type="button" class="filter-pill" data-filter="cafe" aria-pressed="false" data-en="Café Seasonings" data-mr="कॅफे सीझनिंग्ज">Café Seasonings</button></div><div class="catalog-tools"><label class="catalog-search"><span class="sr-only" data-en="Search the range" data-mr="उत्पादनं शोधा">Search the range</span><input id="product-search" type="search" data-placeholder-en="Search 15 products…" data-placeholder-mr="१५ उत्पादनांमधून शोधा…" placeholder="Search 15 products…" autocomplete="off"></label><button type="button" class="enquiry-list-trigger" id="open-enquiry-list"><span data-en="Enquiry List" data-mr="चौकशी यादी">Enquiry List</span><span class="cart-count" id="cart-count">0</span></button></div></div><p class="catalog-result-count" id="catalog-result-count" aria-live="polite" data-en="Showing all 15 products" data-mr="सर्व १५ उत्पादनं दाखवत आहोत">Showing all 15 products</p>
       <div class="range-group-heading first-range-group"><p class="section-kicker" data-en="EVERYDAY &amp; CAFÉ RANGE" data-mr="रोजचे मसाले आणि कॅफेसाठीची रेंज">EVERYDAY &amp; CAFÉ RANGE</p></div>
       <div class="product-list">
@@ -495,7 +569,7 @@
 <article class="product"><span class="product-no">13 / <span data-en="POWDER" data-mr="पावडर">POWDER</span></span><span class="product-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M13 14c4-5 8 1 4 5s-8 0-4-5Zm15 2c4-5 8 1 4 5s-8 0-4-5ZM17 29c4-5 8 1 4 5s-8 0-4-5Zm14 1c4-5 8 1 4 5s-8 0-4-5Z"/></svg></span><h3 data-en="Cumin Powder" data-mr="जिरे पावडर">Cumin Powder</h3><p data-en="A warm, earthy powder for chaas, raita, curries and snacks." data-mr="ताक, रायता, आमटी किंवा फराळ — सगळ्यांत छान सुगंध आणणारी जिरे पावडर.">A warm, earthy powder for chaas, raita, curries and snacks.</p><p class="mr-name" lang="mr">जिरे पावडर</p></article>
 <article class="product"><span class="product-no">14 / <span data-en="WHOLE SPICE" data-mr="अखंड मसाला">WHOLE SPICE</span></span><span class="product-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="16" r="5"/><circle cx="28" cy="12" r="5"/><circle cx="35" cy="25" r="5"/><circle cx="22" cy="29" r="5"/><circle cx="12" cy="34" r="4"/></svg></span><h3 data-en="Black Pepper" data-mr="काळी मिरी">Black Pepper</h3><p data-en="A sharp, aromatic spice for seasoning, soups and everyday cooking." data-mr="सूप, मसाले आणि रोजच्या पदार्थांना हलकी तिखटसर झणझणीत चव देणारी काळी मिरी.">A sharp, aromatic spice for seasoning, soups and everyday cooking.</p><p class="mr-name" lang="mr">काळी मिरी</p></article>
 <article class="product"><span class="product-no">15 / <span data-en="MASALA" data-mr="मसाला">MASALA</span></span><span class="product-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M8 25h32c-2 11-8 16-16 16S10 36 8 25Z"/><path d="M15 19c2-5 6-7 9-7s7 2 9 7M18 11l-2-4m8 5V5m8 6 2-4"/><path d="M18 31c2 2 4 2 6 0m3 0c2 2 4 2 6 0"/></svg></span><h3 data-en="Misal Masala" data-mr="मिसळ मसाला">Misal Masala</h3><p data-en="A lively blend for preparing a flavourful Maharashtrian misal." data-mr="घरच्या घरी झणझणीत, खमंग महाराष्ट्रीयन मिसळ बनवण्यासाठी.">A lively blend for preparing a flavourful Maharashtrian misal.</p><p class="mr-name" lang="mr">मिसळ मसाला</p></article>
-</div><p class="product-foot pack-sizes" data-en="Available pack sizes: 50g, 100g, 250g, 500g, 1kg and bulk on request." data-mr="पॅक साईज: ५० ग्रॅम, १०० ग्रॅम, २५० ग्रॅम, ५०० ग्रॅम, १ किलो आणि मागणीनुसार मोठे पॅक.">Available pack sizes: 50g, 100g, 250g, 500g, 1kg and bulk on request.</p><p class="product-foot packaging-note" data-en="All spices are packed in food-grade pouches with batch details, packing date, and shelf-life information." data-mr="सर्व मसाले फूड-ग्रेड पाउचमध्ये पॅक केले जातात. प्रत्येक पॅकवर बॅचची माहिती, पॅकिंगची तारीख आणि वापरण्याची मुदत दिलेली असते.">All spices are packed in food-grade pouches with batch details, packing date, and shelf-life information.</p><p class="product-foot" data-en="Message us for current pricing and availability." data-mr="सध्याचे दर आणि उपलब्धता जाणून घ्यायची? आम्हाला मेसेज करा.">Message us for current pricing and availability.</p><a class="btn btn-primary price-list-button" href="https://wa.me/919405118424?text=Hello%20Helio%20Heritage%20Foods%2C%20please%20send%20me%20your%20full%20product%20price%20list%20and%20current%20availability." target="_blank" rel="noopener noreferrer" data-en="GET THE FULL PRICE LIST ON WHATSAPP ↗" data-mr="दरपत्रकासाठी मेसेज करा ↗">GET THE FULL PRICE LIST ON WHATSAPP ↗</a>
+</div>
     </div></section>
     <section class="section story" id="story"><div class="wrap story-grid">
       <div class="doodle doodle-margin" aria-hidden="true"><svg viewBox="0 0 94 94"><path d="M12 69c14-22 26-34 39-40 9-4 18-2 27 5M20 78c15-19 29-29 42-33 8-2 14-1 20 3"/><path d="M68 24l12 10-16 3M28 20l-7 9 12 1"/></svg><span class="doodle-note" data-en="made with care" data-mr="निवड आणि तयारी, दोन्ही जपून">made with care</span></div>
@@ -529,19 +603,23 @@
 
   </main>
   <div class="drawer-backdrop" id="enquiry-backdrop" hidden></div><aside class="enquiry-drawer" id="enquiry-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true"><div class="drawer-head"><div><p class="section-kicker" data-en="YOUR SELECTION" data-mr="तुमची निवड">YOUR SELECTION</p><h2 id="drawer-title" data-en="Enquiry List" data-mr="चौकशी यादी">Enquiry List</h2></div><button type="button" class="drawer-close" id="close-enquiry-list" aria-label="Close enquiry list">×</button></div><div class="drawer-items" id="drawer-items"><p class="drawer-empty" data-en="Your list is empty. Choose a pack size and add products from the range." data-mr="तुमची यादी रिकामी आहे. उत्पादनाचा पॅक निवडून यादीत जोडा.">Your list is empty. Choose a pack size and add products from the range.</p></div><form id="builder-form" class="builder-form"><label><span data-en="Buying for" data-mr="कशासाठी खरेदी">Buying for</span><select name="buyerType" required><option value="Home / Retail" data-en="Home / Retail" data-mr="घरगुती / किरकोळ">Home / Retail</option><option value="Café / Wholesale" data-en="Café / Wholesale" data-mr="कॅफे / घाऊक">Café / Wholesale</option></select></label><label><span data-en="Your name" data-mr="तुमचं नाव">Your name</span><input name="customerName" autocomplete="name" required data-placeholder-en="Name" data-placeholder-mr="नाव" placeholder="Name"></label><label><span data-en="City / PIN code" data-mr="शहर / पिन कोड">City / PIN code</span><input name="location" required data-placeholder-en="City or 6-digit PIN code" data-placeholder-mr="शहर किंवा ६ अंकी पिन कोड" placeholder="City or 6-digit PIN code"></label><button class="btn btn-primary builder-submit" type="submit" data-en="SEND COMPLETE LIST ON WHATSAPP ↗" data-mr="संपूर्ण यादी व्हॉट्सॲपवर पाठवा ↗">SEND COMPLETE LIST ON WHATSAPP ↗</button><p class="builder-privacy" data-en="No payment is collected here. We’ll confirm availability and pricing with you on WhatsApp." data-mr="इथे कोणतंही पेमेंट घेतलं जात नाही. उपलब्धता आणि दर आम्ही व्हॉट्सॲपवर कळवू.">No payment is collected here. We’ll confirm availability and pricing with you on WhatsApp.</p></form></aside><a class="floating-whatsapp" href="https://wa.me/919405118424" target="_blank" rel="noopener noreferrer" aria-label="Chat with Helio Heritage Foods on WhatsApp"><svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.2 11.7a8.2 8.2 0 0 1-12.1 7.2L3 20l1.2-4.8a8.2 8.2 0 1 1 16-3.5Z"/><path d="M8.5 8.1c.3-.5.6-.5.9-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4-.1.6l-.6.7c-.2.2-.2.4-.1.6.6 1.1 1.5 2 2.7 2.5.2.1.4.1.6-.1l.8-.9c.2-.2.4-.2.6-.1l1.7.8c.3.1.4.3.4.5 0 .4-.2 1.1-.6 1.4-.4.4-1 .6-1.6.6-1 0-2.4-.5-4-1.8-1.3-1.1-2.2-2.4-2.5-3.4-.3-.9-.1-1.8.3-2.3Z"/></svg><span data-en="Chat with us" data-mr="आमच्याशी बोला">Chat with us</span></a>
-  <footer class="footer"><div class="wrap footer-inner footer-business">
-    <div class="footer-identity"><strong>Helio Heritage Foods</strong><span data-en="Authentic taste. Thoughtful choices." data-mr="अस्सल चव. मनापासून निवड.">Authentic taste. Thoughtful choices.</span>
-      <address>House No. 1405, Gat No. 103/4, At/Post Turambe, Taluka Radhanagari, District Kolhapur, Maharashtra – 416208, India</address>
+  <footer class="footer"><div class="wrap footer-business">
+    <div class="footer-identity">
+      <strong>Helio Heritage Foods</strong>
+      <span data-en="Rooted in Turambe, Kolhapur" data-mr="तुरंबे, कोल्हापूरच्या मातीशी जोडलेलं">Rooted in Turambe, Kolhapur</span>
       <span class="udyam-footer" data-en="MSME / Udyam Reg. No.: UDYAM-MH-15-0323673" data-mr="एमएसएमई / उद्यम नोंदणी क्र.: UDYAM-MH-15-0323673">MSME / Udyam Reg. No.: UDYAM-MH-15-0323673</span>
-      <span><a href="https://wa.me/919405118424" target="_blank" rel="noopener noreferrer">+91 94051 18424</a> · <a href="mailto:info@helioheritagefoods.com">info@helioheritagefoods.com</a></span>
     </div>
-    <nav class="footer-policies" aria-label="Legal policies">
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="#products" data-en="Our Range" data-mr="आमची उत्पादनं">Our Range</a>
+      <a href="#story" data-en="Our Approach" data-mr="आमची पद्धत">Our Approach</a>
+      <a href="#trade" data-en="For Businesses" data-mr="व्यवसायांसाठी">For Businesses</a>
       <a href="privacy.html" data-en="Privacy Policy" data-mr="गोपनीयता धोरण">Privacy Policy</a>
-      <a href="terms.html" data-en="Terms &amp; Conditions" data-mr="नियम व अटी">Terms &amp; Conditions</a>
-      <a href="shipping-delivery.html" data-en="Shipping &amp; Delivery Policy" data-mr="शिपिंग आणि डिलिव्हरी धोरण">Shipping &amp; Delivery Policy</a>
-      <a href="refund-cancellation.html" data-en="Refund &amp; Cancellation Policy" data-mr="परतावा आणि ऑर्डर रद्द करण्याचे धोरण">Refund &amp; Cancellation Policy</a>
+      <a href="terms.html" data-en="Terms" data-mr="नियम व अटी">Terms</a>
     </nav>
-    <div class="footer-meta"><a href="#home" data-en="BACK TO TOP ↑" data-mr="वर जा ↑">BACK TO TOP ↑</a><span>© <span id="year">2026</span> Helio Heritage Foods</span></div>
+    <div class="footer-meta">
+      <a href="#home" data-en="Back to Top ↑" data-mr="वर जा ↑">Back to Top ↑</a>
+      <span>© 2026 Helio Heritage Foods</span>
+    </div>
   </div></footer>
   <script>
     (() => {
@@ -560,6 +638,7 @@
         body.classList.toggle('lang-mr', next === 'mr');
         document.documentElement.lang = next === 'mr' ? 'mr' : 'en';
         document.querySelectorAll('[data-en][data-mr]').forEach(el => {
+          if (el.matches('.product h3')) return;
           const value = el.dataset[next];
           if (value !== undefined) el.innerHTML = value;
         });
@@ -675,10 +754,8 @@
       const catalog=productLists[0];catalog.classList.add('product-catalog');
       productCards.forEach(card=>catalog.appendChild(card));
       productLists.slice(1).forEach(list=>list.remove());
-      const legacyHeadings=[...productSection.querySelectorAll('.range-group-heading')];
-      const headingWrap=document.createElement('div');headingWrap.className='catalog-heritage-notes';
-      legacyHeadings.forEach(el=>headingWrap.appendChild(el));
-      productSection.querySelector('.catalog-toolbar').insertAdjacentElement('beforebegin',headingWrap);
+      productSection.querySelectorAll('.range-group-heading').forEach(el=>el.remove());
+      productSection.querySelectorAll('.testimonial-placeholder').forEach(el=>el.remove());
       const categories={
         'Turmeric Powder':'everyday','Garam Masala':'everyday','Coriander Powder':'everyday','Cumin Powder':'everyday','Black Pepper':'everyday',
         'Red Chilli Flakes':'cafe','Peri Peri Masala':'cafe','Oregano':'cafe',
@@ -689,20 +766,44 @@
       const cart=[];let activeFilter='all',activeSearch='';
       function cardName(card,locale){const h=card.querySelector('h3');return h?(h.dataset[locale]||h.textContent.trim()):'';}
       productCards.forEach(card=>{
-        const name=cardName(card,'en'),category=categories[name]||'everyday';card.dataset.category=category;card.dataset.productName=name;
-        const badge=document.createElement('span');badge.className='product-category';badge.dataset.en=categoryNames[category].en;badge.dataset.mr=categoryNames[category].mr;badge.textContent=badge.dataset.en;
-        const no=card.querySelector('.product-no');if(no)no.insertAdjacentElement('afterend',badge);
-        const picker=document.createElement('div');picker.className='product-pack-picker';
-        const label=document.createElement('span');label.className='pack-label';label.dataset.en='Choose a pack';label.dataset.mr='पॅक निवडा';label.textContent=label.dataset.en;
-        const options=document.createElement('div');options.className='pack-options';card.dataset.selectedPack='100 g';
-        sizes.forEach((size,i)=>{const b=document.createElement('button');b.type='button';b.className='pack-pill'+(size==='100 g'?' is-selected':'');b.dataset.en=size==='Bulk'?'Bulk':size.replace(' ','');b.dataset.mr=mrSizes[i];b.textContent=b.dataset.en;b.setAttribute('aria-pressed',String(size==='100 g'));b.addEventListener('click',()=>{options.querySelectorAll('button').forEach(x=>{x.classList.remove('is-selected');x.setAttribute('aria-pressed','false');});b.classList.add('is-selected');b.setAttribute('aria-pressed','true');card.dataset.selectedPack=size;});options.appendChild(b);});
-        picker.append(label,options);
-        const actions=document.createElement('div');actions.className='product-actions';
-        const enquire=document.createElement('button');enquire.type='button';enquire.className='product-enquire';enquire.dataset.en='Enquire on WhatsApp ↗';enquire.dataset.mr='व्हॉट्सॲपवर चौकशी करा ↗';enquire.textContent=enquire.dataset.en;
-        enquire.addEventListener('click',()=>{const pack=card.dataset.selectedPack;const product=cardName(card,language);const msg=language==='mr'?'नमस्कार हेलिओ हेरिटेज फूड्स! मला '+product+' — '+(pack==='Bulk'?'मोठा पॅक':pack)+' याबद्दल चौकशी करायची आहे.':'Hello Helio Heritage Foods, I would like to enquire about '+product+' — '+pack+'.';window.open('https://wa.me/919405118424?text='+encodeURIComponent(msg),'_blank','noopener,noreferrer');});
-        const add=document.createElement('button');add.type='button';add.className='product-add';add.dataset.en='Add to enquiry list +';add.dataset.mr='चौकशी यादीत जोडा +';add.textContent=add.dataset.en;add.addEventListener('click',()=>addToCart(name,card.dataset.selectedPack));
-        actions.append(enquire,add);card.append(picker,actions);
-        card.dataset.search=(card.textContent+' '+(card.querySelector('h3').dataset.mr||'')).toLocaleLowerCase();
+        const name=cardName(card,'en'),category=categories[name]||'everyday';
+        card.dataset.category=category;
+        card.dataset.productName=name;
+        card.querySelectorAll('.product-no,.product-symbol,.product-tagline,.product-detail,.mr-name').forEach(el=>el.remove());
+
+        const badge=document.createElement('span');
+        badge.className='product-category';
+        badge.dataset.en=categoryNames[category].en;
+        badge.dataset.mr=categoryNames[category].mr;
+        badge.textContent=badge.dataset.en;
+
+        const heading=card.querySelector('h3');
+        const description=[...card.querySelectorAll('p')].find(p=>!p.classList.length);
+        const marathi=document.createElement('p');
+        marathi.className='mr-name';
+        marathi.lang='mr';
+        marathi.textContent=heading.dataset.mr||'';
+
+        const enquire=document.createElement('a');
+        enquire.className='product-link';
+        enquire.target='_blank';
+        enquire.rel='noopener noreferrer';
+        enquire.dataset.en='ASK ABOUT THIS ↗';
+        enquire.dataset.mr='या उत्पादनाबद्दल विचारा ↗';
+        enquire.textContent=enquire.dataset.en;
+        enquire.href='https://wa.me/919405118424';
+        enquire.addEventListener('click',()=>{
+          const product=language==='mr'?(heading.dataset.mr||name):name;
+          const msg=language==='mr'
+            ? 'नमस्कार हेलिओ हेरिटेज फूड्स! मला '+product+' बद्दल अधिक माहिती आणि दर जाणून घ्यायचे आहेत.'
+            : 'Hello Helio Heritage Foods, please share details and pricing for '+name+'.';
+          enquire.href='https://wa.me/919405118424?text='+encodeURIComponent(msg);
+        });
+
+        card.replaceChildren(badge,heading,marathi);
+        if(description)card.appendChild(description);
+        card.appendChild(enquire);
+        card.dataset.search=(card.textContent+' '+(heading.dataset.mr||'')).toLocaleLowerCase();
       });
       function applyFilters(){let shown=0;productCards.forEach(card=>{const visible=(activeFilter==='all'||card.dataset.category===activeFilter)&&(!activeSearch||card.dataset.search.includes(activeSearch));card.hidden=!visible;if(visible)shown++;});const count=document.getElementById('catalog-result-count');count.dataset.en=shown?'Showing '+shown+' of 15 products':'No matching products found';count.dataset.mr=shown?shown+' उत्पादनं दाखवत आहोत':'जुळणारी उत्पादनं सापडली नाहीत';count.textContent=language==='mr'?count.dataset.mr:count.dataset.en;}
       document.querySelectorAll('.filter-pill').forEach(b=>b.addEventListener('click',()=>{activeFilter=b.dataset.filter;document.querySelectorAll('.filter-pill').forEach(x=>{const on=x===b;x.classList.toggle('is-active',on);x.setAttribute('aria-pressed',String(on));});applyFilters();}));
