@@ -1161,7 +1161,8 @@ a:hover,.product-link:hover{color:#000000}
           enquire.href='https://wa.me/919405118424?text='+encodeURIComponent(msg);
         });
 
-        card.replaceChildren(badge,heading,marathi);
+        const productVisuals=[...card.querySelectorAll(':scope > .product-photo, :scope > .chilli-variety-strip')];
+        card.replaceChildren(...productVisuals,badge,heading,marathi);
         if(description)card.appendChild(description);
         card.appendChild(enquire);
         card.dataset.search=(card.textContent+' '+(heading.dataset.mr||'')).toLocaleLowerCase();
