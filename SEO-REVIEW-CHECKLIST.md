@@ -16,7 +16,7 @@ Status: review only. Do not merge or deploy until the owner approves.
 
 ## Sitemap audit
 
-All 25 URLs currently listed in `sitemap.xml` were checked against repository files on the review branch's base revision; every listed target exists, including the homepage, blog index, product/wholesale pages, 19? article pages and policy pages. No sitemap URL was removed or added because no broken target was found.
+All 25 URLs currently listed in `sitemap.xml` were checked against repository files on the review branch's base revision; every listed target exists, including the homepage, blog index, product and wholesale pages, 17 article pages and policy pages. No sitemap URL was removed or added because no broken target was found.
 
 ## Image optimisation — remaining manual step
 
