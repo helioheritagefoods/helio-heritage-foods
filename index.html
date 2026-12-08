@@ -103,11 +103,13 @@
   <script type="application/ld+json">
   {
     "@context":"https://schema.org",
-    "@type":"FoodEstablishment",
+    "@type":"Organization",
     "name":"Helio Heritage Foods",
     "url":"https://helioheritagefoods.in/",
     "email":"info@helioheritagefoods.com",
+    "description":"Turmeric powder business based in Turambe, Kolhapur, Maharashtra.",
     "telephone":"+91 94051 18424",
+    "contactPoint":{"@type":"ContactPoint","telephone":"+91 94051 18424","email":"info@helioheritagefoods.com","contactType":"customer enquiries","areaServed":"IN","availableLanguage":["English","Marathi"]},
     "address":{
       "@type":"PostalAddress",
       "streetAddress":"House No. 1405, Gat No. 103/4, At/Post Turambe, Taluka Radhanagari",
@@ -159,7 +161,7 @@
             <div class="fact"><strong data-en="Product" data-mr="उत्पादन">Product</strong><span data-en="Turmeric Powder" data-mr="हळद पावडर">Turmeric Powder</span></div>
             <div class="fact"><strong data-en="Sourcing" data-mr="मिळवण्याची पद्धत">Sourcing</strong><span data-en="Naturally grown / carefully sourced" data-mr="नैसर्गिक पद्धतीने पिकवलेली / काळजीपूर्वक निवडलेली">Naturally grown / carefully sourced</span></div>
             <div class="fact"><strong data-en="From" data-mr="ठिकाण">From</strong><span data-en="Turambe, Kolhapur, Maharashtra" data-mr="तुरंबे, कोल्हापूर, महाराष्ट्र">Turambe, Kolhapur, Maharashtra</span></div>
-            <div class="fact"><strong data-en="Enquiries" data-mr="चौकशी">Enquiries</strong><span data-en="Retail and bulk quantities" data-mr="किरकोळ आणि घाऊक प्रमाणात">Retail and bulk quantities</span></div>
+            <div class="fact"><strong data-en="Retail pack" data-mr="किरकोळ पॅक">Retail pack</strong><span data-en="18 g pouch · MRP ₹10" data-mr="१८ ग्रॅम पाकीट · कमाल किरकोळ किंमत ₹१०">18 g pouch · MRP ₹10</span></div>
           </div>
           <div class="note" data-en="A clear note on certification: our turmeric is not certified organic. We do not claim organic certification." data-mr="प्रमाणपत्राबद्दल स्पष्ट माहिती: आमच्या हळदीला सेंद्रिय शेतीचं प्रमाणपत्र नाही. आम्ही प्रमाणित सेंद्रिय असल्याचा दावा करत नाही.">A clear note on certification: our turmeric is not certified organic. We do not claim organic certification.</div>
           <a class="btn btn-primary" href="https://wa.me/919405118424?text=Hello%20Helio%20Heritage%20Foods%2C%20please%20share%20the%20details%20and%20current%20pack%20sizes%20for%20your%20turmeric%20powder." target="_blank" rel="noopener noreferrer" data-en="ASK ABOUT TURMERIC" data-mr="हळदीबद्दल विचारा">ASK ABOUT TURMERIC</a>
@@ -210,12 +212,12 @@
           <h3 data-en="Send a turmeric enquiry" data-mr="हळदीसाठी चौकशी पाठवा">Send a turmeric enquiry</h3>
           <p data-en="Fill in your details. WhatsApp will open with your message ready for you to review and send." data-mr="तुमची माहिती भरा. मेसेज व्हॉट्सॲपमध्ये उघडेल. तपासून पाठवा.">Fill in your details. WhatsApp will open with your message ready for you to review and send.</p>
           <form id="enquiry-form">
-            <label><span data-en="Your name" data-mr="तुमचं नाव">Your name</span><input name="name" required autocomplete="name" placeholder="Your name"></label>
-            <label><span data-en="Phone number" data-mr="मोबाईल नंबर">Phone number</span><input name="phone" type="tel" required autocomplete="tel" pattern="[0-9+() .-]{8,18}" placeholder="Your phone number"></label>
-            <label><span data-en="You are enquiring as" data-mr="तुम्ही कोणासाठी चौकशी करत आहात?">You are enquiring as</span><select name="buyer"><option value="Home / retail customer">Home / retail customer</option><option value="Grocery shop / mart">Grocery shop / mart</option><option value="Hotel / food business">Hotel / food business</option><option value="Wholesaler / bulk buyer">Wholesaler / bulk buyer</option></select></label>
-            <label><span data-en="Pack size / quantity required" data-mr="हवं असलेलं पॅकचं वजन / प्रमाण">Pack size / quantity required</span><input name="quantity" required placeholder="e.g. 18 g packs, 100 packs / 5 kg"></label>
-            <label><span data-en="City / delivery location" data-mr="शहर / डिलिव्हरीचा पत्ता">City / delivery location</span><input name="location" required placeholder="City or PIN code"></label>
-            <label><span data-en="Message (optional)" data-mr="अधिक माहिती (ऐच्छिक)">Message (optional)</span><textarea name="message" placeholder="Anything else we should know?"></textarea></label>
+            <label><span data-en="Your name" data-mr="तुमचं नाव">Your name</span><input name="name" required autocomplete="name" placeholder="Your name" data-placeholder-en="Your name" data-placeholder-mr="तुमचं नाव"></label>
+            <label><span data-en="Phone number" data-mr="मोबाईल नंबर">Phone number</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9+() .-]{8,18}" placeholder="Your phone number" data-placeholder-en="Your phone number" data-placeholder-mr="तुमचा मोबाईल नंबर"></label>
+            <label><span data-en="You are enquiring as" data-mr="तुम्ही कोणासाठी चौकशी करत आहात?">You are enquiring as</span><select name="buyer" required><option value="home" data-en="Home / retail customer" data-mr="घरगुती / किरकोळ ग्राहक">Home / retail customer</option><option value="shop" data-en="Grocery shop / mart" data-mr="किराणा दुकान / मार्ट">Grocery shop / mart</option><option value="food-business" data-en="Hotel / food business" data-mr="हॉटेल / खाद्यव्यवसाय">Hotel / food business</option><option value="bulk" data-en="Wholesaler / bulk buyer" data-mr="घाऊक / मोठ्या प्रमाणात खरेदीदार">Wholesaler / bulk buyer</option></select></label>
+            <label><span data-en="Pack size / quantity required" data-mr="हवं असलेलं पॅकचं वजन / प्रमाण">Pack size / quantity required</span><input name="quantity" required placeholder="e.g. 18 g packs, 100 packs / 5 kg" data-placeholder-en="e.g. 18 g packs, 100 packs / 5 kg" data-placeholder-mr="उदा. १८ ग्रॅमची १०० पाकिटं / ५ किलो"></label>
+            <label><span data-en="City / delivery location" data-mr="शहर / डिलिव्हरीचा पत्ता">City / delivery location</span><input name="location" required placeholder="City or PIN code" data-placeholder-en="City or PIN code" data-placeholder-mr="शहर किंवा पिन कोड"></label>
+            <label><span data-en="Message (optional)" data-mr="अधिक माहिती (ऐच्छिक)">Message (optional)</span><textarea name="message" placeholder="Anything else we should know?" data-placeholder-en="Anything else we should know?" data-placeholder-mr="आणखी काही सांगायचं आहे का?"></textarea></label>
             <button class="btn btn-primary" type="submit" data-en="CONTINUE TO WHATSAPP ↗" data-mr="व्हॉट्सॲपवर चौकशी पाठवा ↗">CONTINUE TO WHATSAPP ↗</button>
             <p class="fineprint" data-en="Your message opens in WhatsApp. Please review it and press send." data-mr="तुमचा मेसेज व्हॉट्सॲपमध्ये उघडेल. तपासून पाठवा.">Your message opens in WhatsApp. Please review it and press send.</p>
           </form>
@@ -241,6 +243,7 @@
         body.classList.toggle('lang-mr',next==='mr');
         document.documentElement.lang=next==='mr'?'mr':'en';
         document.querySelectorAll('[data-en][data-mr]').forEach(el=>{const value=el.dataset[next];if(value!==undefined)el.innerHTML=value});
+        document.querySelectorAll('[data-placeholder-en][data-placeholder-mr]').forEach(el=>{el.placeholder=el.dataset[next==='en'?'placeholderEn':'placeholderMr']});
         toggle.textContent=next==='mr'?'English':'मराठी';
         toggle.setAttribute('aria-label',next==='mr'?'Switch to English':'Switch to Marathi');
         menu.setAttribute('aria-label',next==='mr'?'मेन्यू उघडा':'Open navigation');
@@ -250,9 +253,9 @@
         const open=menu.getAttribute('aria-expanded')!=='true';
         menu.setAttribute('aria-expanded',String(open));
         nav.classList.toggle('open',open);
-        menu.textContent=open?(language==='mr'?'बंद करा':'CLOSE'):'MENU';
+        menu.textContent=open?(language==='mr'?'बंद करा':'CLOSE'):(language==='mr'?'मेन्यू':'MENU');
       });
-      nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='MENU'}));
+      nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent=language==='mr'?'मेन्यू':'MENU'}));
       document.getElementById('enquiry-form').addEventListener('submit',event=>{
         event.preventDefault();
         const form=event.currentTarget;
@@ -262,7 +265,7 @@
         const lines=[
           (mr?'नाव: ':'Name: ')+data.get('name'),
           (mr?'फोन: ':'Phone: ')+data.get('phone'),
-          (mr?'चौकशीचा प्रकार: ':'Enquiry type: ')+data.get('buyer'),
+          (mr?'चौकशीचा प्रकार: ':'Enquiry type: ')+({home:mr?'घरगुती / किरकोळ ग्राहक':'Home / retail customer',shop:mr?'किराणा दुकान / मार्ट':'Grocery shop / mart','food-business':mr?'हॉटेल / खाद्यव्यवसाय':'Hotel / food business',bulk:mr?'घाऊक / मोठ्या प्रमाणात खरेदीदार':'Wholesaler / bulk buyer'}[data.get('buyer')]),
           (mr?'हळदीचं पॅकचं वजन / प्रमाण: ':'Turmeric pack size / quantity: ')+data.get('quantity'),
           (mr?'शहर / पत्ता: ':'City / location: ')+data.get('location'),
           (mr?'अधिक माहिती: ':'Message: ')+(data.get('message')||'—')
