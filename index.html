@@ -266,13 +266,13 @@
         const mr=language==='mr';
         const lines=[
           (mr?'नाव: ':'Name: ')+data.get('name'),
-          (mr?'फोन: ':'Phone: ')+data.get('phone'),
-          (mr?'चौकशीचा प्रकार: ':'Enquiry type: ')+({home:mr?'घरगुती / किरकोळ ग्राहक':'Home / retail customer',shop:mr?'किराणा दुकान / मार्ट':'Grocery shop / mart','food-business':mr?'हॉटेल / खाद्यव्यवसाय':'Hotel / food business',bulk:mr?'घाऊक / मोठ्या प्रमाणात खरेदीदार':'Wholesaler / bulk buyer'}[data.get('buyer')]),
-          (mr?'हळदीचं पॅकचं वजन / प्रमाण: ':'Turmeric pack size / quantity: ')+data.get('quantity'),
+          (mr?'मोबाईल क्रमांक: ':'Phone: ')+data.get('phone'),
+          (mr?'खरेदीचा प्रकार: ':'Enquiry type: ')+({home:mr?'घरगुती / किरकोळ ग्राहक':'Home / retail customer',shop:mr?'किराणा दुकान / मार्ट':'Grocery shop / mart','food-business':mr?'हॉटेल / खाद्यव्यवसाय':'Hotel / food business',bulk:mr?'घाऊक / मोठ्या प्रमाणात खरेदीदार':'Wholesaler / bulk buyer'}[data.get('buyer')]),
+          (mr?'हवी असलेली पाकिटं / प्रमाण: ':'Turmeric pack size / quantity: ')+data.get('quantity'),
           (mr?'शहर / पत्ता: ':'City / location: ')+data.get('location'),
           (mr?'अधिक माहिती: ':'Message: ')+(data.get('message')||'—')
         ];
-        const intro=mr?'नमस्कार हेलिओ हेरिटेज फूड्स! मला तुमच्या हळदीबद्दल चौकशी करायची आहे.':'Hello Helio Heritage Foods, I would like to enquire about your turmeric powder.';
+        const intro=mr?'नमस्कार! मला तुमच्या हळदीचे दर आणि उपलब्धता जाणून घ्यायची आहे.':'Hello Helio Heritage Foods, I would like to enquire about your turmeric powder.';
         window.open('https://wa.me/919405118424?text='+encodeURIComponent(intro+'\n\n'+lines.join('\n')),'_blank','noopener,noreferrer');
       });
       document.getElementById('year').textContent=new Date().getFullYear();
