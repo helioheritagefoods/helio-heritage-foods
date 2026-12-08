@@ -1,14 +1,13 @@
-# Image credits
+# Image credits and ownership notes
 
-Product and editorial photographs are included locally so the site can display them without fetching images at runtime. The stock photographs below are used under the Unsplash License; the brand logo was provided by the business owner.
+Images are stored locally in the repository so the site does not need to fetch them from an image provider at runtime.
 
-- `logo.png` — provided by HELIO HERITAGE FOODS.
-- `spice-market.jpg` — Unsplash photo `photo-1636924271402-d639875aa2bb`.
-- `spice-detail.jpg` — Unsplash photo `photo-1596040033229-a9821ebd058d`.
-- `turmeric.jpg` — iKshana Productions, [Turmeric root, slices, and powder on wood](https://unsplash.com/photos/turmeric-root-slices-and-powder-on-wood-rbPMN9UMtkg).
-- `red-chilli.jpg` — Towfiqu barbhuiya, [Red chili on clear glass bowl](https://unsplash.com/photos/red-chili-on-clear-glass-bowl-ul3G99O5oIA).
-- `coriander.jpg` — Sonika Agarwal, [Three spoons filled with different types of spices](https://unsplash.com/photos/three-spoons-filled-with-different-types-of-spices-eFwOKxmByEc).
-- `cumin.jpg` — Pradeep Javedar, [Black and brown plant stem](https://unsplash.com/photos/black-and-brown-plant-stem-Eg8MdIZUDcQ).
-- `kolhapuri-spice-blend.jpg` — VD Photography, [A plate with spices and nuts on it](https://unsplash.com/photos/a-plate-with-spices-and-nuts-on-it-1VTEK-sA8w8).
+- `logo.png` and `helio-logo.jpg` — brand artwork supplied for Helio Heritage Foods.
+- `turmeric.jpg` — iKshana Productions, [Turmeric root, slices, and powder on wood](https://unsplash.com/photos/turmeric-root-slices-and-powder-on-wood-rbPMN9UMtkg), used under the Unsplash License.
+- `turmeric-powder.jpg` — turmeric product image used on the homepage. Original source/ownership should be confirmed by the business owner before publication.
+- `turmeric-roots.jpg` — turmeric roots image used on the product section. Original source/ownership should be confirmed by the business owner before publication.
+- `turambe-farmland.jpg` — local farmland image used in the story section. Original source/ownership should be confirmed by the business owner before publication.
 
-See the [Unsplash License](https://unsplash.com/license) for stock-photo use terms.
+Older spice-product photographs remain in the repository for historical asset retention but are not used to promote products on the turmeric-only website. Do not reintroduce them without an explicit business decision.
+
+See the [Unsplash License](https://unsplash.com/license) for the stock image listed above.
