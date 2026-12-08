@@ -1,0 +1,109 @@
+/* Helio Heritage Foods — warm heritage palette and readable bilingual typography */
+:root {
+  --hh-ink: #2b2119;
+  --hh-paper: #fbf7ef;
+  --hh-surface: #fffdf8;
+  --hh-soft: #f2eadc;
+  --hh-gold: #b97817;
+  --hh-gold-deep: #8f570d;
+  --hh-green: #365342;
+  --hh-rust: #98452f;
+  --hh-line: #ded3c1;
+  --hh-muted: #62564a;
+  color-scheme: light;
+}
+html { background: var(--hh-paper); }
+body {
+  color: var(--hh-ink) !important;
+  background-color: var(--hh-paper) !important;
+  font-family: "Noto Sans", "Noto Sans Devanagari", Arial, sans-serif !important;
+  line-height: 1.78;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 {
+  color: var(--hh-ink);
+  font-family: "Lora", "Noto Sans Devanagari", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.22;
+}
+html[lang="mr"] h1, html[lang="mr"] h2, html[lang="mr"] h3,
+body.lang-mr h1, body.lang-mr h2, body.lang-mr h3 {
+  font-family: "Noto Sans Devanagari", "Noto Sans", sans-serif;
+  letter-spacing: 0;
+  line-height: 1.48;
+  font-weight: 700;
+}
+p, li, label, input, select, textarea { color: var(--hh-ink); }
+a { text-underline-offset: 3px; }
+a:hover { color: var(--hh-rust); }
+button, input, select, textarea { font-family: "Noto Sans", "Noto Sans Devanagari", Arial, sans-serif; }
+:focus-visible { outline-color: var(--hh-gold) !important; }
+.topbar, header { background-color: var(--hh-surface); border-color: var(--hh-line); }
+.hero { background: var(--hh-soft); }
+.hero h1 span, .eyebrow, .kicker, .small { color: var(--hh-gold-deep); }
+.hero-copy, .lead, .story p, .business-panel p, .address { color: var(--hh-muted); }
+.hero-image, .product-photo, .story-image { border: 1px solid var(--hh-line); }
+.btn { border-radius: 3px; border-color: var(--hh-green); transition: background-color .18s ease, color .18s ease, border-color .18s ease; }
+.btn-primary { background: var(--hh-green); color: #fff; border-color: var(--hh-green); }
+.btn-primary:hover { background: #263d31; border-color: #263d31; color: #fff; }
+.btn-light { color: var(--hh-green); border-color: var(--hh-green); }
+.btn-light:hover { background: var(--hh-surface); }
+.lang, .menu {
+  color: var(--hh-green) !important;
+  background: var(--hh-surface) !important;
+  border: 1px solid var(--hh-green) !important;
+  border-radius: 3px;
+}
+.lang:hover, .menu:hover { background: var(--hh-soft) !important; }
+.section { background-color: var(--hh-paper); }
+.story { background-color: #f4eee3; }
+.business { background-color: var(--hh-surface); }
+.business-panel, .note { background: var(--hh-soft); border-color: var(--hh-line); }
+.note { border-left-color: var(--hh-gold); }
+.contact { background: #e9dfce; }
+.form-panel, .article {
+  background: var(--hh-surface);
+  border: 1px solid var(--hh-line);
+  border-radius: 4px;
+  box-shadow: 0 8px 24px rgba(43, 33, 25, .045);
+}
+input, select, textarea {
+  color: var(--hh-ink) !important;
+  background: #fffefa !important;
+  border: 1px solid #a99a85 !important;
+  border-radius: 3px;
+}
+input::placeholder, textarea::placeholder { color: #776b5e; opacity: 1; }
+.footer { background: #2b2119; color: #fffdf8; }
+.footer a, .footer span, .footer strong { color: #fffdf8; }
+.footer a:hover { color: #e6b75f; }
+.wrap, main { text-wrap: pretty; }
+.blog, .articles { color: var(--hh-ink); }
+.article { border-color: var(--hh-line); }
+.article a, .text-link { color: var(--hh-green); }
+.article a:hover, .text-link:hover { color: var(--hh-rust); }
+figcaption, .fineprint { color: var(--hh-muted) !important; }
+/* Replace the old ruled-notebook policy background with the same calm brand canvas. */
+body:has(.policy-list) {
+  background: var(--hh-paper) !important;
+  color: var(--hh-ink) !important;
+  font-family: "Noto Sans", "Noto Sans Devanagari", Arial, sans-serif !important;
+}
+body:has(.policy-list) .wrap { background: transparent; }
+body:has(.policy-list) header, body:has(.policy-list) footer { border-color: var(--hh-line); }
+body:has(.policy-list) a, body:has(.policy-list) .small { color: var(--hh-green); }
+body:has(.policy-list) h1, body:has(.policy-list) h2 {
+  font-family: "Lora", "Noto Sans Devanagari", Georgia, serif;
+  color: var(--hh-ink);
+}
+body:has(.policy-list) html[lang="mr"] h1,
+body:has(.policy-list) html[lang="mr"] h2 { font-family: "Noto Sans Devanagari", sans-serif; }
+@media (max-width: 620px) {
+  body { font-size: 16px; }
+  h1 { line-height: 1.28; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}

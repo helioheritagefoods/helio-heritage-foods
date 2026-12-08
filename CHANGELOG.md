@@ -35,3 +35,11 @@
 - Kept the approved sourcing statement unchanged and preserved pack sizes, enquiry details, delivery timelines and policy meaning.
 - Focused on clear, natural everyday Marathi while retaining familiar business terms where they help customers understand the process.
 - Static bilingual attribute checks completed; real-browser language and layout checks remain pending.
+
+
+## 2026-12-08 — Heritage colours and typography
+
+- Added a shared warm ivory, deep brown, turmeric-gold and leaf-green theme across the live turmeric homepage, blog and customer policy pages.
+- Paired Lora headings with Noto Sans body text and Noto Sans Devanagari for Marathi readability, with system fallbacks.
+- Replaced ruled-notebook styling on shipping and refund policy pages with the consistent brand canvas.
+- Kept product content, enquiry behavior, pack sizes, prices-not-shown approach and policy wording unchanged.
