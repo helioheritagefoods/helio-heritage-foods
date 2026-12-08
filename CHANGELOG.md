@@ -27,3 +27,11 @@
 - Added a WhatsApp message generator that encodes the enquiry and opens the existing business WhatsApp number.
 - Added responsive styles matching the current cream, red, green and turmeric palette; no external libraries or backend services were introduced.
 - Recorded source-level checks in TEST_REPORT.md. Browser/device and assistive-technology testing remain pending.
+
+
+## 2026-12-08 — Marathi language refinement
+
+- Refined Marathi copy across the turmeric homepage, blog index, two active turmeric articles and customer policies.
+- Kept the approved sourcing statement unchanged and preserved pack sizes, enquiry details, delivery timelines and policy meaning.
+- Focused on clear, natural everyday Marathi while retaining familiar business terms where they help customers understand the process.
+- Static bilingual attribute checks completed; real-browser language and layout checks remain pending.
