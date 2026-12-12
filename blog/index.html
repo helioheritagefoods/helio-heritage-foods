@@ -1,29 +1,175 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Helio Journal | Stories of Turambe, Kolhapur & Indian Food</title>
-<meta name="description" content="Stories, research and practical knowledge from Turambe, Kolhapur: local history, food traditions, turmeric and everyday Indian cooking.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helio Journal | Turambe History, Food & Everyday Knowledge</title>
+<meta name="description" content="Explore researched stories about Turambe and Kolhapur, local heritage, turmeric and everyday Indian cooking from Helio Heritage Foods.">
 <link rel="canonical" href="https://helioheritagefoods.in/blog/">
-<meta property="og:type" content="website"><meta property="og:title" content="Helio Journal | Stories from Turambe, Kolhapur"><meta property="og:description" content="Local history, food traditions and practical kitchen knowledge from Turambe, Kolhapur.">
-<style>
-*{box-sizing:border-box}body{margin:0;background:#fbfaf7;color:#171717;font:16px/1.8 "Noto Sans","Noto Sans Devanagari",Arial,sans-serif}.wrap{max-width:1120px;margin:auto;padding:30px 24px}header{border-bottom:1px solid #ddd;padding-bottom:28px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px}.lang{padding:8px 12px;background:#fff;color:#000;border:1px solid #333;cursor:pointer;font:inherit;font-weight:700}.brand{font-size:12px;letter-spacing:.15em;font-weight:800}h1{font:600 clamp(2.5rem,6vw,4.5rem)/1.12 Lora,Georgia,serif;max-width:850px;margin:26px 0 14px}.intro{font-size:1.1rem;color:#292929;max-width:740px}.eyebrow{font-size:12px;letter-spacing:.14em;font-weight:800;color:#80530d}.articles{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px;margin-top:34px}.article{border:1px solid #ddd;background:#fff;padding:16px}.article img{width:100%;height:210px;object-fit:cover}.article a{color:#171717;font-weight:800;text-decoration:none}.article a:hover{text-decoration:underline}.article h2{font:600 1.35rem/1.35 Lora,Georgia,serif;margin:14px 0 8px}.article p{font-size:14px;color:#444}.tag{font-size:10px;letter-spacing:.12em;font-weight:800;color:#80530d;text-transform:uppercase}.feature{grid-column:span 2;display:grid;grid-template-columns:1.1fr .9fr;gap:0;padding:0}.feature img{height:100%;min-height:310px}.feature .copy{padding:25px}.feature h2{font-size:1.8rem}.read{display:inline-block;margin-top:8px;text-decoration:underline!important}footer{margin-top:48px;border-top:1px solid #ddd;padding-top:18px;font-size:13px}a{color:#111}@media(max-width:700px){.wrap{padding:22px 16px}.feature{grid-column:span 1;display:block}.feature img{height:220px;min-height:0}.feature .copy{padding:18px}}
-</style>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Helio Journal | Stories from Turambe and Kolhapur">
+<meta property="og:description" content="Local history, food traditions and practical kitchen knowledge, rooted in Turambe, Kolhapur.">
+<meta name="theme-color" content="#f8f6f0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../brand-theme.css">
+<style>
+:root{--paper:#f8f6f0;--ink:#24231f;--muted:#625f56;--line:#ded8ca;--accent:#91651e;--card:#fffefa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 "Noto Sans","Noto Sans Devanagari",Arial,sans-serif}
+a{color:inherit}
+button,input{font:inherit}
+.skip{position:absolute;left:16px;top:-60px;z-index:10;padding:9px 13px;background:var(--ink);color:#fff}.skip:focus{top:12px}
+.wrap{max-width:1160px;margin:auto;padding:28px 28px 0}
+.masthead{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:4px 0 22px;border-bottom:1px solid var(--line)}
+.brand{font-size:12px;letter-spacing:.16em;font-weight:800;text-decoration:none}
+.mast-actions{display:flex;align-items:center;gap:18px}
+.home-link{font-size:13px;text-decoration:none;color:var(--muted)}
+.lang{border:1px solid #87775d;background:transparent;color:var(--ink);padding:7px 12px;cursor:pointer;font-weight:700;font-size:13px}
+.lang:hover{background:#eee8dc}
+.hero{padding:54px 0 40px;max-width:850px}
+.eyebrow,.tag{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:var(--accent)}
+h1,h2{font-family:"Lora",Georgia,serif;font-weight:600}
+h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.08;letter-spacing:-.035em;margin:15px 0 18px;max-width:850px}
+.hero p{max-width:720px;font-size:clamp(1rem,2vw,1.15rem);color:#4d4a42;margin:0}
+.hero-note{margin-top:22px;font-size:12px!important;letter-spacing:.04em;color:var(--muted)!important}
+.featured{display:grid;grid-template-columns:1.12fr .88fr;background:#eae4d7;border:1px solid #d9d0bf;min-height:360px}
+.featured-media{min-height:360px;overflow:hidden}
+.featured-media img{width:100%;height:100%;min-height:360px;object-fit:cover;display:block}
+.featured-copy{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.featured h2{font-size:clamp(1.8rem,3.5vw,2.7rem);line-height:1.2;margin:14px 0}
+.featured p{color:#4c493f;font-size:14px;line-height:1.85;margin:0}
+.featured-link{display:inline-flex;align-items:center;gap:9px;margin-top:24px;padding-bottom:4px;border-bottom:1px solid var(--accent);font-size:13px;font-weight:700;text-decoration:none}
+.featured-link:hover{gap:14px}
+.library{padding:54px 0 70px}
+.library-head{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:20px}
+.library h2{font-size:clamp(1.8rem,3vw,2.4rem);margin:5px 0 0}
+.count{font-size:12px;color:var(--muted);white-space:nowrap}
+.tools{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:22px 0 25px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 12px;font-size:12px;cursor:pointer}
+.filter[aria-pressed=true],.filter:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search{width:min(100%,290px);border:1px solid var(--line);background:var(--card);padding:9px 12px;font-size:13px;color:var(--ink)}
+.filter:focus-visible,.search:focus-visible,.lang:focus-visible,a:focus-visible{outline:3px solid #b98b42;outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);min-width:0;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(50,42,26,.07)}
+.card img{width:100%;height:230px;display:block;object-fit:cover;background:#e8e1d4}
+.card-copy{padding:21px 22px 23px;display:flex;flex:1;flex-direction:column;align-items:flex-start}
+.card h3{font:600 1.45rem/1.3 "Lora",Georgia,serif;margin:10px 0}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}
+.card p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 0 18px}
+.card .read{margin-top:auto;font-size:12px;font-weight:800;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:3px}
+.empty{display:none;padding:34px 18px;text-align:center;border:1px dashed var(--line);color:var(--muted);font-size:14px}
+.footer{border-top:1px solid var(--line);padding:20px 0 28px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+.footer a{text-decoration:none}
+@media(max-width:760px){.wrap{padding:20px 17px 0}.hero{padding:38px 0 30px}.featured{grid-template-columns:1fr}.featured-media,.featured-media img{min-height:0;height:235px}.featured-copy{padding:24px}.tools{align-items:stretch;flex-direction:column}.search{width:100%}.grid{gap:14px}.card img{height:190px}.card-copy{padding:17px}}
+@media(max-width:520px){.masthead{align-items:flex-start}.mast-actions{gap:10px}.home-link{display:none}h1{font-size:2.65rem}.library{padding:42px 0 48px}.library-head{align-items:flex-start;flex-direction:column;gap:3px}.grid{grid-template-columns:1fr}.card img{height:215px}.footer{flex-direction:column;gap:4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.featured-link{transition:none}.card:hover{transform:none}}
+</style>
 </head>
-<body><main class="wrap">
-<header><div class="top"><a class="brand" href="/">HELIO HERITAGE FOODS</a><button class="lang" type="button" aria-label="Switch to Marathi">मराठी</button></div>
-<p class="eyebrow">HELIO HERITAGE FOODS · <span data-en="THE JOURNAL" data-mr="आपला माहितीकोश">THE JOURNAL</span></p>
-<h1 data-en="Stories rooted in place, food and memory." data-mr="माती, खाद्यसंस्कृती आणि आठवणींशी जोडलेल्या गोष्टी.">Stories rooted in place, food and memory.</h1>
-<p class="intro" data-en="A growing collection of carefully researched stories from Turambe and the Kolhapur region, alongside practical knowledge about ingredients and everyday cooking." data-mr="तुरंबे आणि कोल्हापूर परिसराचा संशोधनाधारित इतिहास, खाद्यपरंपरा, जिन्नसांची माहिती आणि रोजच्या स्वयंपाकातील उपयोगी टिप्स यांचा वाढता संग्रह.">A growing collection of carefully researched stories from Turambe and the Kolhapur region, alongside practical knowledge about ingredients and everyday cooking.</p>
-<p><a href="/" data-en="← Back to Helio Heritage Foods" data-mr="← Helio Heritage Foods च्या मुख्य पानावर जा">← Back to Helio Heritage Foods</a></p></header>
-<section class="articles">
-<article class="article feature"><img src="/turambe-farmland.jpg" alt="Present-day farmland and landscape around Turambe, Radhanagari" loading="lazy"><div class="copy"><span class="tag" data-en="LOCAL HISTORY · FEATURED STORY" data-mr="स्थानिक इतिहास · विशेष लेख">LOCAL HISTORY · FEATURED STORY</span><h2><a href="/blog/turambe-history.html" data-en="Turambe Through the Centuries: A Village in the Shadow of the Shilaharas" data-mr="शतकांच्या प्रवासातलं तुरंबे : शिलाहारांच्या काळातील गावाचा ऐतिहासिक मागोवा">Turambe Through the Centuries: A Village in the Shadow of the Shilaharas</a></h2><p data-en="A journey into Turambe's past, beginning with a remarkable 12th-century inscription that names Torambage — identified by epigraphists as modern Turambe." data-mr="तुरंबेच्या इतिहासाचा मागोवा — बाराव्या शतकातील शिलालेखात आलेल्या ‘तोरंबगे’ या नावापासून सुरू होणारा संशोधनप्रवास.">A journey into Turambe's past, beginning with a remarkable 12th-century inscription that names Torambage — identified by epigraphists as modern Turambe.</p><a class="read" href="/blog/turambe-history.html" data-en="Read the story →" data-mr="लेख वाचा →">Read the story →</a></div></article>
-<article class="article"><img src="/assets/turmeric.jpg" alt="Turmeric roots and powder" loading="lazy"><span class="tag" data-en="TURMERIC KNOWLEDGE" data-mr="हळदीविषयी माहिती">TURMERIC KNOWLEDGE</span><h2><a href="/blog/how-to-check-turmeric-quality.html" data-en="How to Check Turmeric Powder Quality" data-mr="हळदीची गुणवत्ता कशी तपासावी?">How to Check Turmeric Powder Quality</a></h2><p data-en="What colour, aroma and texture can tell you — and why home tests cannot prove purity." data-mr="रंग, वास आणि पोत यावरून काय समजू शकतं? घरच्या चाचण्यांनी शुद्धता का सिद्ध होत नाही?">What colour, aroma and texture can tell you — and why home tests cannot prove purity.</p></article>
-<article class="article"><img src="/assets/turmeric.jpg" alt="Turmeric powder for everyday cooking" loading="lazy"><span class="tag" data-en="EVERYDAY COOKING" data-mr="रोजचा स्वयंपाक">EVERYDAY COOKING</span><h2><a href="/blog/how-to-use-turmeric-powder.html" data-en="How to Use Turmeric Powder" data-mr="रोजच्या स्वयंपाकात हळद कशी वापरावी?">How to Use Turmeric Powder</a></h2><p data-en="Everyday ways to use turmeric in dal, vegetables, rice and marinades, with simple storage tips." data-mr="डाळ, भाजी, भात आणि पदार्थ मुरवताना हळद वापरण्याच्या सोप्या टिप्स; साठवणीची योग्य पद्धत.">Everyday ways to use turmeric in dal, vegetables, rice and marinades, with simple storage tips.</p></article>
-</section><footer>© 2026 Helio Heritage Foods · Turambe, Kolhapur, Maharashtra</footer>
+<body>
+<a class="skip" href="#stories"><span data-en="Skip to stories" data-mr="लेखांकडे जा">Skip to stories</span></a>
+<main class="wrap">
+<header class="masthead">
+<a class="brand" href="/">HELIO HERITAGE FOODS</a>
+<div class="mast-actions"><a class="home-link" href="/" data-en="Main website" data-mr="मुख्य वेबसाइट">Main website</a><button class="lang" type="button" aria-label="Switch to Marathi">मराठी</button></div>
+</header>
+<section class="hero" aria-labelledby="page-title">
+<p class="eyebrow" data-en="THE HELIO JOURNAL · TURAMBE, KOLHAPUR" data-mr="हेलिओ लेखसंग्रह · तुरंबे, कोल्हापूर">THE HELIO JOURNAL · TURAMBE, KOLHAPUR</p>
+<h1 id="page-title" data-en="Stories with roots. Knowledge with purpose." data-mr="मातीशी नातं. अनुभवातून आलेलं ज्ञान.">Stories with roots. Knowledge with purpose.</h1>
+<p data-en="A journal of the places, food traditions and everyday knowledge that shape our world. We bring together careful research, local memory and practical kitchen notes." data-mr="आपल्या परिसराचा इतिहास, खाद्यपरंपरा आणि रोजच्या जगण्यात उपयोगी पडणारं ज्ञान यांचा हा लेखसंग्रह. संशोधन, स्थानिक आठवणी आणि स्वयंपाकघरातील अनुभव एकत्र आणण्याचा हा प्रयत्न.">A journal of the places, food traditions and everyday knowledge that shape our world. We bring together careful research, local memory and practical kitchen notes.</p>
+<p class="hero-note" data-en="READ SLOWLY · LEARN SOMETHING · SHARE A STORY" data-mr="निवांत वाचा · नवं जाणून घ्या · आपली गोष्ट सांगा">READ SLOWLY · LEARN SOMETHING · SHARE A STORY</p>
+</section>
+<section class="featured" aria-labelledby="featured-title">
+<div class="featured-media"><img src="/assets/turambe-farmland.jpg" alt="Farmland and green landscape around Turambe, Radhanagari" fetchpriority="high"></div>
+<div class="featured-copy">
+<span class="tag" data-en="FEATURED · LOCAL HISTORY" data-mr="विशेष लेख · स्थानिक इतिहास">FEATURED · LOCAL HISTORY</span>
+<h2 id="featured-title"><span data-en="Turambe Through the Centuries" data-mr="शतकांच्या प्रवासातलं तुरंबे">Turambe Through the Centuries</span></h2>
+<p data-en="A journey into the documented past of Turambe, beginning with the 12th-century inscription that records the place-name Torambage, identified by epigraphists with modern Turambe." data-mr="तुरंबेच्या नोंदबद्ध इतिहासाचा मागोवा. बाराव्या शतकातील शिलालेखात आलेल्या ‘तोरंबगे’ या नावापासून सुरू होणारा हा संशोधनप्रवास.">A journey into the documented past of Turambe, beginning with the 12th-century inscription that records the place-name Torambage, identified by epigraphists with modern Turambe.</p>
+<a class="featured-link" href="/blog/turambe-history.html"><span data-en="Explore the history" data-mr="इतिहास वाचा">Explore the history</span><span aria-hidden="true">→</span></a>
+</div>
+</section>
+<section class="library" id="stories" aria-labelledby="stories-title">
+<div class="library-head">
+<div><p class="eyebrow" data-en="BROWSE THE JOURNAL" data-mr="लेखसंग्रह पाहा">BROWSE THE JOURNAL</p><h2 id="stories-title" data-en="More to explore" data-mr="आणखी वाचण्यासारखं">More to explore</h2></div>
+<span class="count" id="storyCount" aria-live="polite">2 STORIES</span>
+</div>
+<div class="tools">
+<div class="filters" role="group" aria-label="Filter stories">
+<button class="filter" type="button" data-filter="all" aria-pressed="true"><span data-en="All stories" data-mr="सर्व लेख">All stories</span></button>
+<button class="filter" type="button" data-filter="turmeric" aria-pressed="false"><span data-en="Turmeric" data-mr="हळद">Turmeric</span></button>
+<button class="filter" type="button" data-filter="cooking" aria-pressed="false"><span data-en="Cooking" data-mr="स्वयंपाक">Cooking</span></button>
+</div>
+<label><span class="skip" data-en="Search stories" data-mr="लेख शोधा">Search stories</span><input class="search" id="storySearch" type="search" placeholder="Search the journal…" aria-label="Search stories" data-placeholder-en="Search the journal…" data-placeholder-mr="लेख शोधा…"></label>
+</div>
+<div class="grid" id="storyGrid">
+<article class="card" data-category="turmeric" data-search-en="turmeric powder quality purity label sourcing testing home tests" data-search-mr="हळद गुणवत्ता शुद्धता पाकीट स्रोत तपासणी चाचणी">
+<img src="/assets/turmeric-roots.jpg" alt="Fresh turmeric roots" loading="lazy" decoding="async">
+<div class="card-copy"><span class="tag" data-en="TURMERIC · BUYING GUIDE" data-mr="हळद · खरेदीविषयी मार्गदर्शन">TURMERIC · BUYING GUIDE</span>
+<h3><a href="/blog/how-to-check-turmeric-quality.html" data-en="How to Check Turmeric Powder Quality" data-mr="हळदीची गुणवत्ता कशी तपासावी?">How to Check Turmeric Powder Quality</a></h3>
+<p data-en="Learn what to look for on a label, what to ask about sourcing, and why a quick home test cannot prove purity." data-mr="पाकिटावर कोणती माहिती पाहावी, हळदीच्या स्रोताबद्दल काय विचारावं आणि घरगुती चाचण्यांनी शुद्धता का सिद्ध होत नाही, हे जाणून घ्या.">Learn what to look for on a label, what to ask about sourcing, and why a quick home test cannot prove purity.</p>
+<a class="read" href="/blog/how-to-check-turmeric-quality.html"><span data-en="Read article" data-mr="लेख वाचा">Read article</span> →</a></div>
+</article>
+<article class="card" data-category="cooking" data-search-en="turmeric everyday cooking dal vegetables rice khichdi storage" data-search-mr="हळद रोजचा स्वयंपाक डाळ भाजी भात खिचडी साठवण">
+<img src="/assets/turmeric-powder.jpg" alt="Turmeric powder ready for everyday cooking" loading="lazy" decoding="async">
+<div class="card-copy"><span class="tag" data-en="EVERYDAY COOKING" data-mr="रोजचा स्वयंपाक">EVERYDAY COOKING</span>
+<h3><a href="/blog/how-to-use-turmeric-powder.html" data-en="How to Use Turmeric Powder" data-mr="रोजच्या स्वयंपाकात हळद कशी वापरावी?">How to Use Turmeric Powder</a></h3>
+<p data-en="Simple ideas for using turmeric in dal, vegetables, rice and marinades, along with practical storage tips." data-mr="डाळ, भाजी, भात आणि पदार्थ मुरवताना हळद वापरण्याच्या सोप्या पद्धती आणि साठवणीच्या उपयोगी टिप्स.">Simple ideas for using turmeric in dal, vegetables, rice and marinades, along with practical storage tips.</p>
+<a class="read" href="/blog/how-to-use-turmeric-powder.html"><span data-en="Read article" data-mr="लेख वाचा">Read article</span> →</a></div>
+</article>
+</div>
+<p class="empty" id="emptyState" role="status"><span data-en="No stories match your search. Try another word or choose All stories." data-mr="तुमच्या शोधाशी जुळणारे लेख सापडले नाहीत. दुसरा शब्द वापरा किंवा सर्व लेख निवडा.">No stories match your search. Try another word or choose All stories.</span></p>
+</section>
+<footer class="footer"><span>© 2026 Helio Heritage Foods · Turambe, Kolhapur, Maharashtra</span><a href="/" data-en="Back to the main website ↑" data-mr="मुख्य वेबसाइटवर परत जा ↑">Back to the main website ↑</a></footer>
 </main>
-<script>(()=>{const b=document.querySelector('.lang');let l='en';try{l=localStorage.getItem('hhf-language')==='mr'?'mr':'en'}catch(e){}function set(n){l=n;try{localStorage.setItem('hhf-language',n)}catch(e){}document.documentElement.lang=n;document.querySelectorAll('[data-en][data-mr]').forEach(e=>e.textContent=e.dataset[n]);b.textContent=n==='en'?'मराठी':'English';b.setAttribute('aria-label',n==='en'?'Switch to Marathi':'Switch to English')}b.addEventListener('click',()=>set(l==='en'?'mr':'en'));set(l)})();</script>
-</body></html>
+<script>
+(()=> {
+ const button=document.querySelector('.lang');
+ const search=document.getElementById('storySearch');
+ const filters=[...document.querySelectorAll('[data-filter]')];
+ const cards=[...document.querySelectorAll('.card')];
+ const empty=document.getElementById('emptyState');
+ const count=document.getElementById('storyCount');
+ let lang='en',active='all';
+ try{lang=localStorage.getItem('hhf-language')==='mr'?'mr':'en'}catch(e){}
+ function applyFilters(){
+  const query=search.value.trim().toLocaleLowerCase();
+  let visible=0;
+  cards.forEach(card=>{
+   const categoryMatch=active==='all'||card.dataset.category===active;
+   const haystack=(card.dataset['search'+(lang==='mr'?'Mr':'En')]+' '+card.innerText).toLocaleLowerCase();
+   const searchMatch=!query||haystack.includes(query);
+   const show=categoryMatch&&searchMatch;
+   card.hidden=!show;
+   if(show)visible++;
+  });
+  empty.style.display=visible?'none':'block';
+  count.textContent=lang==='mr'?visible+' लेख':visible+' '+(visible===1?'STORY':'STORIES');
+ }
+ function setLanguage(next){
+  lang=next;
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-en][data-mr]').forEach(el=>el.textContent=el.dataset[lang]);
+  search.placeholder=search.dataset['placeholder'+(lang==='mr'?'Mr':'En')];
+  search.setAttribute('aria-label',lang==='mr'?'लेख शोधा':'Search stories');
+  button.textContent=lang==='en'?'मराठी':'English';
+  button.setAttribute('aria-label',lang==='en'?'Switch to Marathi':'Switch to English');
+  try{localStorage.setItem('hhf-language',lang)}catch(e){}
+  applyFilters();
+ }
+ button.addEventListener('click',()=>setLanguage(lang==='en'?'mr':'en'));
+ filters.forEach(filter=>filter.addEventListener('click',()=>{
+  active=filter.dataset.filter;
+  filters.forEach(item=>item.setAttribute('aria-pressed',String(item===filter)));
+  applyFilters();
+ }));
+ search.addEventListener('input',applyFilters);
+ setLanguage(lang);
+})();
+</script>
+</body>
+</html>
