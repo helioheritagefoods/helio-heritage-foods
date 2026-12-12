@@ -83,3 +83,30 @@ The following require a real browser/device or a dedicated test environment. No 
 | Existing sections and controls | Existing product cards and language toggle preserved | PASS — source anchors and handlers retained |
 
 **Not run:** real-browser interaction, visual viewport checks, keyboard/screen-reader review, WhatsApp hand-off on a device, and Lighthouse. The project has no configured browser-test runner. Manual verification is still recommended before production deployment.
+
+
+## 2026-12-12 — Gazetteer article and site QA corrections
+
+**Branch:** `qa/fix-sitemap-accessibility-and-seo`  
+**Scope:** Sitemap coverage, homepage mobile-menu keyboard behaviour, food-history article citations/social metadata, and image-rights documentation.  
+**Test type:** GitHub repository source inspection; no production files changed.
+
+| Test | Expected result | Result |
+|---|---|---|
+| Sitemap XML structure | Well-formed URL set | PASS — opening/closing structure and 11 URL entries checked |
+| Sitemap target files | Every listed URL maps to a repository page | PASS — all 11 targets found |
+| Recent editorial URLs | Kolhapur food-history and Urus/Jatra pages included | PASS |
+| Gazetteer article reference targets | Every in-page reference points to a bibliography entry | PASS — 11 entries, no missing targets |
+| Gazetteer article duplicate IDs | No duplicate IDs | PASS — none found |
+| References 8 and 11 | Used sources cited in English and Marathi | PASS — both citations added in both language sections |
+| Article social preview | Open Graph and Twitter image metadata | PASS — source tags present |
+| Homepage menu relationship | Menu button references its navigation element | PASS — `aria-controls` and matching ID present |
+| Escape key | Closes expanded mobile navigation and returns focus | PASS — handler present in source |
+| Outside click | Closes expanded mobile navigation | PASS — handler present in source |
+| Image rights record | Unconfirmed rights clearly identified | PASS — per-image permission checklist added; no permission falsely claimed |
+
+**Not run / still pending:** live browser interaction, responsive viewport screenshots, visual Marathi review, screen-reader testing, external image load checks, Lighthouse, structured-data live validation, and verification of commercial image permissions. Source-level presence of keyboard handlers is not a substitute for actual keyboard testing.
+
+**Rights note:** The image-credit document now lists outstanding permission checks. The business owner still needs to confirm ownership/licences for the identified photographs or replace images where permission cannot be obtained. No image asset was altered.
+
+**Production status:** No changes were pushed to `main`; this QA correction remains on a review branch.
