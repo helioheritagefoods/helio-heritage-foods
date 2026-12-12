@@ -130,8 +130,8 @@
   <header class="topbar">
     <div class="wrap nav">
       <a class="brand" href="#home" aria-label="Helio Heritage Foods home"><span class="mark">H</span><span><strong>HELIO HERITAGE FOODS</strong><small data-en="TURAMBE · KOLHAPUR" data-mr="तुरंबे · कोल्हापूर">TURAMBE · KOLHAPUR</small></span></a>
-      <button class="menu" type="button" aria-expanded="false" aria-label="Open navigation">MENU</button>
-      <nav class="navlinks" aria-label="Main navigation">
+      <button class="menu" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation">MENU</button>
+      <nav class="navlinks" id="primary-navigation" aria-label="Main navigation">
         <a href="#turmeric" data-en="Our Turmeric" data-mr="आमची हळद">Our Turmeric</a>
         <a href="#story" data-en="Our Story" data-mr="आमच्याबद्दल">Our Story</a>
         <a href="#business" data-en="For Businesses" data-mr="व्यवसायांसाठी">For Businesses</a>
@@ -251,16 +251,32 @@
         document.querySelectorAll('[data-placeholder-en][data-placeholder-mr]').forEach(el=>{el.placeholder=el.dataset[next==='en'?'placeholderEn':'placeholderMr']});
         toggle.textContent=next==='mr'?'English':'मराठी';
         toggle.setAttribute('aria-label',next==='mr'?'Switch to English':'Switch to Marathi');
-        menu.setAttribute('aria-label',next==='mr'?'मेन्यू उघडा':'Open navigation');
+        const menuOpen=menu.getAttribute('aria-expanded')==='true';
+        menu.setAttribute('aria-label',next==='mr'?(menuOpen?'मेन्यू बंद करा':'मेन्यू उघडा'):(menuOpen?'Close navigation':'Open navigation'));
+        menu.textContent=menuOpen?(next==='mr'?'बंद करा':'CLOSE'):(next==='mr'?'मेन्यू':'MENU');
       }
       toggle.addEventListener('click',()=>setLanguage(language==='en'?'mr':'en'));
+      function closeMenu(returnFocus=false){
+        nav.classList.remove('open');
+        menu.setAttribute('aria-expanded','false');
+        menu.setAttribute('aria-label',language==='mr'?'मेन्यू उघडा':'Open navigation');
+        menu.textContent=language==='mr'?'मेन्यू':'MENU';
+        if(returnFocus)menu.focus();
+      }
       menu.addEventListener('click',()=>{
         const open=menu.getAttribute('aria-expanded')!=='true';
         menu.setAttribute('aria-expanded',String(open));
         nav.classList.toggle('open',open);
+        menu.setAttribute('aria-label',language==='mr'?(open?'मेन्यू बंद करा':'मेन्यू उघडा'):(open?'Close navigation':'Open navigation'));
         menu.textContent=open?(language==='mr'?'बंद करा':'CLOSE'):(language==='mr'?'मेन्यू':'MENU');
       });
-      nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent=language==='mr'?'मेन्यू':'MENU'}));
+      nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>closeMenu()));
+      document.addEventListener('keydown',event=>{
+        if(event.key==='Escape'&&nav.classList.contains('open'))closeMenu(true);
+      });
+      document.addEventListener('click',event=>{
+        if(nav.classList.contains('open')&&!nav.contains(event.target)&&!menu.contains(event.target))closeMenu();
+      });
       document.getElementById('enquiry-form').addEventListener('submit',event=>{
         event.preventDefault();
         const form=event.currentTarget;
