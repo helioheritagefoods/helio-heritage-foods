@@ -11,3 +11,4 @@ Images are stored locally in the repository so the site does not need to fetch t
 Older spice-product photographs remain in the repository for historical asset retention but are not used to promote products on the turmeric-only website. Do not reintroduce them without an explicit business decision.
 
 See the [Unsplash License](https://unsplash.com/license) for the stock image listed above.
+- `blog/kolhapur-jatra-urus-utsav.html` and the Journal card — Jyotiba Chaitra Yatra photograph sourced from [Shree Jyotirling Devasthan](https://shreejyotiba.com/festchitra.php); source attribution is displayed with the article image. Confirm permission/usage terms with the source before any wider commercial reuse.
