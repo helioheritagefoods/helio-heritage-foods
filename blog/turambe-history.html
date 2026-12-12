@@ -34,7 +34,7 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
 .article p{max-width:72ch}
 .article h2{scroll-margin-top:112px}
 .article-utility{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:12px 0 18px;margin-bottom:20px;border-bottom:1px solid #e3ddcf;color:#625e54;font-size:12px}
-.article-utility button{border:1px solid #9b8a70;background:#fbfaf7;color:#27251f;border-radius:3px;padding:8px 12px;font:600 12px inherit;cursor:pointer}
+.article-utility button{border:1px solid #9b8a70;background:#fbfaf7;color:#27251f;border-radius:3px;padding:8px 12px;font-family:inherit;font-size:12px;font-weight:600;cursor:pointer}
 .article-utility button:hover{background:#f0ebdf}
 .article-utility button:focus-visible,.lang:focus-visible,.toc a:focus-visible{outline:3px solid #a87b31;outline-offset:3px}
 .footer a{display:inline-block;padding:5px}
@@ -187,8 +187,8 @@ html{scroll-behavior:smooth;scroll-padding-top:104px}
  let lang='en';
  try{lang=localStorage.getItem('hhf-language')==='mr'?'mr':'en'}catch(e){}
  function updateReadingTime(){
-  const target=article.querySelector(lang==='mr'?'.mr':'.en');
-  const words=(target?target.innerText:article.innerText).trim().split(/\\s+/).filter(Boolean).length;
+  const target=article.querySelector(lang==='mr'?':scope > div.mr':':scope > div.en');
+  const words=(target?target.innerText:article.innerText).trim().split(/\s+/).filter(Boolean).length;
   const minutes=Math.max(1,Math.ceil(words/(lang==='mr'?140:220)));
   document.getElementById('readingTime').textContent=minutes+' min read';
   document.getElementById('readingTimeMr').textContent='वाचायला अंदाजे '+minutes+' मिनिटे';
