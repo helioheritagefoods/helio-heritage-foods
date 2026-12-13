@@ -52,10 +52,13 @@ h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.08;letter-spacing:-.035em;ma
 .count{font-size:12px;color:var(--muted);white-space:nowrap}
 .tools{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:22px 0 25px}
 .filters{display:flex;gap:8px;flex-wrap:wrap}
-.filter{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 12px;font-size:12px;cursor:pointer}
+.filter{border:1px solid var(--line);background:transparent;color:var(--ink);padding:9px 14px;min-height:42px;font-size:12px;cursor:pointer}
 .filter[aria-pressed=true],.filter:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
-.search{width:min(100%,290px);border:1px solid var(--line);background:var(--card);padding:9px 12px;font-size:13px;color:var(--ink)}
+.search{width:min(100%,290px);min-height:44px;border:1px solid var(--line);background:var(--card);padding:10px 12px;font-size:13px;color:var(--ink)}
 .filter:focus-visible,.search:focus-visible,.lang:focus-visible,a:focus-visible{outline:3px solid #b98b42;outline-offset:3px}
+.card[hidden]{display:none}
+.lang{min-height:42px}
+button{touch-action:manipulation}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .card{background:var(--card);border:1px solid var(--line);min-width:0;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
 .card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(50,42,26,.07)}
@@ -99,13 +102,14 @@ h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.08;letter-spacing:-.035em;ma
 <section class="library" id="stories" aria-labelledby="stories-title">
 <div class="library-head">
 <div><p class="eyebrow" data-en="EXPLORE THE PUBLICATION" data-mr="निवडक लेख वाचा">EXPLORE THE PUBLICATION</p><h2 id="stories-title" data-en="Stories from India and its regions" data-mr="भारताच्या विविध भागांतील लेख">Stories from India and its regions</h2></div>
-<span class="count" id="storyCount" aria-live="polite">2 STORIES</span>
+<span class="count" id="storyCount" aria-live="polite">4 STORIES</span>
 </div>
 <div class="tools">
-<div class="filters" role="group" aria-label="Filter stories">
+<div class="filters" id="storyFilters" role="group" aria-label="Filter stories">
 <button class="filter" type="button" data-filter="all" aria-pressed="true"><span data-en="All stories" data-mr="सर्व लेख">All stories</span></button>
 <button class="filter" type="button" data-filter="ingredients" aria-pressed="false"><span data-en="Ingredients" data-mr="अन्नघटक">Ingredients</span></button>
-<button class="filter" type="button" data-filter="cooking" aria-pressed="false"><span data-en="Food & Nutrition" data-mr="अन्न आणि पोषण">Food &amp; Nutrition</span></button>\n<button class="filter" type="button" data-filter="heritage" aria-pressed="false"><span data-en="History & Culture" data-mr="इतिहास आणि संस्कृती">History &amp; Culture</span></button>
+<button class="filter" type="button" data-filter="cooking" aria-pressed="false"><span data-en="Food & Nutrition" data-mr="अन्न आणि पोषण">Food &amp; Nutrition</span></button>
+<button class="filter" type="button" data-filter="heritage" aria-pressed="false"><span data-en="History & Culture" data-mr="इतिहास आणि संस्कृती">History &amp; Culture</span></button>
 </div>
 <label><span class="skip" data-en="Search stories" data-mr="लेख शोधा">Search stories</span><input class="search" id="storySearch" type="search" placeholder="Search the journal…" aria-label="Search stories" data-placeholder-en="Search the journal…" data-placeholder-mr="लेख शोधा…"></label>
 </div>
@@ -117,7 +121,7 @@ h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.08;letter-spacing:-.035em;ma
 <p data-en="From ancient agriculture and Deccan trade to rice, millets, jaggery, tambda rassa and today's kitchens — a researched district-wide story." data-mr="प्राचीन शेती आणि दख्खनच्या व्यापारापासून भात, नाचणी, गूळ, तांबडा रस्सा आणि आजच्या स्वयंपाकघरांपर्यंतचा संदर्भाधारित मागोवा.">From ancient agriculture and Deccan trade to rice, millets, jaggery, tambda rassa and today's kitchens — a researched district-wide story.</p>
 <a class="read" href="/blog/history-of-food-culture-kolhapur.html"><span data-en="Read article" data-mr="लेख वाचा">Read article</span> →</a></div>
 </article>
-\n<article class="card" data-category="heritage" data-search-en="Kolhapur district urus jatra yatra utsav festivals twelve talukas Ambabai Jyotiba Vishalgad Narsobawadi Khidrapur Kumbhoj" data-search-mr="कोल्हापूर जिल्हा उरूस जत्रा यात्रा उत्सव बारा तालुके अंबाबाई ज्योतिबा विशाळगड नरसोबावाडी खिद्रापूर कुंभोज">
+<article class="card" data-category="heritage" data-search-en="Kolhapur district urus jatra yatra utsav festivals twelve talukas Ambabai Jyotiba Vishalgad Narsobawadi Khidrapur Kumbhoj" data-search-mr="कोल्हापूर जिल्हा उरूस जत्रा यात्रा उत्सव बारा तालुके अंबाबाई ज्योतिबा विशाळगड नरसोबावाडी खिद्रापूर कुंभोज">
 <img src="https://www.shreejyotiba.com/img/Img3.jpg" alt="Chaitra Yatra at Jyotiba temple" loading="lazy" decoding="async">
 <div class="card-copy"><span class="tag" data-en="KOLHAPUR · LIVING CULTURE" data-mr="कोल्हापूर · लोकसंस्कृती">KOLHAPUR · LIVING CULTURE</span>
 <h3><a href="/blog/kolhapur-jatra-urus-utsav.html" data-en="Urus, Jatra and Yatra: The Festival Traditions of Kolhapur" data-mr="उरूस, जत्रा आणि यात्रा : कोल्हापूरच्या उत्सवपरंपरा">Urus, Jatra and Yatra: The Festival Traditions of Kolhapur</a></h3>
@@ -131,7 +135,7 @@ h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.08;letter-spacing:-.035em;ma
 <p data-en="Learn what to look for on a label, what to ask about sourcing, and why a quick home test cannot prove purity." data-mr="पाकिटावर कोणती माहिती पाहावी, हळदीच्या स्रोताबद्दल काय विचारावं आणि घरगुती चाचण्यांनी शुद्धता का सिद्ध होत नाही, हे जाणून घ्या.">Learn what to look for on a label, what to ask about sourcing, and why a quick home test cannot prove purity.</p>
 <a class="read" href="/blog/how-to-check-turmeric-quality.html"><span data-en="Read article" data-mr="लेख वाचा">Read article</span> →</a></div>
 </article>
-<article class="card" data-category="food" data-search-en="turmeric everyday cooking dal vegetables rice khichdi storage" data-search-mr="हळद रोजचा स्वयंपाक डाळ भाजी भात खिचडी साठवण">
+<article class="card" data-category="cooking" data-search-en="turmeric everyday cooking dal vegetables rice khichdi storage" data-search-mr="हळद रोजचा स्वयंपाक डाळ भाजी भात खिचडी साठवण">
 <img src="/assets/turmeric-powder.jpg" alt="Turmeric powder ready for everyday cooking" loading="lazy" decoding="async">
 <div class="card-copy"><span class="tag" data-en="EVERYDAY COOKING" data-mr="रोजचा स्वयंपाक">EVERYDAY COOKING</span>
 <h3><a href="/blog/how-to-use-turmeric-powder.html" data-en="How to Use Turmeric Powder" data-mr="रोजच्या स्वयंपाकात हळद कशी वापरावी?">How to Use Turmeric Powder</a></h3>
@@ -151,6 +155,7 @@ h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.08;letter-spacing:-.035em;ma
  const cards=[...document.querySelectorAll('.card')];
  const empty=document.getElementById('emptyState');
  const count=document.getElementById('storyCount');
+ const filterGroup=document.getElementById('storyFilters');
  let lang='en',active='all';
  try{lang=localStorage.getItem('hhf-language')==='mr'?'mr':'en'}catch(e){}
  function applyFilters(){
@@ -169,6 +174,7 @@ h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.08;letter-spacing:-.035em;ma
  }
  function setLanguage(next){
   lang=next;
+  filterGroup.setAttribute('aria-label',lang==='mr'?'लेखांचे वर्ग निवडा':'Filter stories');
   document.documentElement.lang=lang;
   document.querySelectorAll('[data-en][data-mr]').forEach(el=>el.textContent=el.dataset[lang]);
   search.placeholder=search.dataset['placeholder'+(lang==='mr'?'Mr':'En')];
