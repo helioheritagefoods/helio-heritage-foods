@@ -28,3 +28,16 @@ The following checks are **not yet confirmed**. A file being present in this rep
 | `assets/turmeric.jpg` | Unsplash source recorded in the list above | Keep a copy of the applicable licence/source details with the project records. |
 
 **Release rule:** Do not mark any item above as rights-cleared until the business owner has verified the source and retained evidence of the applicable licence or permission. Where permission cannot be confirmed, replace the image with an owned or properly licensed alternative. No image files were changed as part of this QA correction.
+
+
+## Roots & Reasons: five new research features
+
+The five new article pages use the following free-to-use images. Credits are displayed next to the photographs on the article pages. Pexels images are used under the Pexels License; Wikimedia Commons images retain the individual licence stated on their file pages.
+
+- `blog/kolhapur-trade-routes.html` — Panhala Fort photograph by **Rupeshpjadhav**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Panhala_fort.JPG), licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The image provides geographical context and is not presented as proof of a particular trade route.
+- `blog/lavangi-mirchi.html` — Dried red chillies photograph by **Fer Martinez Gonzalez**, [Pexels photo page](https://www.pexels.com/photo/red-dried-chilies-in-the-market-12028962/), under the [Pexels License](https://www.pexels.com/license/). It is illustrative and is not identified as Lavangi.
+- `blog/maharashtra-forgotten-grains.html` — Sorghum plant photograph by **Raghu_Ranavaya**, [Pexels photo page](https://www.pexels.com/photo/close-up-of-sorghum-plant-in-indian-field-39971848/), under the [Pexels License](https://www.pexels.com/license/). It is not identified as a Maharashtra farm or a specific landrace.
+- `blog/traditional-vs-modern-spice-processing.html` — Hand grinding spices photograph by **Anil Sharma**, [Pexels photo page](https://www.pexels.com/photo/hand-using-mortar-and-pestle-with-spices-33428714/), under the [Pexels License](https://www.pexels.com/license/).
+- `blog/rivers-southern-maharashtra.html` — Panchganga River at Kolhapur photograph by **Koolkrazy**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:PanchgangaRiverAtKolhapur.jpg), released into the public domain by the author. The page retains a courtesy credit.
+
+Pexels states that its photos may be used for free, including on websites, and that attribution is appreciated but not required. See the [Pexels License](https://www.pexels.com/license/). Wikimedia Commons file pages should always be checked individually because licences differ by file.
