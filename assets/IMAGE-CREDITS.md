@@ -1,6 +1,6 @@
 # Image credits and ownership notes
 
-Images are stored locally in the repository so the site does not need to fetch them from an image provider at runtime.
+Most existing site images are stored locally in the repository. The five new research-feature hero images are loaded from their source providers; their photographers, source pages and applicable licences are recorded below.
 
 - `logo.png` and `helio-logo.jpg` — brand artwork supplied for Helio Heritage Foods.
 - `turmeric.jpg` — iKshana Productions, [Turmeric root, slices, and powder on wood](https://unsplash.com/photos/turmeric-root-slices-and-powder-on-wood-rbPMN9UMtkg), used under the Unsplash License.
