@@ -3,196 +3,189 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f7f7f2">
-<title>Roots &amp; Reasons | An Indian Journal of Ideas, Food and Culture</title>
-<meta name="description" content="Roots & Reasons is an independent bilingual journal exploring India's food, nutrition, history, culture, agriculture, science and society in English and Marathi.">
+<title>Roots &amp; Reasons | Indian Stories, Food, History &amp; Culture</title>
+<meta name="description" content="Roots &amp; Reasons is a bilingual Indian publication exploring food, nutrition, history, culture, agriculture and society through research-led stories in English and Marathi.">
 <link rel="canonical" href="https://helioheritagefoods.in/roots-and-reasons/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Roots & Reasons">
-<meta property="og:title" content="Roots & Reasons | India's Stories, Thoughtfully Explored">
-<meta property="og:description" content="Research-led stories about India's food, history, culture, agriculture, science and society. In English and Marathi.">
+<meta property="og:site_name" content="Roots &amp; Reasons">
+<meta property="og:title" content="Roots &amp; Reasons | Stories with roots. Knowledge with purpose.">
+<meta property="og:description" content="Research-led stories about India's food, nutrition, history, culture, agriculture and society. In English and Marathi.">
 <meta property="og:url" content="https://helioheritagefoods.in/roots-and-reasons/">
 <meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f8f6f0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Noto+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../brand-theme.css">
 <style>
-:root{--paper:#f7f7f2;--white:#fff;--ink:#20251f;--muted:#60685f;--line:#dce1d7;--green:#315c43;--green-dark:#234532;--lime:#dce8d5;--max:1120px}
+:root{--paper:#f8f6f0;--ink:#24231f;--muted:#625f56;--line:#ded8ca;--accent:#91651e;--card:#fffefa}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "DM Sans","Noto Sans Devanagari",sans-serif}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 "Noto Sans","Noto Sans Devanagari",Arial,sans-serif}
 a{color:inherit}
-button{font:inherit}
-.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:9px 13px;z-index:10}
-.skip:focus{top:12px}
-.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
-.top{border-bottom:1px solid var(--line);background:rgba(247,247,242,.96)}
-.nav{min-height:78px;display:flex;justify-content:space-between;align-items:center;gap:24px}
-.brand{text-decoration:none;display:flex;align-items:center;gap:12px}
-.brand-mark{width:38px;height:38px;border:1.5px solid var(--green);border-radius:50%;display:grid;place-items:center;color:var(--green);font:600 22px "Newsreader",serif}
-.brand-name{font:700 17px "Newsreader",serif;letter-spacing:.01em;display:block}
-.brand-line{display:block;color:var(--muted);font-size:9px;letter-spacing:.16em;text-transform:uppercase}
-.nav-actions{display:flex;align-items:center;gap:22px}
-.nav-link{font-size:12px;font-weight:700;text-decoration:none;color:var(--muted)}
-.nav-link:hover{text-decoration:underline;text-underline-offset:4px}
-.lang{border:1px solid var(--green);background:transparent;color:var(--green-dark);padding:8px 12px;font-size:12px;font-weight:700;cursor:pointer}
-.lang:hover{background:var(--lime)}
-a:focus-visible,button:focus-visible{outline:3px solid #8aa98a;outline-offset:3px}
-.hero{padding:86px 0 76px;border-bottom:1px solid var(--line)}
-.hero-inner{max-width:900px}
-.kicker{font-size:10px;font-weight:700;letter-spacing:.19em;text-transform:uppercase;color:var(--green)}
-h1,h2,h3{font-family:"Newsreader",Georgia,serif;font-weight:600}
-h1{font-size:clamp(3.4rem,8vw,7rem);line-height:.98;letter-spacing:-.045em;margin:22px 0 25px;max-width:850px}
-h1 em{font-weight:500;color:var(--green);font-style:normal}
-.intro{font-size:clamp(17px,2.1vw,21px);line-height:1.65;color:#485148;max-width:760px;margin:0}
-.hero-meta{margin-top:35px;display:flex;align-items:center;gap:13px;flex-wrap:wrap;color:var(--muted);font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-.dot{width:5px;height:5px;border-radius:50%;background:#7c977e}
-.section{padding:64px 0}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:25px}
-.section-head h2{font-size:clamp(2rem,4vw,3rem);margin:7px 0 0;line-height:1.1}
-.section-note{max-width:390px;color:var(--muted);font-size:13px;margin:0}
-.feature{display:grid;grid-template-columns:1.1fr .9fr;border:1px solid var(--line);background:var(--white);min-height:280px}
-.feature-main{padding:clamp(25px,5vw,55px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
-.label{font-size:10px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--green)}
-.feature h3{font-size:clamp(2rem,4vw,3.3rem);line-height:1.08;margin:17px 0 14px;max-width:600px}
-.feature p{font-size:14px;color:var(--muted);max-width:560px;margin:0}
-.feature-side{background:var(--lime);padding:35px;display:flex;flex-direction:column;justify-content:space-between}
-.issue{font:500 clamp(2.6rem,5vw,4.8rem)/.95 "Newsreader",serif;color:var(--green-dark);letter-spacing:-.04em}
-.feature-side p{font-size:13px;line-height:1.7;color:#415646;margin:25px 0 0}
-.soon{display:inline-block;margin-top:24px;padding:8px 11px;background:var(--green);color:#fff;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-.topics{padding:15px 0 76px}
-.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.topic{min-height:170px;padding:25px 24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:transparent}
-.topic-number{font-size:10px;letter-spacing:.14em;color:var(--green);font-weight:700}
-.topic h3{font-size:1.55rem;margin:15px 0 7px;line-height:1.15}
-.topic p{font-size:12px;line-height:1.65;color:var(--muted);margin:0;max-width:280px}
-.principles{background:#e9eee6;padding:55px 0}
-.principle-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
-.principles h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:8px 0 0}
-.principle-list{display:grid;gap:18px}
-.principle{border-bottom:1px solid #cbd6c9;padding-bottom:15px}
-.principle strong{font-size:13px;display:block;margin-bottom:4px}
-.principle p{font-size:12px;color:#566256;margin:0}
-.about{padding:65px 0}
-.about-inner{max-width:750px}
-.about h2{font-size:2.4rem;margin:9px 0 12px}
-.about p{font-size:14px;color:var(--muted)}
-.footer{border-top:1px solid var(--line);padding:23px 0 30px}
-.footer-inner{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
-.footer-brand{font:600 16px "Newsreader",serif}
-.footer small{display:block;color:var(--muted);font-size:10px;margin-top:3px}
-.footer-links{display:flex;gap:18px;flex-wrap:wrap}
-.footer-links a{font-size:11px;color:var(--muted);text-decoration:none}
-.footer-links a:hover{text-decoration:underline}
-body.lang-mr{font-family:"Noto Sans Devanagari","DM Sans",sans-serif}
-body.lang-mr h1,body.lang-mr h2,body.lang-mr h3{letter-spacing:0;line-height:1.35}
-@media(max-width:760px){.wrap{width:min(100% - 34px,var(--max))}.nav{min-height:70px}.nav-actions{gap:12px}.hero{padding:62px 0 55px}.feature{grid-template-columns:1fr}.feature-side{min-height:210px}.topic-grid{grid-template-columns:repeat(2,1fr)}.principle-grid{grid-template-columns:1fr;gap:25px}.section{padding:48px 0}}
-@media(max-width:520px){.nav-link{display:none}.brand-name{font-size:15px}.hero{padding:48px 0 45px}h1{font-size:3.35rem}.section-head{display:block}.section-note{margin-top:12px}.topic-grid{grid-template-columns:1fr}.topic{min-height:0;padding:22px}.footer-inner{align-items:flex-start;flex-direction:column}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+button,input{font:inherit}
+.skip{position:absolute;left:16px;top:-60px;z-index:10;padding:9px 13px;background:var(--ink);color:#fff}.skip:focus{top:12px}
+.wrap{max-width:1160px;margin:auto;padding:28px 28px 0}
+.masthead{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:4px 0 22px;border-bottom:1px solid var(--line)}
+.brand{font-size:12px;letter-spacing:.16em;font-weight:800;text-decoration:none}
+.mast-actions{display:flex;align-items:center;gap:18px}
+.home-link{font-size:13px;text-decoration:none;color:var(--muted)}
+.lang{border:1px solid #87775d;background:transparent;color:var(--ink);padding:7px 12px;cursor:pointer;font-weight:700;font-size:13px}
+.lang:hover{background:#eee8dc}
+.hero{padding:54px 0 40px;max-width:850px}
+.eyebrow,.tag{font-size:11px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:var(--accent)}
+h1,h2{font-family:"Lora",Georgia,serif;font-weight:600}
+h1{font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.08;letter-spacing:-.035em;margin:15px 0 18px;max-width:850px}
+.hero p{max-width:720px;font-size:clamp(1rem,2vw,1.15rem);color:#4d4a42;margin:0}
+.hero-note{margin-top:22px;font-size:12px!important;letter-spacing:.04em;color:var(--muted)!important}
+.featured{display:grid;grid-template-columns:1.12fr .88fr;background:#eae4d7;border:1px solid #d9d0bf;min-height:360px}
+.featured-media{min-height:360px;overflow:hidden}
+.featured-media img{width:100%;height:100%;min-height:360px;object-fit:cover;display:block}
+.featured-copy{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.featured h2{font-size:clamp(1.8rem,3.5vw,2.7rem);line-height:1.2;margin:14px 0}
+.featured p{color:#4c493f;font-size:14px;line-height:1.85;margin:0}
+.featured-link{display:inline-flex;align-items:center;gap:9px;margin-top:24px;padding-bottom:4px;border-bottom:1px solid var(--accent);font-size:13px;font-weight:700;text-decoration:none}
+.featured-link:hover{gap:14px}
+.library{padding:54px 0 70px}
+.library-head{display:flex;justify-content:space-between;align-items:end;gap:22px;margin-bottom:20px}
+.library h2{font-size:clamp(1.8rem,3vw,2.4rem);margin:5px 0 0}
+.count{font-size:12px;color:var(--muted);white-space:nowrap}
+.tools{display:flex;justify-content:space-between;align-items:center;gap:18px;margin:22px 0 25px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter{border:1px solid var(--line);background:transparent;color:var(--ink);padding:7px 12px;font-size:12px;cursor:pointer}
+.filter[aria-pressed=true],.filter:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.search{width:min(100%,290px);border:1px solid var(--line);background:var(--card);padding:9px 12px;font-size:13px;color:var(--ink)}
+.filter:focus-visible,.search:focus-visible,.lang:focus-visible,a:focus-visible{outline:3px solid #b98b42;outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);min-width:0;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(50,42,26,.07)}
+.card img{width:100%;height:230px;display:block;object-fit:cover;background:#e8e1d4}
+.card-copy{padding:21px 22px 23px;display:flex;flex:1;flex-direction:column;align-items:flex-start}
+.card h3{font:600 1.45rem/1.3 "Lora",Georgia,serif;margin:10px 0}
+.card h3 a{text-decoration:none}
+.card h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:4px}
+.card p{font-size:13px;line-height:1.8;color:var(--muted);margin:0 0 18px}
+.card .read{margin-top:auto;font-size:12px;font-weight:800;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:3px}
+.empty{display:none;padding:34px 18px;text-align:center;border:1px dashed var(--line);color:var(--muted);font-size:14px}
+.footer{border-top:1px solid var(--line);padding:20px 0 28px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+.footer a{text-decoration:none}
+@media(max-width:760px){.wrap{padding:20px 17px 0}.hero{padding:38px 0 30px}.featured{grid-template-columns:1fr}.featured-media,.featured-media img{min-height:0;height:235px}.featured-copy{padding:24px}.tools{align-items:stretch;flex-direction:column}.search{width:100%}.grid{gap:14px}.card img{height:190px}.card-copy{padding:17px}}
+@media(max-width:520px){.masthead{align-items:flex-start}.mast-actions{gap:10px}.home-link{display:none}h1{font-size:2.65rem}.library{padding:42px 0 48px}.library-head{align-items:flex-start;flex-direction:column;gap:3px}.grid{grid-template-columns:1fr}.card img{height:215px}.footer{flex-direction:column;gap:4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.featured-link{transition:none}.card:hover{transform:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#main"><span data-en="Skip to content" data-mr="मजकुराकडे जा">Skip to content</span></a>
-<header class="top">
-  <div class="wrap nav">
-    <a class="brand" href="/roots-and-reasons/" aria-label="Roots and Reasons home">
-      <span class="brand-mark" aria-hidden="true">R</span>
-      <span><span class="brand-name">Roots &amp; Reasons</span><span class="brand-line" data-en="An Indian journal" data-mr="भारतीय विचारमंच">An Indian journal</span></span>
-    </a>
-    <nav class="nav-actions" aria-label="Main navigation">
-      <a class="nav-link" href="/" data-en="Helio website" data-mr="हेलिओ वेबसाइट">Helio website</a>
-      <a class="nav-link" href="/blog/" data-en="Helio Journal" data-mr="हेलिओ लेखसंग्रह">Helio Journal</a>
-      <button class="lang" type="button" aria-label="Switch to Marathi">मराठी</button>
-    </nav>
-  </div>
+<a class="skip" href="#stories"><span data-en="Skip to stories" data-mr="लेखांकडे जा">Skip to stories</span></a>
+<main class="wrap">
+<header class="masthead">
+<a class="brand" href="/roots-and-reasons/">ROOTS &amp; REASONS</a>
+<div class="mast-actions"><a class="home-link" href="/" data-en="Main website" data-mr="मुख्य वेबसाइट">Main website</a><button class="lang" type="button" aria-label="Switch to Marathi">मराठी</button></div>
 </header>
-<main id="main">
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="kicker" data-en="A BILINGUAL INDIAN PUBLICATION" data-mr="एक द्विभाषिक भारतीय प्रकाशन">A BILINGUAL INDIAN PUBLICATION</div>
-      <h1><span data-en="Look closer." data-mr="जरा खोलात पाहूया.">Look closer.</span><br><em data-en="Understand deeper." data-mr="अधिक समजून घेऊया.">Understand deeper.</em></h1>
-      <p class="intro" data-en="Roots & Reasons explores the ideas, evidence and lived traditions that shape India. Thoughtful stories on food, health, history, culture, agriculture, science and society — in English and Marathi." data-mr="भारताला आकार देणारे विचार, पुरावे आणि जगत्या परंपरा यांचा शोध म्हणजे Roots & Reasons. अन्न, आरोग्य, इतिहास, संस्कृती, शेती, विज्ञान आणि समाज यांवरील अभ्यासपूर्ण लेख — मराठी आणि इंग्रजीत.">Roots &amp; Reasons explores the ideas, evidence and lived traditions that shape India. Thoughtful stories on food, health, history, culture, agriculture, science and society — in English and Marathi.</p>
-      <div class="hero-meta"><span data-en="INDIA, IN MANY VOICES" data-mr="अनेक आवाजांमधून भारत">INDIA, IN MANY VOICES</span><span class="dot"></span><span data-en="RESEARCH-LED STORIES" data-mr="संशोधनाधारित लेख">RESEARCH-LED STORIES</span><span class="dot"></span><span data-en="ENGLISH · मराठी" data-mr="ENGLISH · मराठी">ENGLISH · मराठी</span></div>
-    </div>
-  </section>
-  <section class="section" aria-labelledby="featured-heading">
-    <div class="wrap">
-      <div class="section-head">
-        <div><div class="kicker" data-en="THE FIRST FEATURE" data-mr="पहिला विशेष लेख">THE FIRST FEATURE</div><h2 id="featured-heading" data-en="A publication begins with a question." data-mr="प्रत्येक प्रकाशनाची सुरुवात एका प्रश्नाने.">A publication begins with a question.</h2></div>
-        <p class="section-note" data-en="Our opening feature is being researched. We will publish it only when the evidence, references and language are ready." data-mr="आमच्या पहिल्या विशेष लेखावर संशोधन सुरू आहे. पुरावे, संदर्भ आणि भाषा तपासून पूर्ण झाल्यावरच तो प्रकाशित केला जाईल.">Our opening feature is being researched. We will publish it only when the evidence, references and language are ready.</p>
-      </div>
-      <article class="feature">
-        <div class="feature-main">
-          <span class="label" data-en="FOOD · NUTRITION · SCIENCE" data-mr="अन्न · पोषण · विज्ञान">FOOD · NUTRITION · SCIENCE</span>
-          <h3 data-en="The Healthy Indian Plate: What Should We Eat, and Why?" data-mr="आरोग्यदायी भारतीय ताट : आपण काय खावे आणि का?">The Healthy Indian Plate: What Should We Eat, and Why?</h3>
-          <p data-en="A practical, evidence-based exploration of everyday Indian food — regional diversity, balanced meals and what nutrition science actually tells us." data-mr="भारतीय रोजच्या आहाराचा पुराव्यांवर आधारित अभ्यास — प्रादेशिक वैविध्य, संतुलित जेवण आणि पोषणशास्त्र नेमके काय सांगते?">A practical, evidence-based exploration of everyday Indian food — regional diversity, balanced meals and what nutrition science actually tells us.</p>
-          <span class="soon" data-en="COMING SOON · RESEARCH IN PROGRESS" data-mr="लवकरच · संशोधन सुरू आहे">COMING SOON · RESEARCH IN PROGRESS</span>
-        </div>
-        <aside class="feature-side">
-          <div class="issue" aria-hidden="true">01</div>
-          <div><div class="label" data-en="OUR EDITORIAL STANDARD" data-mr="आमची संपादकीय भूमिका">OUR EDITORIAL STANDARD</div><p data-en="No shortcuts with facts. No miracle claims. Sources readers can check. Marathi that reads naturally, not mechanically translated." data-mr="तथ्यांबाबत तडजोड नाही. चमत्कारिक दावे नाहीत. वाचकांना तपासता येतील असे संदर्भ. यांत्रिक भाषांतराऐवजी सहज, नैसर्गिक मराठी.">No shortcuts with facts. No miracle claims. Sources readers can check. Marathi that reads naturally, not mechanically translated.</p></div>
-        </aside>
-      </article>
-    </div>
-  </section>
-  <section class="topics" aria-labelledby="topics-heading">
-    <div class="wrap">
-      <div class="section-head">
-        <div><div class="kicker" data-en="OUR AREAS OF EXPLORATION" data-mr="आमचे अभ्यासविषय">OUR AREAS OF EXPLORATION</div><h2 id="topics-heading" data-en="India, through many lenses." data-mr="अनेक दृष्टिकोनांतून भारत.">India, through many lenses.</h2></div>
-        <p class="section-note" data-en="A national outlook, with attention to regional voices, local knowledge and differences across communities." data-mr="प्रादेशिक आवाज, स्थानिक ज्ञान आणि विविध समुदायांमधील वेगळेपण जपणारा राष्ट्रीय दृष्टिकोन.">A national outlook, with attention to regional voices, local knowledge and differences across communities.</p>
-      </div>
-      <div class="topic-grid">
-        <article class="topic"><span class="topic-number">01 / FOOD</span><h3 data-en="Food & Nutrition" data-mr="अन्न आणि पोषण">Food &amp; Nutrition</h3><p data-en="Indian diets, food traditions, ingredients and nutrition evidence." data-mr="भारतीय आहार, खाद्यपरंपरा, घटकपदार्थ आणि पोषणविषयक पुरावे.">Indian diets, food traditions, ingredients and nutrition evidence.</p></article>
-        <article class="topic"><span class="topic-number">02 / PAST</span><h3 data-en="History & Heritage" data-mr="इतिहास आणि वारसा">History &amp; Heritage</h3><p data-en="Archives, monuments, regional histories and the making of modern India." data-mr="अभिलेख, स्मारके, प्रादेशिक इतिहास आणि आधुनिक भारताची जडणघडण.">Archives, monuments, regional histories and the making of modern India.</p></article>
-        <article class="topic"><span class="topic-number">03 / CULTURE</span><h3 data-en="Culture & Traditions" data-mr="संस्कृती आणि परंपरा">Culture &amp; Traditions</h3><p data-en="Festivals, languages, arts, customs and living cultural practices." data-mr="सण, भाषा, कला, रीतिरिवाज आणि जगत्या सांस्कृतिक परंपरा.">Festivals, languages, arts, customs and living cultural practices.</p></article>
-        <article class="topic"><span class="topic-number">04 / LAND</span><h3 data-en="Agriculture & Rural India" data-mr="शेती आणि ग्रामीण भारत">Agriculture &amp; Rural India</h3><p data-en="Crops, farming systems, markets, livelihoods and rural change." data-mr="पिके, शेतीपद्धती, बाजारपेठा, उपजीविका आणि ग्रामीण बदल.">Crops, farming systems, markets, livelihoods and rural change.</p></article>
-        <article class="topic"><span class="topic-number">05 / DISCOVERY</span><h3 data-en="Science & Society" data-mr="विज्ञान आणि समाज">Science &amp; Society</h3><p data-en="Research explained, public health, environment and technology in everyday life." data-mr="संशोधनाची सोपी मांडणी, सार्वजनिक आरोग्य, पर्यावरण आणि दैनंदिन जीवनातील तंत्रज्ञान.">Research explained, public health, environment and technology in everyday life.</p></article>
-        <article class="topic"><span class="topic-number">06 / PEOPLE</span><h3 data-en="Places & People" data-mr="स्थळे आणि माणसे">Places &amp; People</h3><p data-en="Landscapes, journeys, biographies and stories of communities across India." data-mr="भारतभरातील प्रदेश, प्रवास, चरित्रे आणि समुदायांच्या कथा.">Landscapes, journeys, biographies and stories of communities across India.</p></article>
-      </div>
-    </div>
-  </section>
-  <section class="principles">
-    <div class="wrap principle-grid">
-      <div><div class="kicker" data-en="HOW WE WORK" data-mr="आमची कार्यपद्धती">HOW WE WORK</div><h2 data-en="Curiosity is welcome. Evidence matters." data-mr="जिज्ञासेला वाव. पुराव्यांना महत्त्व.">Curiosity is welcome. Evidence matters.</h2></div>
-      <div class="principle-list">
-        <div class="principle"><strong data-en="Research before publishing" data-mr="प्रकाशनापूर्वी संशोधन">Research before publishing</strong><p data-en="We prioritise primary records, official data and peer-reviewed research wherever relevant." data-mr="शक्य तिथे मूळ नोंदी, अधिकृत आकडेवारी आणि तज्ज्ञ-परीक्षित संशोधनाला प्राधान्य.">We prioritise primary records, official data and peer-reviewed research wherever relevant.</p></div>
-        <div class="principle"><strong data-en="Context over sensationalism" data-mr="सनसनाटीपणापेक्षा संदर्भ">Context over sensationalism</strong><p data-en="We distinguish documented facts, interpretation, oral history and claims that remain uncertain." data-mr="नोंदवलेली तथ्ये, विश्लेषण, मौखिक इतिहास आणि अनिश्चित दावे यांत स्पष्ट फरक ठेवतो.">We distinguish documented facts, interpretation, oral history and claims that remain uncertain.</p></div>
-        <div class="principle"><strong data-en="Two languages, equal care" data-mr="दोन्ही भाषांना समान महत्त्व">Two languages, equal care</strong><p data-en="English and Marathi editions are written and reviewed for clarity, accuracy and natural expression." data-mr="इंग्रजी आणि मराठी लेख स्पष्टता, अचूकता आणि नैसर्गिक अभिव्यक्ती लक्षात घेऊन तयार केले जातील.">English and Marathi editions are written and reviewed for clarity, accuracy and natural expression.</p></div>
-      </div>
-    </div>
-  </section>
-  <section class="about">
-    <div class="wrap about-inner">
-      <div class="kicker" data-en="ABOUT ROOTS & REASONS" data-mr="ROOTS & REASONS विषयी">ABOUT ROOTS &amp; REASONS</div>
-      <h2 data-en="A new independent editorial space." data-mr="एक स्वतंत्र संपादकीय व्यासपीठ.">A new independent editorial space.</h2>
-      <p data-en="Roots & Reasons is a distinct publication hosted on the Helio Heritage Foods website. It has its own editorial identity and national scope; it is separate from the Helio Journal and from the food business. Its purpose is to make useful, well-sourced knowledge accessible to readers across India." data-mr="Roots & Reasons हे Helio Heritage Foods च्या वेबसाइटवर असलेले स्वतंत्र प्रकाशन आहे. याची संपादकीय ओळख आणि राष्ट्रीय व्याप्ती वेगळी आहे; हे Helio Journal आणि खाद्यव्यवसायापासून स्वतंत्र आहे. भारतभरातील वाचकांना उपयुक्त, संदर्भाधारित माहिती उपलब्ध करून देणे हा याचा उद्देश आहे.">Roots &amp; Reasons is a distinct publication hosted on the Helio Heritage Foods website. It has its own editorial identity and national scope; it is separate from the Helio Journal and from the food business. Its purpose is to make useful, well-sourced knowledge accessible to readers across India.</p>
-    </div>
-  </section>
+<section class="hero" aria-labelledby="page-title">
+<p class="eyebrow" data-en="AN INDIAN JOURNAL · ENGLISH & MARATHI" data-mr="भारतीय लेखमंच · इंग्रजी आणि मराठी">AN INDIAN JOURNAL · ENGLISH & MARATHI</p>
+<h1 id="page-title" data-en="Look closer. Understand deeper." data-mr="मुळांचा शोध. विचारांची सखोलता.">Look closer. Understand deeper.</h1>
+<p data-en="Roots & Reasons explores India's food, nutrition, history, culture, agriculture, science and society through careful research and lived experience. Published in English and Marathi." data-mr="अन्न, पोषण, इतिहास, संस्कृती, शेती, विज्ञान आणि समाज यांचा संशोधनाधारित मागोवा म्हणजे Roots & Reasons. इंग्रजी आणि मराठी या दोन्ही भाषांत.">A journal of the places, food traditions and everyday knowledge that shape our world. We bring together careful research, local memory and practical kitchen notes.</p>
+<p class="hero-note" data-en="INDIA, IN MANY VOICES · RESEARCH-LED STORIES" data-mr="अनेक आवाजांमधून भारत · संशोधनाधारित लेख">INDIA, IN MANY VOICES · RESEARCH-LED STORIES</p>
+</section>
+<section class="featured" aria-labelledby="featured-title">
+<div class="featured-media"><img src="/assets/turambe-farmland.jpg" alt="Farmland and green landscape around Turambe, Radhanagari" fetchpriority="high"></div>
+<div class="featured-copy">
+<span class="tag" data-en="FEATURED · HISTORY & HERITAGE" data-mr="विशेष लेख · इतिहास आणि वारसा">FEATURED · HISTORY & HERITAGE</span>
+<h2 id="featured-title"><span data-en="Turambe Through the Centuries" data-mr="शतकांच्या प्रवासातलं तुरंबे">Turambe Through the Centuries</span></h2>
+<p data-en="A journey into the documented past of Turambe, beginning with the 12th-century inscription that records the place-name Torambage, identified by epigraphists with modern Turambe." data-mr="तुरंबेच्या नोंदबद्ध इतिहासाचा मागोवा. बाराव्या शतकातील शिलालेखात आलेल्या ‘तोरंबगे’ या नावापासून सुरू होणारा हा संशोधनप्रवास.">A journey into the documented past of Turambe, beginning with the 12th-century inscription that records the place-name Torambage, identified by epigraphists with modern Turambe.</p>
+<a class="featured-link" href="/blog/turambe-history.html"><span data-en="Explore the history" data-mr="इतिहास वाचा">Explore the history</span><span aria-hidden="true">→</span></a>
+</div>
+</section>
+<section class="library" id="stories" aria-labelledby="stories-title">
+<div class="library-head">
+<div><p class="eyebrow" data-en="EXPLORE THE PUBLICATION" data-mr="लेख वाचायला सुरुवात करा">EXPLORE THE PUBLICATION</p><h2 id="stories-title" data-en="Stories from India and its regions" data-mr="भारताच्या विविध भागांतील लेख">Stories from India and its regions</h2></div>
+<span class="count" id="storyCount" aria-live="polite">2 STORIES</span>
+</div>
+<div class="tools">
+<div class="filters" role="group" aria-label="Filter stories">
+<button class="filter" type="button" data-filter="all" aria-pressed="true"><span data-en="All stories" data-mr="सर्व लेख">All stories</span></button>
+<button class="filter" type="button" data-filter="ingredients" aria-pressed="false"><span data-en="Ingredients" data-mr="अन्नघटक">Ingredients</span></button>
+<button class="filter" type="button" data-filter="cooking" aria-pressed="false"><span data-en="Food & Nutrition" data-mr="अन्न आणि पोषण">Food &amp; Nutrition</span></button>\n<button class="filter" type="button" data-filter="heritage" aria-pressed="false"><span data-en="History & Culture" data-mr="इतिहास आणि संस्कृती">History &amp; Culture</span></button>
+</div>
+<label><span class="skip" data-en="Search stories" data-mr="लेख शोधा">Search stories</span><input class="search" id="storySearch" type="search" placeholder="Search the journal…" aria-label="Search stories" data-placeholder-en="Search the journal…" data-placeholder-mr="लेख शोधा…"></label>
+</div>
+<div class="grid" id="storyGrid">
+<article class="card" data-category="heritage" data-search-en="Kolhapur food history cuisine agriculture rice nachni jowar sugarcane jaggery tambda pandhra rassa misal" data-search-mr="कोल्हापूर खाद्यसंस्कृती इतिहास शेती भात नाचणी ज्वारी ऊस गूळ तांबडा रस्सा पांढरा रस्सा मिसळ">
+<img src="/assets/red-chilli.jpg" alt="Red chillies, an important ingredient in Kolhapur food culture" loading="lazy" decoding="async">
+<div class="card-copy"><span class="tag" data-en="KOLHAPUR · FOOD HISTORY" data-mr="कोल्हापूर · खाद्यइतिहास">KOLHAPUR · FOOD HISTORY</span>
+<h3><a href="/blog/history-of-food-culture-kolhapur.html" data-en="The History of Food Culture in Kolhapur" data-mr="कोल्हापूरच्या खाद्यसंस्कृतीचा इतिहास">The History of Food Culture in Kolhapur</a></h3>
+<p data-en="From ancient agriculture and Deccan trade to rice, millets, jaggery, tambda rassa and today's kitchens — a researched district-wide story." data-mr="प्राचीन शेती आणि दख्खनच्या व्यापारापासून भात, नाचणी, गूळ, तांबडा रस्सा आणि आजच्या स्वयंपाकघरांपर्यंतचा संदर्भाधारित मागोवा.">From ancient agriculture and Deccan trade to rice, millets, jaggery, tambda rassa and today's kitchens — a researched district-wide story.</p>
+<a class="read" href="/blog/history-of-food-culture-kolhapur.html"><span data-en="Read article" data-mr="लेख वाचा">Read article</span> →</a></div>
+</article>
+\n<article class="card" data-category="heritage" data-search-en="Kolhapur district urus jatra yatra utsav festivals twelve talukas Ambabai Jyotiba Vishalgad Narsobawadi Khidrapur Kumbhoj" data-search-mr="कोल्हापूर जिल्हा उरूस जत्रा यात्रा उत्सव बारा तालुके अंबाबाई ज्योतिबा विशाळगड नरसोबावाडी खिद्रापूर कुंभोज">
+<img src="https://www.shreejyotiba.com/img/Img3.jpg" alt="Chaitra Yatra at Jyotiba temple" loading="lazy" decoding="async">
+<div class="card-copy"><span class="tag" data-en="KOLHAPUR · LIVING CULTURE" data-mr="कोल्हापूर · लोकसंस्कृती">KOLHAPUR · LIVING CULTURE</span>
+<h3><a href="/blog/kolhapur-jatra-urus-utsav.html" data-en="Urus, Jatra and Yatra: The Festival Traditions of Kolhapur" data-mr="उरूस, जत्रा आणि यात्रा : कोल्हापूरच्या उत्सवपरंपरा">Urus, Jatra and Yatra: The Festival Traditions of Kolhapur</a></h3>
+<p data-en="A district-wide guide to the origins, meaning and community importance of fairs and festivals across all 12 talukas." data-mr="सर्व १२ तालुक्यांतील जत्रा, यात्रा, उरूस आणि उत्सवांचा उगम, महत्त्व आणि लोकजीवनाशी असलेला संबंध समजून घ्या.">A district-wide guide to the origins, meaning and community importance of fairs and festivals across all 12 talukas.</p>
+<a class="read" href="/blog/kolhapur-jatra-urus-utsav.html"><span data-en="Read article" data-mr="लेख वाचा">Read article</span> →</a></div>
+</article>
+<article class="card" data-category="ingredients" data-search-en="turmeric powder quality purity label sourcing testing home tests" data-search-mr="हळद गुणवत्ता शुद्धता पाकीट स्रोत तपासणी चाचणी">
+<img src="/assets/turmeric-roots.jpg" alt="Fresh turmeric roots" loading="lazy" decoding="async">
+<div class="card-copy"><span class="tag" data-en="TURMERIC · BUYING GUIDE" data-mr="हळद · खरेदीविषयी मार्गदर्शन">TURMERIC · BUYING GUIDE</span>
+<h3><a href="/blog/how-to-check-turmeric-quality.html" data-en="How to Check Turmeric Powder Quality" data-mr="हळदीची गुणवत्ता कशी तपासावी?">How to Check Turmeric Powder Quality</a></h3>
+<p data-en="Learn what to look for on a label, what to ask about sourcing, and why a quick home test cannot prove purity." data-mr="पाकिटावर कोणती माहिती पाहावी, हळदीच्या स्रोताबद्दल काय विचारावं आणि घरगुती चाचण्यांनी शुद्धता का सिद्ध होत नाही, हे जाणून घ्या.">Learn what to look for on a label, what to ask about sourcing, and why a quick home test cannot prove purity.</p>
+<a class="read" href="/blog/how-to-check-turmeric-quality.html"><span data-en="Read article" data-mr="लेख वाचा">Read article</span> →</a></div>
+</article>
+<article class="card" data-category="food" data-search-en="turmeric everyday cooking dal vegetables rice khichdi storage" data-search-mr="हळद रोजचा स्वयंपाक डाळ भाजी भात खिचडी साठवण">
+<img src="/assets/turmeric-powder.jpg" alt="Turmeric powder ready for everyday cooking" loading="lazy" decoding="async">
+<div class="card-copy"><span class="tag" data-en="EVERYDAY COOKING" data-mr="रोजचा स्वयंपाक">EVERYDAY COOKING</span>
+<h3><a href="/blog/how-to-use-turmeric-powder.html" data-en="How to Use Turmeric Powder" data-mr="रोजच्या स्वयंपाकात हळद कशी वापरावी?">How to Use Turmeric Powder</a></h3>
+<p data-en="Simple ideas for using turmeric in dal, vegetables, rice and marinades, along with practical storage tips." data-mr="डाळ, भाजी, भात आणि पदार्थ मुरवताना हळद वापरण्याच्या सोप्या पद्धती आणि साठवणीच्या उपयोगी टिप्स.">Simple ideas for using turmeric in dal, vegetables, rice and marinades, along with practical storage tips.</p>
+<a class="read" href="/blog/how-to-use-turmeric-powder.html"><span data-en="Read article" data-mr="लेख वाचा">Read article</span> →</a></div>
+</article>
+</div>
+<p class="empty" id="emptyState" role="status"><span data-en="No stories match your search. Try another word or choose All stories." data-mr="तुमच्या शोधाशी जुळणारे लेख सापडले नाहीत. दुसरा शब्द वापरा किंवा सर्व लेख निवडा.">No stories match your search. Try another word or choose All stories.</span></p>
+</section>
+<footer class="footer"><span>© 2026 Roots &amp; Reasons · An Indian bilingual publication</span><a href="/" data-en="Back to the main website ↑" data-mr="मुख्य वेबसाइटवर परत जा ↑">Back to the main website ↑</a></footer>
 </main>
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <div><span class="footer-brand">Roots &amp; Reasons</span><small data-en="An independent bilingual Indian journal · Hosted on helioheritagefoods.in" data-mr="स्वतंत्र द्विभाषिक भारतीय लेखनमंच · helioheritagefoods.in वर होस्ट केलेले">An independent bilingual Indian journal · Hosted on helioheritagefoods.in</small></div>
-    <nav class="footer-links" aria-label="Footer navigation"><a href="/" data-en="Helio website" data-mr="हेलिओ वेबसाइट">Helio website</a><a href="/blog/" data-en="Helio Journal" data-mr="हेलिओ लेखसंग्रह">Helio Journal</a><a href="/privacy.html" data-en="Privacy" data-mr="गोपनीयता">Privacy</a></nav>
-    <small>© <span id="year">2026</span> Roots &amp; Reasons</small>
-  </div>
-</footer>
 <script>
 (()=> {
-  const button=document.querySelector('.lang');
-  let lang='en';
-  try{lang=localStorage.getItem('roots-reasons-language')==='mr'?'mr':'en'}catch(e){}
-  function setLanguage(next){
-    lang=next;
-    document.documentElement.lang=lang;
-    document.body.classList.toggle('lang-mr',lang==='mr');
-    document.querySelectorAll('[data-en][data-mr]').forEach(el=>{el.innerHTML=el.dataset[lang]});
-    button.textContent=lang==='en'?'मराठी':'English';
-    button.setAttribute('aria-label',lang==='en'?'Switch to Marathi':'Switch to English');
-    try{localStorage.setItem('roots-reasons-language',lang)}catch(e){}
-  }
-  button.addEventListener('click',()=>setLanguage(lang==='en'?'mr':'en'));
-  document.getElementById('year').textContent=new Date().getFullYear();
-  setLanguage(lang);
+ const button=document.querySelector('.lang');
+ const search=document.getElementById('storySearch');
+ const filters=[...document.querySelectorAll('[data-filter]')];
+ const cards=[...document.querySelectorAll('.card')];
+ const empty=document.getElementById('emptyState');
+ const count=document.getElementById('storyCount');
+ let lang='en',active='all';
+ try{lang=localStorage.getItem('hhf-language')==='mr'?'mr':'en'}catch(e){}
+ function applyFilters(){
+  const query=search.value.trim().toLocaleLowerCase();
+  let visible=0;
+  cards.forEach(card=>{
+   const categoryMatch=active==='all'||card.dataset.category===active;
+   const haystack=(card.dataset['search'+(lang==='mr'?'Mr':'En')]+' '+card.innerText).toLocaleLowerCase();
+   const searchMatch=!query||haystack.includes(query);
+   const show=categoryMatch&&searchMatch;
+   card.hidden=!show;
+   if(show)visible++;
+  });
+  empty.style.display=visible?'none':'block';
+  count.textContent=lang==='mr'?visible+' लेख':visible+' '+(visible===1?'STORY':'STORIES');
+ }
+ function setLanguage(next){
+  lang=next;
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-en][data-mr]').forEach(el=>el.textContent=el.dataset[lang]);
+  search.placeholder=search.dataset['placeholder'+(lang==='mr'?'Mr':'En')];
+  search.setAttribute('aria-label',lang==='mr'?'लेख शोधा':'Search stories');
+  button.textContent=lang==='en'?'मराठी':'English';
+  button.setAttribute('aria-label',lang==='en'?'Switch to Marathi':'Switch to English');
+  try{localStorage.setItem('hhf-language',lang)}catch(e){}
+  applyFilters();
+ }
+ button.addEventListener('click',()=>setLanguage(lang==='en'?'mr':'en'));
+ filters.forEach(filter=>filter.addEventListener('click',()=>{
+  active=filter.dataset.filter;
+  filters.forEach(item=>item.setAttribute('aria-pressed',String(item===filter)));
+  applyFilters();
+ }));
+ search.addEventListener('input',applyFilters);
+ setLanguage(lang);
 })();
 </script>
 </body>
