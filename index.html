@@ -16,6 +16,27 @@
 <link rel="stylesheet" href="/brand-theme.css?v=20261225-2">
 <style id="editorial-critical-styles">
 :root{--paper:#f7f4ec;--ink:#292a25;--muted:#68675e;--line:#ded8ca;--accent:#8f4e37;--green:#3d5948;--surface:#fffdf8}
+/* Keep the publication canvas centered at every viewport width. */
+html,body.publication-home{width:100%;min-width:0}
+body.publication-home{display:block}
+body.publication-home>.publication-header,
+body.publication-home>main,
+body.publication-home>.publication-footer{
+  display:block;
+  width:min(1100px,calc(100% - 48px))!important;
+  max-width:1100px;
+  margin-left:auto!important;
+  margin-right:auto!important;
+  position:relative;
+}
+body.publication-home>main{padding-left:0;padding-right:0}
+@media(max-width:620px){
+  body.publication-home>.publication-header,
+  body.publication-home>main,
+  body.publication-home>.publication-footer{
+    width:calc(100% - 32px)!important;
+  }
+}
 *{box-sizing:border-box}html{background:var(--paper);scroll-behavior:smooth}body.publication-home{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "DM Sans","Noto Sans Devanagari",sans-serif}
 .publication-header,.publication-home main,.publication-footer{width:min(1180px,calc(100% - 64px));margin-inline:auto}
 .publication-header{padding-top:22px}.publication-masthead{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:8px 0 20px;border-bottom:1px solid var(--line)}
