@@ -1,20 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://helioheritagefoods.in/</loc></url>
-  <url><loc>https://helioheritagefoods.in/roots-and-reasons/</loc></url>
   <url><loc>https://helioheritagefoods.in/blog/turambe-history.html</loc></url>
   <url><loc>https://helioheritagefoods.in/blog/history-of-food-culture-kolhapur.html</loc></url>
   <url><loc>https://helioheritagefoods.in/blog/healthy-kolhapur-plate.html</loc></url>
   <url><loc>https://helioheritagefoods.in/blog/kolhapur-jatra-urus-utsav.html</loc></url>
-  <url>
-    <loc>https://helioheritagefoods.in/blog/how-to-use-turmeric-powder.html</loc>
-    <lastmod>2026-12-19</lastmod>
-  </url>
+  <url><loc>https://helioheritagefoods.in/blog/how-to-use-turmeric-powder.html</loc></url>
   <url><loc>https://helioheritagefoods.in/blog/how-to-check-turmeric-quality.html</loc></url>
-  <url><loc>https://helioheritagefoods.in/privacy.html</loc></url>
-  <url><loc>https://helioheritagefoods.in/terms.html</loc></url>
-  <url><loc>https://helioheritagefoods.in/shipping-delivery.html</loc></url>
-  <url><loc>https://helioheritagefoods.in/refund-cancellation.html</loc></url>
   <url><loc>https://helioheritagefoods.in/blog/kolhapur-trade-routes.html</loc></url>
   <url><loc>https://helioheritagefoods.in/blog/kolhapur-trade-routes-mr.html</loc></url>
   <url><loc>https://helioheritagefoods.in/blog/lavangi-mirchi.html</loc></url>
@@ -27,4 +19,6 @@
   <url><loc>https://helioheritagefoods.in/blog/rivers-southern-maharashtra-mr.html</loc></url>
   <url><loc>https://helioheritagefoods.in/blog/kolhapuri-masala-history.html</loc></url>
   <url><loc>https://helioheritagefoods.in/blog/kolhapuri-masala-history-mr.html</loc></url>
+  <url><loc>https://helioheritagefoods.in/privacy.html</loc></url>
+  <url><loc>https://helioheritagefoods.in/terms.html</loc></url>
 </urlset>
