@@ -112,7 +112,7 @@ body:has(.policy-list) html[lang="mr"] h2 { font-family: "Noto Sans Devanagari",
    HELIO HERITAGE FOODS — EDITORIAL DESIGN SYSTEM
    Shared by the homepage and the existing article archive.
    ========================================================= */
-:root{--hh-paper:#f3efe5;--hh-ink:#302f29;--hh-muted:#6b675d;--hh-line:#d9d2c5;--hh-gold:#b58b35;--hh-rust:#a65f48;--hh-green:#405b49;--hh-card:#faf8f2;--hh-serif:"Lora",Georgia,serif;--hh-sans:"DM Sans","Noto Sans Devanagari",sans-serif}
+:root{--hh-paper:#f3efe5;--hh-ink:#302f29;--hh-muted:#6b675d;--hh-line:#d9d2c5;--hh-gold:#8f570d;--hh-rust:#98452f;--hh-green:#405b49;--hh-card:#faf8f2;--hh-serif:"Lora",Georgia,serif;--hh-sans:"DM Sans","Noto Sans Devanagari",sans-serif}
 html{background:var(--hh-paper);scroll-behavior:smooth;scroll-padding-top:90px}
 body{background:var(--hh-paper)!important;color:var(--hh-ink)!important;font-family:var(--hh-sans)!important;font-size:16px;line-height:1.78;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
 h1,h2,h3,h4{font-family:var(--hh-serif),"Noto Sans Devanagari",Georgia,serif!important;color:var(--hh-ink)!important;letter-spacing:-.025em;line-height:1.22}
