@@ -41,3 +41,11 @@ A previous Lighthouse sample of the then-live production site (not this branch) 
 
 ## Release note
 The static source checks and palette contrast correction are complete. Browser-based visual/runtime QA and external schema validation remain outstanding and should be completed after the production deployment or on a separate preview.
+
+## Follow-up homepage UX polish — 2026-12-25
+- Added the approved Marathi publication tagline: “अन्न, परंपरा आणि आपल्या मातीच्या गोष्टी.” and an English counterpart: “Stories of food, tradition and the land we call home.”
+- Replaced the generic homepage hero wording with a publication-specific headline and revised introductory copy in both languages.
+- Added a cache-busted stylesheet URL and critical inline homepage styles so the primary layout remains styled even if the external stylesheet is delayed or unavailable.
+- Refined responsive homepage layout rules for the masthead, language control, navigation, featured story, filters/search, article cards, topic grid, regional feature and footer.
+- Source-level follow-up checks passed for tagline, new bilingual headline, stylesheet cache-busting, inline fallback styles, language toggle, search and category filters.
+- Browser rendering still needs real desktop/mobile verification. In particular, confirm the live CSS request succeeds and inspect the language switch and story filters in a browser.
