@@ -213,3 +213,33 @@ article p,article li{font-size:17px;line-height:1.9}
 article img{max-width:100%;height:auto}
 .sources,.references{background:#ebe5d9!important;border:1px solid var(--hh-line)!important;padding:clamp(20px,4vw,34px)!important;margin-top:44px!important}
 @media(max-width:640px){.headinner{padding:14px 18px!important;align-items:flex-start!important}.headlinks{gap:10px!important;flex-wrap:wrap!important}.article h1{font-size:2.2rem!important}article p,article li{font-size:16px;line-height:1.85}.footer{font-size:12px}}
+
+/* Article templates share the same editorial reading environment. */
+.sitehead .brand{font-size:0!important;letter-spacing:0!important}
+.sitehead .brand::after{content:"HELIO HERITAGE FOODS";font:700 12px/1.5 var(--hh-sans);letter-spacing:.18em;color:var(--hh-ink)}
+.footer a[href="/roots-and-reasons/"]{font-size:0!important;text-decoration:none}
+.footer a[href="/roots-and-reasons/"]::after{content:"← Helio Heritage Foods";font:600 12px var(--hh-sans);letter-spacing:.02em}
+.hero{background:#e9e3d7!important;border-bottom:1px solid var(--hh-line)!important}
+.hero-inner{max-width:1180px!important;margin:0 auto!important;padding:clamp(38px,6vw,76px) 24px!important;gap:clamp(24px,5vw,58px)!important}
+.hero h1{font-size:clamp(2.25rem,5.2vw,4.4rem)!important;line-height:1.12!important;max-width:850px!important}
+.hero p{max-width:720px;color:var(--hh-muted)!important}
+.heroimg,.hero-photo{border:1px solid var(--hh-line)!important;overflow:hidden}
+.heroimg img,.hero-photo img{display:block;width:100%;height:auto;max-height:540px;object-fit:cover}
+.article{max-width:760px!important;margin:0 auto!important;padding:38px 24px 70px!important}
+.article h2{font-size:clamp(1.55rem,3.2vw,2.15rem)!important;line-height:1.25!important;margin:2.3em 0 .7em!important}
+.article h3{font-size:1.3rem!important;line-height:1.35!important;margin:1.7em 0 .55em!important}
+.article p,.article li{font-size:17px!important;line-height:1.92!important;color:#3d3a33}
+.article figure{margin:28px 0!important}
+.article figure img{display:block;width:100%;height:auto}
+.article figcaption{font-size:12px;color:var(--hh-muted);line-height:1.6;margin-top:8px}
+.toc{background:#ebe5d9!important;border:1px solid var(--hh-line)!important;padding:22px 26px!important;margin:26px 0 38px!important}
+.toc h2,.toc h3{margin-top:0!important;font-size:1.2rem!important}
+.toc a{font-size:13px}
+.article-utility{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:20px 0;color:var(--hh-muted);font-size:12px}
+.sources{max-width:760px!important;margin:36px auto 60px!important;background:#ebe5d9!important;border:1px solid var(--hh-line)!important;padding:clamp(20px,4vw,34px)!important}
+.sources h2{font-size:1.6rem!important;margin-top:0!important}
+.sources li{font-size:14px!important;line-height:1.8!important}
+.disclaimer{font-size:13px!important;color:var(--hh-muted)!important}
+.reading-progress,.progress{position:fixed;z-index:999;top:0;left:0;height:3px;background:var(--hh-gold)!important}
+@media(max-width:700px){.hero-inner{padding:34px 18px!important;display:block!important}.hero h1{font-size:2.3rem!important}.heroimg,.hero-photo{margin-top:24px}.article{padding:28px 20px 50px!important}.article p,.article li{font-size:16px!important;line-height:1.86!important}.toc{padding:18px!important}}
+.editorial-grid .card[hidden]{display:none!important}
