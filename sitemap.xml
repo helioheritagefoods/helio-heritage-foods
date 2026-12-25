@@ -75,4 +75,24 @@
   <url>
     <loc>https://helioheritagefoods.in/blog/turambe-history.html</loc>
   </url>
+  <url>
+    <loc>https://helioheritagefoods.in/blog/maharashtra-ambil-fermented-millet-drink.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://helioheritagefoods.in/blog/maharashtra-ambil-fermented-millet-drink.html"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://helioheritagefoods.in/blog/maharashtra-ambil-fermented-millet-drink-mr.html"/>
+  </url>
+  <url>
+    <loc>https://helioheritagefoods.in/blog/maharashtra-ambil-fermented-millet-drink-mr.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://helioheritagefoods.in/blog/maharashtra-ambil-fermented-millet-drink.html"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://helioheritagefoods.in/blog/maharashtra-ambil-fermented-millet-drink-mr.html"/>
+  </url>
+  <url>
+    <loc>https://helioheritagefoods.in/blog/tambda-pandhra-rassa-kolhapur.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://helioheritagefoods.in/blog/tambda-pandhra-rassa-kolhapur.html"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://helioheritagefoods.in/blog/tambda-pandhra-rassa-kolhapur-mr.html"/>
+  </url>
+  <url>
+    <loc>https://helioheritagefoods.in/blog/tambda-pandhra-rassa-kolhapur-mr.html</loc>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://helioheritagefoods.in/blog/tambda-pandhra-rassa-kolhapur.html"/>
+    <xhtml:link rel="alternate" hreflang="mr-IN" href="https://helioheritagefoods.in/blog/tambda-pandhra-rassa-kolhapur-mr.html"/>
+  </url>
 </urlset>
