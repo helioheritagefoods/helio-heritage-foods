@@ -1,6 +1,6 @@
 # HELIO HERITAGE FOODS
 
-One-page bilingual website for HELIO HERITAGE FOODS.
+A bilingual editorial publication exploring food, history, heritage and culture, beginning with Kolhapur and western Maharashtra and extending to stories from across India.
 
 ## Technologies
 
@@ -21,9 +21,9 @@ Do not merge unreviewed changes into `main`: production deployment is automatic 
 
 Photo sources and license notes are in [`assets/IMAGE-CREDITS.md`](assets/IMAGE-CREDITS.md).
 
-## Project documentation
+## Editorial standards
 
-- [Website audit](WEBSITE_AUDIT.md)
-- [Test report](TEST_REPORT.md)
-- [Deployment guide](DEPLOYMENT_GUIDE.md)
-- [Changelog](CHANGELOG.md)
+- Research and verify claims before publication; distinguish documented evidence, interpretation and oral tradition.
+- Write naturally in English and idiomatic Marathi; do not translate mechanically.
+- Cite credible primary and secondary sources, and record image credits and licences.
+- Keep SEO reader-first and avoid unsupported claims or keyword stuffing.
