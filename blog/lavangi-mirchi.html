@@ -38,12 +38,18 @@ h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600}h1{font-size:clamp(2.4re
 .disclaimer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;margin-top:24px}
 .footer{max-width:1160px;margin:auto;padding:20px 24px 30px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
 figure{margin:0}figcaption a{color:inherit}
+.headlinks .language-switch{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:7px 13px;border:1px solid #52644f;border-radius:2px;background:#f7f4ec;color:#344a3b;text-decoration:none;font-weight:700;transition:background .18s ease,color .18s ease,transform .18s ease}
+.headlinks .language-switch:hover{background:#344a3b;color:#fff;transform:translateY(-1px)}
+body{animation:edition-enter .24s ease both}
+@keyframes edition-enter{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+body.language-leaving{opacity:0;transform:translateY(4px);transition:opacity .16s ease,transform .16s ease}
+@media(prefers-reduced-motion:reduce){body{animation:none}body.language-leaving{opacity:1;transform:none;transition:none}.headlinks .language-switch{transition:none}}
 @media(max-width:800px){.layout{grid-template-columns:1fr;gap:24px;margin-top:28px}.toc{position:static;max-height:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px}.toc strong{grid-column:1/-1}.hero-inner{padding:38px 18px 28px}.layout{padding:0 18px}.caption{padding:0 18px}.headinner{padding:13px 18px}}
 @media(max-width:520px){.headlinks{gap:10px}.headlinks a:first-child{display:none}h1{font-size:2.45rem}.dek{font-size:16px}.toc{grid-template-columns:1fr 1fr}.article h2{margin-top:34px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Lavangi Mirchi: From Regional Crop to a Distinctive Culinary Ingredient","description":"The story of Lavangi chilli through regional food identity, historical cultivation records, capsaicin research, post-harvest handling and the limits of what the evidence can prove.","url":"https://helioheritagefoods.in/blog/lavangi-mirchi.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://helioheritagefoods.in/blog/lavangi-mirchi.html"},"inLanguage":"en-IN","publisher":{"@type":"Organization","@id":"https://helioheritagefoods.in/#organization","name":"Helio Heritage Foods","url":"https://helioheritagefoods.in/"},"image":"https://images.pexels.com/photos/12028962/pexels-photo-12028962.jpeg?auto=compress&cs=tinysrgb&w=1600"}</script>
 </head>
-<body><header class="sitehead"><div class="headinner"><a class="brand" href="/">HELIO HERITAGE FOODS</a><nav class="headlinks"><a href="/blog/lavangi-mirchi-mr.html">मराठी आवृत्ती</a><a href="/">All stories</a><a href="/">Main website</a></nav></div></header>
+<body><header class="sitehead"><div class="headinner"><a class="brand" href="/">HELIO HERITAGE FOODS</a><nav class="headlinks"><a class="language-switch" data-language-switch href="/blog/lavangi-mirchi-mr.html">मराठी आवृत्ती</a><a href="/">All stories</a><a href="/">Main website</a></nav></div></header>
 <section class="hero"><div class="hero-inner"><p class="eyebrow">INGREDIENTS & AGRICULTURE · RESEARCH-LED FEATURE</p><h1>Lavangi Mirchi: From Regional Crop to a Distinctive Culinary Ingredient</h1><p class="dek">The story of Lavangi chilli through regional food identity, historical cultivation records, capsaicin research, post-harvest handling and the limits of what the evidence can prove.</p><p class="byline">Helio Heritage Foods · English edition · Research and editorial synthesis</p></div></section>
 <figure><img class="heroimg" src="https://images.pexels.com/photos/12028962/pexels-photo-12028962.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Dried red chillies displayed at a market; illustrative chilli photograph, not an identified Lavangi sample" fetchpriority="high"><figcaption class="caption">Dried chillies at a market. This is an illustrative photograph and does not identify a Lavangi variety or a Kolhapur market sample. Photo: Fer Martinez Gonzalez via <a href="https://www.pexels.com/photo/red-dried-chilies-in-the-market-12028962/" target="_blank" rel="noopener">Pexels</a>, free under the <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels License</a>.</figcaption></figure>
 <div class="layout"><aside class="toc"><strong>IN THIS STORY</strong><a href="#name">A name heard in markets and kitchens</a><a href="#history">What historical cultivation records tell us</a><a href="#capsaicin">What the 1999 capsaicin study actually measured</a><a href="#classification">Why the name needs careful classification</a><a href="#comparison">How Lavangi differs from other chilli names</a><a href="#drying">From harvest to dried chilli: where quality is won or lost</a><a href="#safety">Purity, adulteration and responsible buying</a><a href="#conclusion">A regional chilli identity worth documenting</a><a href="#sources">References</a></aside>
@@ -65,4 +71,17 @@ figure{margin:0}figcaption a{color:inherit}
 <li id="ref6">Food Safety and Standards Authority of India, food product standards and regulations. <a href="https://www.fssai.gov.in/" target="_blank" rel="noopener">FSSAI</a>.</li>
 <li id="ref7">2024 peer-reviewed study on Sudan dyes in chilli powder samples. <a href="https://scholar.google.com/scholar?q=2024+Sudan+dyes+chilli+powder+samples+India" target="_blank" rel="noopener">Find the study</a>.</li></ol>
 <p class="disclaimer"><strong>Research note:</strong> This article is an editorial synthesis of the cited material. It does not claim to replace original archival research, laboratory analysis or interviews with local practitioners. Where a source records a particular year, sample or locality, the claim is limited to that scope.</p></section></article></div>
-<footer class="footer"><a href="/">← Back to Helio Heritage Foods</a> · An Indian bilingual publication</footer></body></html>
+<footer class="footer"><a href="/">← Back to Helio Heritage Foods</a> · An Indian bilingual publication</footer><script>
+(()=>{const link=document.querySelector('[data-language-switch]');if(!link)return;
+ const currentLang=document.documentElement.lang==='mr'?'mr':'en';
+ try{localStorage.setItem('hhf-language',currentLang)}catch(e){}
+ const key='hhf-language-scroll';
+ window.addEventListener('pageshow',()=>{try{const saved=JSON.parse(sessionStorage.getItem(key)||'null');if(saved&&saved.path===location.pathname&&Date.now()-saved.at<60000){sessionStorage.removeItem(key);if(!saved.hash)window.scrollTo(0,saved.y)}}catch(e){}},{once:true});
+ link.addEventListener('click',event=>{if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;event.preventDefault();
+ const target=new URL(link.href,location.href);target.hash=location.hash;
+ try{sessionStorage.setItem(key,JSON.stringify({path:target.pathname,y:window.scrollY,hash:location.hash,at:Date.now()}));localStorage.setItem('hhf-language',target.pathname.endsWith('-mr.html')?'mr':'en')}catch(e){}
+ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){location.assign(target.href);return}
+ document.body.classList.add('language-leaving');window.setTimeout(()=>location.assign(target.href),160);
+ });
+})();
+</script></body></html>
