@@ -41,3 +41,11 @@ The five new article pages use the following free-to-use images. Credits are dis
 - `blog/rivers-southern-maharashtra.html` — Panchganga River at Kolhapur photograph by **Koolkrazy**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:PanchgangaRiverAtKolhapur.jpg), released into the public domain by the author. The page retains a courtesy credit.
 
 Pexels states that its photos may be used for free, including on websites, and that attribution is appreciated but not required. See the [Pexels License](https://www.pexels.com/license/). Wikimedia Commons file pages should always be checked individually because licences differ by file.
+
+
+## Chakli Bhajani article
+- **File:** `Chakli bhajanichi.jpg`
+- **Author:** अरुणा केळकर
+- **Source:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chakli_bhajanichi.jpg)
+- **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+- **Use:** Chakli article hero and homepage card; image is used without modification.
