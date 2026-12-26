@@ -280,3 +280,16 @@ article img{max-width:100%;height:auto}
  .publication-nav{gap:0 19px!important;padding-inline:14px!important}
 }
 @media(prefers-reduced-motion:reduce){.publication-nav a::after{transition:none}}
+
+
+/* Center the Helio wordmark in the masthead */
+.publication-masthead{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important}
+.publication-wordmark{grid-column:2!important;grid-row:1!important;justify-self:center!important;align-items:center!important;text-align:center!important}
+.edition-note{grid-column:1!important;grid-row:1!important;justify-self:start!important;text-align:left!important}
+.language-switch{grid-column:3!important;grid-row:1!important;justify-self:end!important}
+@media(max-width:760px){
+ .publication-masthead{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important}
+ .publication-wordmark{grid-column:2!important;grid-row:1!important;justify-self:center!important}
+ .edition-note{display:none!important}
+ .language-switch{grid-column:3!important;grid-row:1!important;justify-self:end!important}
+}
