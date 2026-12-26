@@ -243,3 +243,40 @@ article img{max-width:100%;height:auto}
 .reading-progress,.progress{position:fixed;z-index:999;top:0;left:0;height:3px;background:var(--hh-gold)!important}
 @media(max-width:700px){.hero-inner{padding:34px 18px!important;display:block!important}.hero h1{font-size:2.3rem!important}.heroimg,.hero-photo{margin-top:24px}.article{padding:28px 20px 50px!important}.article p,.article li{font-size:16px!important;line-height:1.86!important}.toc{padding:18px!important}}
 .editorial-grid .card[hidden]{display:none!important}
+
+
+/* Masthead and navigation refresh */
+.publication-header{width:min(1180px,calc(100% - 64px))!important;max-width:1180px;margin:18px auto 0!important;padding:0!important;background:var(--hh-card);border:1px solid var(--hh-line);box-shadow:0 8px 28px rgba(43,33,25,.045)}
+.publication-masthead{display:grid!important;grid-template-columns:minmax(190px,1fr) minmax(240px,1.5fr) minmax(100px,1fr);align-items:center!important;gap:22px!important;min-height:116px;padding:22px 30px!important;border-bottom:1px solid var(--hh-line)}
+.publication-wordmark{justify-self:start;min-width:0}
+.publication-wordmark span{font-size:35px!important;letter-spacing:.07em!important}
+.publication-wordmark strong{font-size:11px!important;letter-spacing:.24em!important;margin-top:4px}
+.publication-wordmark small{font-size:9px!important;letter-spacing:.18em!important;margin-top:4px}
+.masthead-tools{display:contents!important}
+.edition-note{grid-column:2;grid-row:1;justify-self:center;max-width:390px;text-align:center;color:var(--hh-muted)!important;font-family:var(--hh-serif);font-size:16px!important;line-height:1.55;font-style:italic;letter-spacing:.01em}
+.language-switch{grid-column:3;grid-row:1;justify-self:end;min-width:94px;min-height:42px!important;padding:9px 17px!important;border:1px solid var(--hh-green)!important;border-radius:2px!important;background:transparent!important;color:var(--hh-green)!important;font-size:12px!important;font-weight:700;transition:background .18s ease,color .18s ease}
+.language-switch:hover{background:var(--hh-green)!important;color:#fff!important}
+.publication-nav{display:flex!important;justify-content:center!important;align-items:center;gap:clamp(22px,4vw,54px)!important;min-height:58px;padding:0 24px!important;border:0!important;background:#f8f5ed}
+.publication-nav a{position:relative;padding:19px 0!important;color:var(--hh-ink)!important;font-size:12px!important;font-weight:700;letter-spacing:.015em;text-decoration:none!important;white-space:nowrap}
+.publication-nav a::after{content:"";position:absolute;left:0;right:0;bottom:11px;height:2px;background:var(--hh-rust);transform:scaleX(0);transform-origin:left;transition:transform .18s ease}
+.publication-nav a:hover{color:var(--hh-rust)!important}
+.publication-nav a:hover::after,.publication-nav a:focus-visible::after{transform:scaleX(1)}
+@media(max-width:760px){
+ .publication-header{width:calc(100% - 32px)!important;margin-top:12px!important}
+ .publication-masthead{grid-template-columns:1fr auto;gap:12px 16px!important;min-height:0;padding:18px 18px 15px!important}
+ .publication-wordmark{grid-column:1;grid-row:1}
+ .publication-wordmark span{font-size:30px!important}
+ .edition-note{grid-column:1/-1;grid-row:2;justify-self:start;text-align:left;max-width:100%;font-size:13px!important}
+ .language-switch{grid-column:2;grid-row:1;min-width:76px}
+ .publication-nav{justify-content:flex-start!important;gap:0 24px!important;min-height:0;padding:0 18px!important;overflow-x:auto;flex-wrap:nowrap!important;scrollbar-width:thin}
+ .publication-nav a{padding:15px 0!important;font-size:11px!important}
+ .publication-nav a::after{bottom:7px}
+}
+@media(max-width:420px){
+ .publication-header{width:calc(100% - 24px)!important}
+ .publication-masthead{padding-inline:14px!important}
+ .publication-wordmark span{font-size:27px!important}
+ .publication-wordmark strong{font-size:9px!important}
+ .publication-nav{gap:0 19px!important;padding-inline:14px!important}
+}
+@media(prefers-reduced-motion:reduce){.publication-nav a::after{transition:none}}
