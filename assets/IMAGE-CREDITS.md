@@ -49,3 +49,33 @@ Pexels states that its photos may be used for free, including on websites, and t
 - **Source:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chakli_bhajanichi.jpg)
 - **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - **Use:** Chakli article hero and homepage card; image is used without modification.
+
+
+## Twenty new bilingual editorial features
+
+The following Wikimedia Commons photographs are used on the corresponding English and Marathi article pages and on their homepage cards. Each page and card displays the photographer, source and licence. Images described as illustrative are not presented as photographs of a specific Kolhapur dish, farm or site.
+
+| Article subject | Photographer / creator | Source | Licence |
+|---|---|---|---|
+| Ajara Ghansal rice landscape | Sastognuti | [Paddy-field India.jpg](https://commons.wikimedia.org/wiki/File:Paddy-field_India.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Puran poli | Phadke09 | [Traditional Puranpoli - Homemade - maharashtra.jpg](https://commons.wikimedia.org/wiki/File:Traditional_Puranpoli_-_Homemade_-_maharashtra.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Ukadiche modak (illustrative festive meal) | Nadeem Gaikwad | [Kolhapuri Thali of Kolhapur, Maharashtra.jpg](https://commons.wikimedia.org/wiki/File:Kolhapuri_Thali_of_Kolhapur,_Maharashtra.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Kharvas (dairy context) | Phadke09 | [Milk Collection Center in Kolhapur District.jpg](https://commons.wikimedia.org/wiki/File:Milk_Collection_Center_in_Kolhapur_District.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Thalipeeth (grain-meal context) | Rajendra prabhune | [Bhaji-Bhakari.jpg](https://commons.wikimedia.org/wiki/File:Bhaji-Bhakari.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Ghavan and amboli (rice-field context) | Pramodv1993 | [Paddy field in Karnataka, India 2014.jpg](https://commons.wikimedia.org/wiki/File:Paddy_field_in_Karnataka,_India_2014.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Bamboo shoots | Fumikas Sagisavas | [Bamboo shoots.jpg](https://commons.wikimedia.org/wiki/File:Bamboo_shoots.jpg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Jackfruit | Slashme | [Jackfruit closeup.jpg](https://commons.wikimedia.org/wiki/File:Jackfruit_closeup.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Papad | Marajozkee | [Papad 01.jpg](https://commons.wikimedia.org/wiki/File:Papad_01.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Grain storage | Raghbirkhanna | [Grain storage container.jpg](https://commons.wikimedia.org/wiki/File:Grain_storage_container.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Kolhapur jaggery (sugarcane context) | Akshaybapat4 | [Trees and sugarcane fields, Western Ghats, Maharashtra (2013).jpg](https://commons.wikimedia.org/wiki/File:Trees_and_sugarcane_fields,_Western_Ghats,_Maharashtra_(2013).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Banana-leaf meal | Sannidhishetty | [South Indian Banana Leaf Meal.jpg](https://commons.wikimedia.org/wiki/File:South_Indian_Banana_Leaf_Meal.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Traditional cookware (kitchen context) | Anshik Kumar Tiwari | [Spices and spice powders.jpg](https://commons.wikimedia.org/wiki/File:Spices_and_spice_powders.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Stone grinding (grain-processing context) | Anshik Kumar Tiwari | [Spices and spice powders.jpg](https://commons.wikimedia.org/wiki/File:Spices_and_spice_powders.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Farmyard manure (agricultural context) | Ankur P | [Blooming sugarcane near Kolhapur (2066168526).jpg](https://commons.wikimedia.org/wiki/File:Blooming_sugarcane_near_Kolhapur_(2066168526).jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
+| Western Ghats home gardens (landscape context) | iMahesh | [Thick vegetation of Western Ghats captured in Coorg 2.jpg](https://commons.wikimedia.org/wiki/File:Thick_vegetation_of_Western_Ghats_captured_in_Coorg_2.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Laterite landscapes | Dr. Raju Kasambe | [Lateritic Plateau in Goa by Dr. Raju Kasambe DSCN1160 (17).jpg](https://commons.wikimedia.org/wiki/File:Lateritic_Plateau_in_Goa_by_Dr._Raju_Kasambe_DSCN1160_(17).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Western Kolhapur water (dam context) | Omkar d. chavan | [Radhanagari dam maharashtra.jpg](https://commons.wikimedia.org/wiki/File:Radhanagari_dam_maharashtra.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Women’s work and rural markets (market context) | आर्या जोशी | [कोकणातील गावातील आठवडी बाजार.jpg](https://commons.wikimedia.org/wiki/File:%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A4%A3%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%97%E0%A4%BE%E0%A4%B5%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%86%E0%A4%A0%E0%A4%B5%E0%A4%A1%E0%A5%80_%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BE%E0%A4%B0.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Community seed systems (crop-diversity context) | Jeevakbala | [Indian Pulses.jpg](https://commons.wikimedia.org/wiki/File:Indian_Pulses.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+**Image-use note:** Some photographs are contextual illustrations rather than direct depictions of the exact local dish, process or place. Their captions state those limits. The same verified image may appear on the English and Marathi editions of its article. The stone-grinding article uses a ground-spice photograph as a general food-processing illustration, not as evidence of a stone mill.
