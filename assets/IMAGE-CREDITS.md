@@ -23,8 +23,8 @@ The following checks are **not yet confirmed**. A file being present in this rep
 | `assets/turmeric-powder.jpg` | Original source/ownership not confirmed | Identify creator/source and retain the applicable licence or written permission. |
 | `assets/turmeric-roots.jpg` | Original source/ownership not confirmed | Identify creator/source and retain the applicable licence or written permission. |
 | `assets/turambe-farmland.jpg` | Original source/ownership not confirmed | Confirm whether it is an original business photograph or obtain permission from its photographer/owner. |
-| `blog/history-of-food-culture-kolhapur.html` hero | Local red-chilli image; source/ownership needs confirmation | Confirm the image is owned or licensed for commercial publication. |
-| `blog/kolhapur-jatra-urus-utsav.html` and Journal card | Jyotiba Chaitra Yatra image credited to Shree Jyotirling Devasthan | Obtain written reuse permission or replace it with a photograph the business owns or has licensed. |
+| `blog/history-of-food-culture-kolhapur.html` hero | Replaced with dried red chillies photograph by AnsLibFan, Wikimedia Commons | Cleared for reuse under CC BY-SA 4.0; attribution and licence link displayed on page. |
+| `blog/kolhapur-jatra-urus-utsav.html` and Journal card | Replaced with Jyotiba-temple-palkhi-view.jpg by Lovelitjadhav, Wikimedia Commons | Cleared for reuse under CC BY-SA 4.0; attribution and licence link displayed on page. |
 | `assets/turmeric.jpg` | Unsplash source recorded in the list above | Keep a copy of the applicable licence/source details with the project records. |
 
 **Release rule:** Do not mark any item above as rights-cleared until the business owner has verified the source and retained evidence of the applicable licence or permission. Where permission cannot be confirmed, replace the image with an owned or properly licensed alternative. No image files were changed as part of this QA correction.
@@ -79,3 +79,11 @@ The following Wikimedia Commons photographs are used on the corresponding Englis
 | Community seed systems (crop-diversity context) | Jeevakbala | [Indian Pulses.jpg](https://commons.wikimedia.org/wiki/File:Indian_Pulses.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
 **Image-use note:** Some photographs are contextual illustrations rather than direct depictions of the exact local dish, process or place. Their captions state those limits. The same verified image may appear on the English and Marathi editions of its article. The stone-grinding article uses a ground-spice photograph as a general food-processing illustration, not as evidence of a stone mill.
+
+
+## Final QA image replacements — December 2026
+
+- `blog/history-of-food-culture-kolhapur.html` hero and homepage card — **Dried Red Chillies Used in Indian Cooking.jpg**, photograph by **AnsLibFan**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Dried_Red_Chillies_Used_in_Indian_Cooking.jpg), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). General Indian dried-chilli illustration, not a claim about a specific Kolhapur variety. Attribution and licence are displayed with the article image.
+- `blog/kolhapur-jatra-urus-utsav.html` hero and homepage card — **Jyotiba-temple-palkhi-view.jpg**, photograph by **Lovelitjadhav**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Jyotiba-temple-palkhi-view.jpg), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Depicts the Jyotiba temple and palkhi procession in Kolhapur district. Attribution and licence are displayed with the article image.
+
+Both photographs are used without modification. The previous unverified image sources have been removed from active article and homepage placements.
