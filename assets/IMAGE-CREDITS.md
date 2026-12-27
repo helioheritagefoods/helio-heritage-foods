@@ -27,7 +27,7 @@ The following checks are **not yet confirmed**. A file being present in this rep
 | `blog/kolhapur-jatra-urus-utsav.html` and Journal card | Replaced with Jyotiba-temple-palkhi-view.jpg by Lovelitjadhav, Wikimedia Commons | Cleared for reuse under CC BY-SA 4.0; attribution and licence link displayed on page. |
 | `assets/turmeric.jpg` | Unsplash source recorded in the list above | Keep a copy of the applicable licence/source details with the project records. |
 
-**Release rule:** Do not mark any item above as rights-cleared until the business owner has verified the source and retained evidence of the applicable licence or permission. Where permission cannot be confirmed, replace the image with an owned or properly licensed alternative. No image files were changed as part of this QA correction.
+**Release rule:** For entries that remain unconfirmed, do not mark them as rights-cleared until the business owner has verified the source and retained evidence of the applicable licence or permission. Where permission cannot be confirmed, replace the image with an owned or properly licensed alternative. No original image files were modified in this update; the two active article placements were switched to the licensed Commons photographs listed below.
 
 
 ## Roots & Reasons: five new research features
