@@ -117,6 +117,16 @@ html.language-changing [data-en][data-mr]{opacity:1!important;transform:none!imp
  .topic-filter{min-height:37px!important;padding:8px 12px!important;font-size:11px!important}
 }
 .image-credit{margin:5px 0 0;padding:0 10px;color:#706b60;font-size:10px;line-height:1.4}.image-credit a{color:inherit;text-underline-offset:2px}
+/* Lead feature image attribution belongs below its image, not in the text column.
+   The credit paragraph is a direct grid child in the existing markup. */
+.lead-feature>.lead-image{grid-column:1;grid-row:1}
+.lead-feature>.image-credit{grid-column:1;grid-row:2;align-self:stretch;margin:0;padding:7px 12px;background:#ebe6da}
+.lead-feature>.lead-copy{grid-column:2;grid-row:1 / span 2;min-width:0}
+@media(max-width:620px){
+ .lead-feature>.lead-image{grid-column:1;grid-row:1}
+ .lead-feature>.image-credit{grid-column:1;grid-row:2}
+ .lead-feature>.lead-copy{grid-column:1;grid-row:3}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Helio Heritage Foods","url":"https://helioheritagefoods.in/","description":"An independent bilingual knowledge publication exploring food history, culinary heritage, regional culture, agriculture and traditional knowledge from Kolhapur, Maharashtra and India.","address":{"@type":"PostalAddress","addressLocality":"Turambe","addressRegion":"Maharashtra","addressCountry":"IN"}}
