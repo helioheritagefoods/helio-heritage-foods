@@ -62,6 +62,31 @@ html.language-changing [data-en][data-mr]{opacity:0;transform:translateY(3px)}
 @media(max-width:850px){.editorial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lead-feature{grid-template-columns:1fr 1fr}.lead-image,.lead-image img{min-height:300px}.regional-feature{gap:28px}}
 @media(max-width:620px){.publication-header,.publication-home main,.publication-footer{width:calc(100% - 36px)}.publication-header{padding-top:14px}.publication-masthead{align-items:flex-start}.publication-wordmark span{font-size:29px}.publication-wordmark strong{font-size:10px}.edition-note{display:none}.masthead-tools{gap:8px}.publication-nav{gap:10px 18px;padding:12px 0}.publication-nav a{font-size:11px}.intro-band{padding:38px 0 25px}.intro-band h1{font-size:clamp(2.5rem,12vw,3.8rem)}.intro-copy{font-size:16px}.lead-feature{grid-template-columns:1fr;margin-bottom:48px}.lead-image,.lead-image img{height:230px;min-height:230px}.lead-copy{padding:23px}.lead-copy h2{font-size:1.9rem}.section-block{padding-bottom:48px}.section-heading{align-items:flex-start}.discovery-tools{align-items:stretch;flex-direction:column}.search-label input{width:100%}.editorial-grid{grid-template-columns:1fr;gap:13px}.editorial-grid .card{display:grid;grid-template-columns:108px 1fr}.editorial-grid .card img{height:100%;min-height:150px}.editorial-grid .card-image-link{height:100%;min-height:150px}.editorial-grid .card-image-link img{height:100%;min-height:150px}.editorial-grid .image-credit{font-size:9px;padding:4px 5px}.editorial-grid .card-copy{padding:12px}.editorial-grid .card h3{font-size:17px;margin:7px 0}.editorial-grid .card p{font-size:12px}.topic-band{padding:30px 18px;margin-bottom:48px}.topic-grid{grid-template-columns:1fr}.topic-grid a+ a{border-left:0}.regional-feature{grid-template-columns:1fr;gap:18px;padding-bottom:48px}.regional-feature img{height:230px}.about-publication{grid-template-columns:1fr;gap:14px;padding:32px 0 44px}.publication-footer{grid-template-columns:1fr;padding-top:26px}.publication-footer>small{grid-column:auto}.marathi-edition-links{display:grid;grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
+
+/* Homepage visibility and spacing safeguard: bilingual copy must never disappear
+   if a language-switch animation is interrupted or its frame is throttled. */
+[data-en][data-mr]{transition:none!important;opacity:1!important;transform:none!important}
+html.language-changing [data-en][data-mr]{opacity:1!important;transform:none!important}
+.publication-home .intro-band{padding:34px 0 26px!important}
+.publication-home .intro-band h1{margin:10px 0 12px!important;line-height:1.08!important}
+.publication-home .intro-copy{font-size:clamp(16px,1.6vw,18px)!important;line-height:1.65!important}
+.publication-home .lead-feature{margin:8px 0 48px!important;min-height:340px}
+.publication-home .lead-image,.publication-home .lead-image img{min-height:340px}
+.publication-home .lead-copy{background:#ebe6da!important;color:var(--ink)!important;visibility:visible!important;opacity:1!important}
+.publication-home .lead-copy h2,.publication-home .lead-copy h2 a,
+.publication-home .lead-copy p,.publication-home .lead-copy .text-link{visibility:visible!important;opacity:1!important}
+.publication-home .editorial-grid .card-copy{display:flex!important;visibility:visible!important;opacity:1!important;color:var(--ink)!important;min-height:205px}
+.publication-home .editorial-grid .card h3,
+.publication-home .editorial-grid .card h3 a{color:var(--ink)!important;visibility:visible!important;opacity:1!important}
+.publication-home .editorial-grid .card p{color:var(--muted)!important;visibility:visible!important;opacity:1!important}
+.publication-home .editorial-grid .card .tag,
+.publication-home .editorial-grid .card .read{visibility:visible!important;opacity:1!important}
+@media(max-width:620px){
+ .publication-home .intro-band{padding:30px 0 22px!important}
+ .publication-home .lead-feature{margin:6px 0 38px!important}
+ .publication-home .lead-image,.publication-home .lead-image img{min-height:225px;height:225px}
+ .publication-home .editorial-grid .card-copy{min-height:0}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Helio Heritage Foods","url":"https://helioheritagefoods.in/","description":"An independent bilingual knowledge publication exploring food history, culinary heritage, regional culture, agriculture and traditional knowledge from Kolhapur, Maharashtra and India.","address":{"@type":"PostalAddress","addressLocality":"Turambe","addressRegion":"Maharashtra","addressCountry":"IN"}}
