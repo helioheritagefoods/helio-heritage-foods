@@ -28,7 +28,7 @@
 | Each new Marathi page has one H1, title, description, canonical, mr-IN language, Article JSON-LD, alt text, source section and English-edition link | PASS |
 | Six English pages declare their Marathi alternate and link to the Marathi edition | PASS |
 | Standalone Marathi article bodies contain no hidden English duplicate content | PASS |
-| Marathi article text volume (approx. words; varies by source and language) | 1,552; 2,207; 605; 996; 1,729; 1,516 |
+| Marathi article text volume (approx. words; varies by source and language) | 1,701; 2,369; 740; 1,130; 1,868; 1,655 |
 | Sitemap URL count | 115 |
 | Sitemap duplicate URLs | 0 |
 | Sitemap paths missing from repository | 0 |
