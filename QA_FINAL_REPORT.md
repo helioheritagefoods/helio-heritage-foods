@@ -14,7 +14,7 @@
    - `kolhapur-jatra-urus-utsav-mr.html`
    - `turambe-history-mr.html`
 2. Added canonical URLs, Marathi language metadata, reciprocal English/Marathi hreflang links, Article structured data, one H1, accessible image alt text, table of contents, source lists and links to the English editions.
-3. Added reciprocal hreflang declarations to the six English pages.
+3. Added reciprocal hreflang declarations to the six English pages. The standalone Marathi pages contain Marathi-only article bodies (no hidden English duplicate blocks); the four long articles reuse their complete embedded Marathi editorial copy, and the two turmeric guides use their complete translated content blocks.
 4. Replaced the unverified red-chilli hero and the third-party Jyotiba Yatra image in the article and homepage placements with Wikimedia Commons photographs licensed CC BY-SA 4.0. Both are displayed with photographer attribution, source links and licence links. Both are used without modification.
 5. Updated `assets/IMAGE-CREDITS.md` and removed the two unresolved image-permission entries from the active-image checklist.
 6. Fixed the homepage Explore topics target by adding `id="topics"`.
@@ -27,6 +27,8 @@
 | Six Marathi pages exist | PASS |
 | Each new Marathi page has one H1, title, description, canonical, mr-IN language, Article JSON-LD, alt text, source section and English-edition link | PASS |
 | Six English pages declare their Marathi alternate and link to the Marathi edition | PASS |
+| Standalone Marathi article bodies contain no hidden English duplicate content | PASS |
+| Marathi article text volume (approx. words; varies by source and language) | 1,552; 2,207; 605; 996; 1,729; 1,516 |
 | Sitemap URL count | 115 |
 | Sitemap duplicate URLs | 0 |
 | Sitemap paths missing from repository | 0 |
