@@ -129,3 +129,8 @@ The following image galleries are used on both the English and Marathi editions 
 - **Whole Coriander.jpg** — Misterneedlemouse — [source](https://commons.wikimedia.org/wiki/File:Whole_Coriander.jpg) — [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
 **Attribution note:** The images are embedded without cropping or other alteration. Each figure links to its source file page and applicable licence. Public-domain works are still credited as a courtesy. Verify the file page again before any future image change.
+
+
+## Batch 2 — December 2026
+
+The five Batch 2 research features are text-led. No unverified or merely illustrative photographs have been added. This avoids implying that a generic image documents a specific Kolhapur talim, early film studio, Khidrapur temple detail or Dhangar migration route. Add subject-specific photographs only after creator, source and reuse licence are verified.
