@@ -132,3 +132,22 @@ Completed the sixth five bilingual pairs:
 - `wild-edible-plants-northern-western-ghats` — added strong identification-first, conservation, consent and food-safety cautions; no unsafe plant-identification or foraging directions were added.
 
 Both language editions were updated. Basic HTML structure checks passed for all ten files; extensions precede references and article/document tags remain balanced. The fort, dam, cooperative and market pieces still need primary-record review and field interviews before they can be considered fully researched long-form features.
+
+
+### Batch 7 — deepened (35 of 51 pairs; 70 pages total completed)
+Completed five further bilingual pairs:
+- `maharashtra-monsoon-pantry-preserved-foods` — expanded the seasonal calendar, differences among preservation methods, household labour and food-safety context.
+- `ajara-ghansal-rice-landrace` — expanded landrace identity, limits of trial evidence, seed conservation and grower value; added the GI application dossier.
+- `puran-poli-western-india-food-science` — interpreted the 2024 open-access review carefully, distinguishing ingredient-level nutrition from claims about every recipe; expanded texture, shelf-life and regional variation.
+- `ukadiche-modak-ganeshotsav-tradition` — expanded rice-dough technique, filling and shaping knowledge, household festival variation and safe handling; added NCERT cultural context.
+- `kharvas-colostrum-dessert-maharashtra` — expanded colostrum biology, calf welfare, dairy hygiene and recipe documentation; added NDDB and FSSAI guidance.
+
+### Batch 8 — deepened (40 of 51 pairs; 80 pages total completed)
+Completed five further bilingual pairs:
+- `maharashtra-thalipeeth-bhajani-grain-mix` — expanded household variation, roasting and milling, dough technique and nutrition-claim limits.
+- `maharashtra-ghavan-amboli-rice-crepes` — distinguished related but non-identical preparations, explained fermentation variables and recorded local accompaniments.
+- `south-konkan-bamboo-shoot-food-knowledge` — strengthened species-identification, cyanogenic-compound, safe-processing and conservation cautions; no universal unsafe processing recipe was supplied.
+- `jackfruit-western-ghats-food-economy` — expanded maturity stages, seasonal logistics, home-garden value and whole-chain economics.
+- `maharashtra-papad-kurdai-summer-food-work` — expanded drying science, product distinctions, pre-monsoon labour and responsibilities for commercial sale.
+
+Both English and Marathi editions were updated for each pair. Basic structural checks passed across all 20 files: each retains one opening and closing HTML tag and one balanced article element; added sections appear before the reference list. Marathi versions remain shorter in raw word count than English and require a dedicated language and depth-parity pass. These checks do not replace browser rendering, source-by-source fact-checking or field reporting.
