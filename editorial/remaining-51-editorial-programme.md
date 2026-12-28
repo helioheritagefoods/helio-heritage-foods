@@ -88,3 +88,14 @@ Completed the second five bilingual pairs:
 - `chakli-bhajani-maharashtra` — expanded bhajani variation, roasting, dough texture, frying and household recipe documentation.
 
 Both language editions were updated for all five pairs. Basic HTML structure checks passed: each file retains one opening and closing HTML tag; the separate-article templates retain balanced article tags; expanded sections precede references. This is not a full rendered-browser or final fact-check sign-off.
+
+
+### Batch 3 — deepened (15 of 51 pairs; 30 pages total completed)
+Completed the third five bilingual pairs:
+- `turmeric-indian-food-history-uses-science` — clarified botanical identity, crop-to-spice processing and the difference between culinary turmeric, curcumin research and concentrated supplements; added ICAR-IISR and Kew references.
+- `kolhapur-sugarcane-gur-history` — expanded the documented jaggery-market history, the dated 1959–60 gur-industry record, and the different processing/economic systems of gur units and sugar factories; added APMC and Census of India references.
+- `kolhapur-dairy-cooperative-gokul-history` — expanded the cooperative value chain, member experience and accountability questions; added Gokul's institutional history and Kolhapur Tourism's historical account.
+- `maharashtra-bhakri-food-culture` — expanded grain-specific dough behaviour, hand-patting knowledge, meal context and changing household practice.
+- `maharashtra-pulses-dal-usal-food-culture` — expanded pulse-crop risks, storage, soaking/sprouting, cooking knowledge and community seed/recipe records.
+
+Both language editions were updated for all five pairs. Basic structure checks passed: extension sections appear before references, and each separate article retains balanced article and HTML tags. Word-count checks show the Marathi editions remain somewhat shorter than English in several pairs; this is tracked for parity editing rather than treated as a final pass. No deployment has been made.
