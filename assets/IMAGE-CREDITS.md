@@ -165,7 +165,7 @@ The five Batch 2 subjects use the following Wikimedia Commons images in both lan
 - **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dhangar_people_in_Chinawal_5.jpg).
 
 ### Shahu Maharaj / शाहू महाराज
-- **Files:** Maharajah of Kolhapur 1912.jpg; Portrait of HH Shahu Chhatrapati Mahara.jpg; Chhatrapati Shahu Maharaj of Kolhapur.jpg; Bust of Rajarshi Shahu Maharaj 02.jpg.
+- **Files:** Maharajah of Kolhapur 1912.jpg; Maharaja Rajarshi Shahu - Social reformer of his era.jpg; Chhatrapati Shahu Maharaj of Kolhapur.jpg; Bust of Rajarshi Shahu Maharaj 02.jpg.
 - **Creator / credit:** Devare & Co., Bombay (Royal Collection RCIN 2702181); British Library (photographer unknown); anonymous 1903 publication; Pratishkhedekar.
 - **Licence:** Public Domain for the three archival portraits; CC BY-SA 4.0 for the New Palace bust.
 - **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maharajah_of_Kolhapur_1912.jpg).
