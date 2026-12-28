@@ -118,7 +118,7 @@ The following image galleries are used on both the English and Marathi editions 
 - Hero: **Jyotiba-temple-palkhi-view.jpg** — Lovelitjadhav — [source](https://commons.wikimedia.org/wiki/File:Jyotiba-temple-palkhi-view.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Jyotiba-temple-palkhi.jpg** — Lovelitjadhav — [source](https://commons.wikimedia.org/wiki/File:Jyotiba-temple-palkhi.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Mahalakshmi temple, Kolhapur.jpg** — Rsmn — [source](https://commons.wikimedia.org/wiki/File:Mahalakshmi_temple,_Kolhapur.jpg) — public domain.
-- **Mahalaxmi Temple, Kolhapur.jpg** — Skasturee — [source](https://commons.wikimedia.org/wiki/File:Mahalaxmi_Temple,_Kolhapur.jpg) — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- **Mahalaxmi Temple, Kolhapur.jpg** — Lovelitjadhav — [source](https://commons.wikimedia.org/wiki/File:Mahalaxmi_Temple,_Kolhapur.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **NarsobawadiPanchganga.jpg** — Koolkrazy — [source](https://commons.wikimedia.org/wiki/File:NarsobawadiPanchganga.jpg) — public domain.
 
 ### Kolhapuri masala
