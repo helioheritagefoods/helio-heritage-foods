@@ -134,3 +134,40 @@ The following image galleries are used on both the English and Marathi editions 
 ## Batch 2 — December 2026
 
 The five Batch 2 research features are text-led. No unverified or merely illustrative photographs have been added. This avoids implying that a generic image documents a specific Kolhapur talim, early film studio, Khidrapur temple detail or Dhangar migration route. Add subject-specific photographs only after creator, source and reuse licence are verified.
+
+
+## Batch 2: five bilingual regional heritage features
+
+The five Batch 2 subjects use the following Wikimedia Commons images in both language editions and in the matching homepage cards. Images are illustrative records, not evidence for details that cannot be established from the photograph. Each article displays a caption, creator/source and licence beside each photograph. Files are served from Wikimedia Commons using its Special:FilePath redirect; each caption links to the source file page.
+
+### Inside Kolhapur’s Taleems / कोल्हापूरच्या तालमी
+- **Files:** Kusti Sport Maharashtra (1) 01.jpg; Kusti Sport Maharashtra (1) 04.jpg; Kusti Sport Maharashtra (1) 08.jpg; Kusti Sport Maharashtra (1) 10.jpg.
+- **Creator / credit:** Nikhilmore nimo.
+- **Licence:** CC BY-SA 4.0.
+- **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Kushti_in_India).
+
+### Baburao Painter and early cinema / बाबुराव पेंटर आणि सुरुवातीचं चित्रपटविश्व
+- **Files:** Baburao Painter.jpg; Dattatreya - Baburao Painter.jpg; Rang Panchami - Baburao Painter.jpg; To the temple - Baburao Painter.jpg.
+- **Creator / credit:** सुहास बहुळकर and दीपक घारे; extracted from शिल्पकार चरित्रकोश, volume 6.
+- **Licence:** CC BY-SA 4.0.
+- **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baburao_Painter.jpg).
+
+### Kopeshwar temple / कोपेश्वर मंदिर
+- **Files:** Kopeshwar temple at Khidrapur.jpg; KhidrapurTemple.JPG; Kopeshwar Mandir front view.jpg; Sri Krishna Sculpture Khidrapur.jpg.
+- **Creator / credit:** Sangamesh Pallakki; Shailesh.patil; Sneha Jog.
+- **Licence:** CC BY-SA 4.0 (most files); KhidrapurTemple.JPG is CC BY-SA 3.0.
+- **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kopeshwar_temple_at_Khidrapur.jpg).
+
+### Dhangar pastoral life / धनगर पशुपालकांचं जीवन
+- **Files:** Dhangar people in Chinawal 5.jpg; Dhangar people in Chinawal 10.jpg; Dhangar with sheep in Suki river at Chinawal 5.jpg; Dhangar Tribal from Maharashtra DSCF6109 (2).JPG.
+- **Creator / credit:** abhiriksh; Dr. Raju Kasambe.
+- **Licence:** CC BY-SA 3.0.
+- **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dhangar_people_in_Chinawal_5.jpg).
+
+### Shahu Maharaj / शाहू महाराज
+- **Files:** Maharajah of Kolhapur 1912.jpg; Portrait of HH Shahu Chhatrapati Mahara.jpg; Chhatrapati Shahu Maharaj of Kolhapur.jpg; Bust of Rajarshi Shahu Maharaj 02.jpg.
+- **Creator / credit:** Devare & Co., Bombay (Royal Collection RCIN 2702181); British Library (photographer unknown); anonymous 1903 publication; Pratishkhedekar.
+- **Licence:** Public Domain for the three archival portraits; CC BY-SA 4.0 for the New Palace bust.
+- **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maharajah_of_Kolhapur_1912.jpg).
+
+**Editorial note:** Some photographs document Maharashtra or the wider kushti tradition rather than the specific Kolhapur institution or route discussed. Captions identify the actual photographed subject and do not imply that an image was taken in Kolhapur unless the Commons record says so. The Baburao Painter reproductions are credited to the named book contributors and remain linked to their individual Commons file records. Always retain the attribution and share-alike notices when reusing these photographs.
