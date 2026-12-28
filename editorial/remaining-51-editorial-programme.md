@@ -99,3 +99,14 @@ Completed the third five bilingual pairs:
 - `maharashtra-pulses-dal-usal-food-culture` — expanded pulse-crop risks, storage, soaking/sprouting, cooking knowledge and community seed/recipe records.
 
 Both language editions were updated for all five pairs. Basic structure checks passed: extension sections appear before references, and each separate article retains balanced article and HTML tags. Word-count checks show the Marathi editions remain somewhat shorter than English in several pairs; this is tracked for parity editing rather than treated as a final pass. No deployment has been made.
+
+
+### Batch 4 — deepened (20 of 51 pairs; 40 pages total completed)
+Completed the fourth five bilingual pairs:
+- `konkan-kokum-food-culture` — expanded the crop, product distinctions, orchard context, post-harvest chain and limits of health claims; added ICAR-IISR and ICAR-CCARI sources.
+- `kolhapur-rice-farming-western-ghats` — expanded local-variety documentation, monsoon timing, field-level decision-making and landscape effects; added MPKV agro-climatic context.
+- `soybean-farming-kolhapur-varieties-sowing` — added interpretation of local sowing-date trials and variety recommendations, emphasizing trial conditions and current local advisories.
+- `groundnut-farming-kolhapur-growers-cropping-patterns` — clarified survey scope, rotation decisions and post-harvest quality risks; added the Kolhapur grower survey.
+- `kolhapur-horticulture-orchards-fruit-vegetable-farming` — expanded orchard investment, market logistics and record-keeping; added NABARD district planning and APMC market references.
+
+Both language editions were updated. Basic HTML checks passed for all ten files, with extensions before the reference sections and balanced article/document tags. Marathi editions remain somewhat shorter in raw word count; content parity is being assessed by coverage and will receive a separate language-quality pass before release.
