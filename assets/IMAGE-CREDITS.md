@@ -34,7 +34,7 @@ The following checks are **not yet confirmed**. A file being present in this rep
 
 The five new article pages use the following free-to-use images. Credits are displayed next to the photographs on the article pages. Pexels images are used under the Pexels License; Wikimedia Commons images retain the individual licence stated on their file pages.
 
-- `blog/kolhapur-trade-routes.html` — Panhala Fort photograph by **Rupeshpjadhav**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Panhala_fort.JPG), licensed [CC BY-SA 3.0 for the Chinawal images; CC BY-SA 4.0 for Edka (sheep).jpg](https://creativecommons.org/licenses/by-sa/3.0/). The image provides geographical context and is not presented as proof of a particular trade route.
+- `blog/kolhapur-trade-routes.html` — Panhala Fort photograph by **Rupeshpjadhav**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Panhala_fort.JPG), licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The image provides geographical context and is not presented as proof of a particular trade route.
 - `blog/lavangi-mirchi.html` — Dried red chillies photograph by **Fer Martinez Gonzalez**, [Pexels photo page](https://www.pexels.com/photo/red-dried-chilies-in-the-market-12028962/), under the [Pexels License](https://www.pexels.com/license/). It is illustrative and is not identified as Lavangi.
 - `blog/maharashtra-forgotten-grains.html` — Sorghum plant photograph by **Raghu_Ranavaya**, [Pexels photo page](https://www.pexels.com/photo/close-up-of-sorghum-plant-in-indian-field-39971848/), under the [Pexels License](https://www.pexels.com/license/). It is not identified as a Maharashtra farm or a specific landrace.
 - `blog/traditional-vs-modern-spice-processing.html` — Hand grinding spices photograph by **Anil Sharma**, [Pexels photo page](https://www.pexels.com/photo/hand-using-mortar-and-pestle-with-spices-33428714/), under the [Pexels License](https://www.pexels.com/license/).
@@ -73,7 +73,7 @@ The following Wikimedia Commons photographs are used on the corresponding Englis
 | Stone grinding (grain-processing context) | Anshik Kumar Tiwari | [Spices and spice powders.jpg](https://commons.wikimedia.org/wiki/File:Spices_and_spice_powders.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Farmyard manure (agricultural context) | Ankur P | [Blooming sugarcane near Kolhapur (2066168526).jpg](https://commons.wikimedia.org/wiki/File:Blooming_sugarcane_near_Kolhapur_(2066168526).jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | Western Ghats home gardens (landscape context) | iMahesh | [Thick vegetation of Western Ghats captured in Coorg 2.jpg](https://commons.wikimedia.org/wiki/File:Thick_vegetation_of_Western_Ghats_captured_in_Coorg_2.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| Laterite landscapes | शांताराम पंदेरे | [Lateritic Plateau in Goa by शांताराम पंदेरे DSCN1160 (17).jpg](https://commons.wikimedia.org/wiki/File:Lateritic_Plateau_in_Goa_by_Dr._Raju_Kasambe_DSCN1160_(17).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Laterite landscapes | Dr. Raju Kasambe | [Lateritic Plateau in Goa by Dr. Raju Kasambe DSCN1160 (17).jpg](https://commons.wikimedia.org/wiki/File:Lateritic_Plateau_in_Goa_by_Dr._Raju_Kasambe_DSCN1160_(17).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Western Kolhapur water (dam context) | Omkar d. chavan | [Radhanagari dam maharashtra.jpg](https://commons.wikimedia.org/wiki/File:Radhanagari_dam_maharashtra.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Women’s work and rural markets (market context) | आर्या जोशी | [कोकणातील गावातील आठवडी बाजार.jpg](https://commons.wikimedia.org/wiki/File:%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A4%A3%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%97%E0%A4%BE%E0%A4%B5%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%86%E0%A4%A0%E0%A4%B5%E0%A4%A1%E0%A5%80_%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BE%E0%A4%B0.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Community seed systems (crop-diversity context) | Jeevakbala | [Indian Pulses.jpg](https://commons.wikimedia.org/wiki/File:Indian_Pulses.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
@@ -108,7 +108,7 @@ The following image galleries are used on both the English and Marathi editions 
 - **Butea monosperma flowering, Radhanagari.jpg** — Tejaswini karande — [source](https://commons.wikimedia.org/wiki/File:Butea_monosperma_flowering,_Radhanagari.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ### Forgotten trade routes of Kolhapur
-- Hero: **Panhala fort.JPG** — Rupeshpjadhav — [source](https://commons.wikimedia.org/wiki/File:Panhala_fort.JPG) — [CC BY-SA 3.0 for the Chinawal images; CC BY-SA 4.0 for Edka (sheep).jpg](https://creativecommons.org/licenses/by-sa/3.0/).
+- Hero: **Panhala fort.JPG** — Rupeshpjadhav — [source](https://commons.wikimedia.org/wiki/File:Panhala_fort.JPG) — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - **Panhala Fort Granary.jpg** — Shvet Mishra — [source](https://commons.wikimedia.org/wiki/File:Panhala_Fort_Granary.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Ambarkhana of Fort Panhala.jpg** — Sharvarism — [source](https://commons.wikimedia.org/wiki/File:Ambarkhana_of_Fort_Panhala.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **PanchgangaRiverAtKolhapur.jpg** — Koolkrazy — [source](https://commons.wikimedia.org/wiki/File:PanchgangaRiverAtKolhapur.jpg) — public domain.
@@ -123,7 +123,7 @@ The following image galleries are used on both the English and Marathi editions 
 
 ### Kolhapuri masala
 - Hero: **Dried Red Chillies Used in Indian Cooking.jpg** — AnsLibFan — [source](https://commons.wikimedia.org/wiki/File:Dried_Red_Chillies_Used_in_Indian_Cooking.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). General ingredient illustration, not a named Kolhapur variety.
-- **Spices in an Indian kitchen.JPG** — Dharmadhyaksha — [source](https://commons.wikimedia.org/wiki/File:Spices_in_an_Indian_kitchen.JPG) — [CC BY-SA 3.0 for the Chinawal images; CC BY-SA 4.0 for Edka (sheep).jpg](https://creativecommons.org/licenses/by-sa/3.0/).
+- **Spices in an Indian kitchen.JPG** — Dharmadhyaksha — [source](https://commons.wikimedia.org/wiki/File:Spices_in_an_Indian_kitchen.JPG) — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - **Indian spice market.jpg** — The open draft — [source](https://commons.wikimedia.org/wiki/File:Indian_spice_market.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Common Indian spices.jpg** — PilotChicago — [source](https://commons.wikimedia.org/wiki/File:Common_Indian_spices.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Whole Coriander.jpg** — Misterneedlemouse — [source](https://commons.wikimedia.org/wiki/File:Whole_Coriander.jpg) — [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
@@ -141,33 +141,33 @@ The five Batch 2 research features are text-led. No unverified or merely illustr
 The five Batch 2 subjects use the following Wikimedia Commons images in both language editions and in the matching homepage cards. Images are illustrative records, not evidence for details that cannot be established from the photograph. Each article displays a caption, creator/source and licence beside each photograph. Files are served from Wikimedia Commons using its Special:FilePath redirect; each caption links to the source file page.
 
 ### Inside Kolhapur’s Taleems / कोल्हापूरच्या तालमी
-- **Files:** Kusti Sport Maharashtra (1) 01.jpg; Kusti Sport Maharashtra (1) 04.jpg; Kusti Sport Maharashtra (1) 08.jpg; Kusti Sport Maharashtra (1) 10.jpg.
-- **Creator / credit:** Nikhilmore nimo.
-- **Licence:** CC BY-SA 4.0.
-- **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Kushti_in_India).
+- **Kusti Sport Maharashtra (1) 01.jpg** — creator/credit: Nikhilmore nimo; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Kusti%20Sport%20Maharashtra%20(1)%2001.jpg).
+- **Kusti Sport Maharashtra (1) 04.jpg** — creator/credit: Nikhilmore nimo; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Kusti%20Sport%20Maharashtra%20(1)%2004.jpg).
+- **Kusti Sport Maharashtra (1) 08.jpg** — creator/credit: Nikhilmore nimo; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Kusti%20Sport%20Maharashtra%20(1)%2008.jpg).
+- **Kusti Sport Maharashtra (1) 10.jpg** — creator/credit: Nikhilmore nimo; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Kusti%20Sport%20Maharashtra%20(1)%2010.jpg).
 
 ### Baburao Painter and early cinema / बाबुराव पेंटर आणि सुरुवातीचं चित्रपटविश्व
-- **Files:** Baburao Painter.jpg; Dattatreya - Baburao Painter.jpg; Rang Panchami - Baburao Painter.jpg; To the temple - Baburao Painter.jpg.
-- **Creator / credit:** सुहास बहुळकर and दीपक घारे; extracted from शिल्पकार चरित्रकोश, volume 6.
-- **Licence:** CC BY-SA 4.0.
-- **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baburao_Painter.jpg).
+- **Baburao Painter.jpg** — creator/credit: सुहास बहुळकर and दीपक घारे; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Baburao%20Painter.jpg).
+- **Dattatreya - Baburao Painter.jpg** — creator/credit: Baburao Painter; reproduced from शिल्पकार चरित्रकोश, volume 6; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Dattatreya%20-%20Baburao%20Painter.jpg).
+- **Rang Panchami - Baburao Painter.jpg** — creator/credit: Baburao Painter; reproduced from शिल्पकार चरित्रकोश, volume 6; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Rang%20Panchami%20-%20Baburao%20Painter.jpg).
+- **To the temple - Baburao Painter.jpg** — creator/credit: Baburao Painter; reproduced from शिल्पकार चरित्रकोश, volume 6; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=To%20the%20temple%20-%20Baburao%20Painter.jpg).
 
 ### Kopeshwar temple / कोपेश्वर मंदिर
-- **Files:** Kopeshwar temple at Khidrapur.jpg; KhidrapurTemple.JPG; Kopeshwar Mandir front view.jpg; Sri Krishna Sculpture Khidrapur.jpg.
-- **Creator / credit:** Sangamesh Pallakki; Shailesh.patil; Sneha Jog.
-- **Licence:** CC BY-SA 4.0 (most files); KhidrapurTemple.JPG is CC BY-SA 3.0 for the Chinawal images; CC BY-SA 4.0 for Edka (sheep).jpg.
-- **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kopeshwar_temple_at_Khidrapur.jpg).
+- **Kopeshwar temple at Khidrapur.jpg** — creator/credit: Sangamesh Pallakki; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Kopeshwar%20temple%20at%20Khidrapur.jpg).
+- **KhidrapurTemple.JPG** — creator/credit: Shailesh.patil; licence: CC BY-SA 3.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=KhidrapurTemple.JPG).
+- **Kopeshwar Mandir front view.jpg** — creator/credit: Sneha Jog; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Kopeshwar%20Mandir%20front%20view.jpg).
+- **Sri Krishna Sculpture Khidrapur.jpg** — creator/credit: Sangamesh Pallakki; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Sri%20Krishna%20Sculpture%20Khidrapur.jpg).
 
 ### Dhangar pastoral life / धनगर पशुपालकांचं जीवन
-- **Files:** Dhangar people in Chinawal 5.jpg; Dhangar people in Chinawal 10.jpg; Dhangar with sheep in Suki river at Chinawal 5.jpg; Edka (sheep).jpg.
-- **Creator / credit:** abhiriksh; शांताराम पंदेरे.
-- **Licence:** CC BY-SA 3.0 for the Chinawal images; CC BY-SA 4.0 for Edka (sheep).jpg.
-- **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dhangar_people_in_Chinawal_5.jpg).
+- **Dhangar people in Chinawal 5.jpg** — creator/credit: abhiriksh; licence: CC BY-SA 3.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Dhangar%20people%20in%20Chinawal%205.jpg).
+- **Dhangar people in Chinawal 10.jpg** — creator/credit: abhiriksh; licence: CC BY-SA 3.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Dhangar%20people%20in%20Chinawal%2010.jpg).
+- **Dhangar with sheep in Suki river at Chinawal 5.jpg** — creator/credit: abhiriksh; licence: CC BY-SA 3.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Dhangar%20with%20sheep%20in%20Suki%20river%20at%20Chinawal%205.jpg).
+- **Edka (sheep).jpg** — creator/credit: शांताराम पंदेरे; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Edka%20(sheep).jpg).
 
 ### Shahu Maharaj / शाहू महाराज
-- **Files:** Maharajah of Kolhapur 1912.jpg; Maharaja Rajarshi Shahu - Social reformer of his era.jpg; Chhatrapati Shahu Maharaj of Kolhapur.jpg; Bust of Rajarshi Shahu Maharaj 02.jpg.
-- **Creator / credit:** Devare & Co., Bombay (Royal Collection RCIN 2702181); British Library (photographer unknown); anonymous 1903 publication; Pratishkhedekar.
-- **Licence:** Public Domain for the three archival portraits; CC BY-SA 4.0 for the New Palace bust.
-- **Source and file details:** [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Maharajah_of_Kolhapur_1912.jpg).
+- **Maharajah of Kolhapur 1912.jpg** — creator/credit: Devare & Co., Bombay; Royal Collection RCIN 2702181; licence: Public Domain. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Maharajah%20of%20Kolhapur%201912.jpg).
+- **Maharaja Rajarshi Shahu - Social reformer of his era.jpg** — creator/credit: Apurba Biswas; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Maharaja%20Rajarshi%20Shahu%20-%20Social%20reformer%20of%20his%20era.jpg).
+- **Chhatrapati Shahu Maharaj of Kolhapur.jpg** — creator/credit: Anonymous; published in Princes and Chiefs of India, 1903; licence: Public Domain. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Chhatrapati%20Shahu%20Maharaj%20of%20Kolhapur.jpg).
+- **Bust of Rajarshi Shahu Maharaj 02.jpg** — creator/credit: Pratishkhedekar; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file search](https://commons.wikimedia.org/wiki/Special:MediaSearch?type=image&search=Bust%20of%20Rajarshi%20Shahu%20Maharaj%2002.jpg).
 
-**Editorial note:** Some photographs document Maharashtra or the wider kushti tradition rather than the specific Kolhapur institution or route discussed. Captions identify the actual photographed subject and do not imply that an image was taken in Kolhapur unless the Commons record says so. The Baburao Painter reproductions are credited to the named book contributors and remain linked to their individual Commons file records. Always retain the attribution and share-alike notices when reusing these photographs.
+**Editorial note:** Images are used as illustrative visual records. Captions distinguish the actual photographed subject from the historical subject of the article and do not claim that a photograph was taken in Kolhapur unless the Commons record says so. The Dhangar gallery uses a sheep photograph rather than an identifiable individual portrait. Retain all attribution and share-alike notices when reusing these photographs.
