@@ -87,3 +87,45 @@ The following Wikimedia Commons photographs are used on the corresponding Englis
 - `blog/kolhapur-jatra-urus-utsav.html` hero and homepage card — **Jyotiba-temple-palkhi-view.jpg**, photograph by **Lovelitjadhav**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Jyotiba-temple-palkhi-view.jpg), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Depicts the Jyotiba temple and palkhi procession in Kolhapur district. Attribution and licence are displayed with the article image.
 
 Both photographs are used without modification. The previous unverified image sources have been removed from active article and homepage placements.
+
+
+## Batch 1 — research-feature photo galleries (December 2026)
+
+The following image galleries are used on both the English and Marathi editions of the five Batch 1 features. Each photograph is credited in the article itself. Captions distinguish local documentary photographs from broader illustrative context; no image is presented as proof of a historical claim. Files are used under the licence stated on each Commons file page.
+
+### Kolhapur food culture
+- Hero: **Dried Red Chillies Used in Indian Cooking.jpg** — AnsLibFan — [source](https://commons.wikimedia.org/wiki/File:Dried_Red_Chillies_Used_in_Indian_Cooking.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). General ingredient illustration.
+- **Kolhapuri Thali of Kolhapur, Maharashtra.jpg** — Nadeem.gaikwad — [source](https://commons.wikimedia.org/wiki/File:Kolhapuri_Thali_of_Kolhapur,_Maharashtra.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). One contemporary thali example, not a fixed historical standard.
+- **Kolhapuri misal.jpg** — Shubham k. Vanjire — [source](https://commons.wikimedia.org/wiki/File:Kolhapuri_misal.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Veg Kolhapuri.jpg** — Vivekprasad97 — [source](https://commons.wikimedia.org/wiki/File:Veg_Kolhapuri.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Paddy-field India.jpg** — Sastognuti — [source](https://commons.wikimedia.org/wiki/File:Paddy-field_India.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). General Indian agricultural context, not a Kolhapur-specific farm.
+
+### Turambe history and Radhanagari regional context
+- Hero: **Radanagari forest maharashtra.jpg** — Omkar d. chavan — [source](https://commons.wikimedia.org/wiki/File:Radanagari_forest_maharashtra.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Vaki sacred grove in Radhanagari; regional context, not Turambe village itself.
+- **Radhanagari dam maharashtra.jpg** — Omkar d. chavan — [source](https://commons.wikimedia.org/wiki/File:Radhanagari_dam_maharashtra.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Vaki river radhanagari maharashtra.jpg** — Omkar d. chavan — [source](https://commons.wikimedia.org/wiki/File:Vaki_river_radhanagari_maharashtra.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Radhanagri wildlife reserve.jpg** — Pratikkulkarni228 — [source](https://commons.wikimedia.org/wiki/File:Radhanagri_wildlife_reserve.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Butea monosperma flowering, Radhanagari.jpg** — Tejaswini karande — [source](https://commons.wikimedia.org/wiki/File:Butea_monosperma_flowering,_Radhanagari.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+### Forgotten trade routes of Kolhapur
+- Hero: **Panhala fort.JPG** — Rupeshpjadhav — [source](https://commons.wikimedia.org/wiki/File:Panhala_fort.JPG) — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- **Panhala Fort Granary.jpg** — Shvet Mishra — [source](https://commons.wikimedia.org/wiki/File:Panhala_Fort_Granary.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Ambarkhana of Fort Panhala.jpg** — Sharvarism — [source](https://commons.wikimedia.org/wiki/File:Ambarkhana_of_Fort_Panhala.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **PanchgangaRiverAtKolhapur.jpg** — Koolkrazy — [source](https://commons.wikimedia.org/wiki/File:PanchgangaRiverAtKolhapur.jpg) — public domain.
+- **PanchgangaRiverBridges Ichalkaranaji Maharashtra.jpg** — ज्ञानदा गद्रे-फडके — [source](https://commons.wikimedia.org/wiki/File:PanchgangaRiverBridges_Ichalkaranaji_Maharashtra.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+### Urus, jatra and yatra traditions
+- Hero: **Jyotiba-temple-palkhi-view.jpg** — Lovelitjadhav — [source](https://commons.wikimedia.org/wiki/File:Jyotiba-temple-palkhi-view.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Jyotiba-temple-palkhi.jpg** — Lovelitjadhav — [source](https://commons.wikimedia.org/wiki/File:Jyotiba-temple-palkhi.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Mahalakshmi temple, Kolhapur.jpg** — Rsmn — [source](https://commons.wikimedia.org/wiki/File:Mahalakshmi_temple,_Kolhapur.jpg) — public domain.
+- **Mahalaxmi Temple, Kolhapur.jpg** — Lovelitjadhav — [source](https://commons.wikimedia.org/wiki/File:Mahalaxmi_Temple,_Kolhapur.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **NarsobawadiPanchganga.jpg** — Koolkrazy — [source](https://commons.wikimedia.org/wiki/File:NarsobawadiPanchganga.jpg) — public domain.
+
+### Kolhapuri masala
+- Hero: **Dried Red Chillies Used in Indian Cooking.jpg** — AnsLibFan — [source](https://commons.wikimedia.org/wiki/File:Dried_Red_Chillies_Used_in_Indian_Cooking.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). General ingredient illustration, not a named Kolhapur variety.
+- **Spices in an Indian kitchen.JPG** — Dharmadhyaksha — [source](https://commons.wikimedia.org/wiki/File:Spices_in_an_Indian_kitchen.JPG) — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+- **Indian spice market.jpg** — The open draft — [source](https://commons.wikimedia.org/wiki/File:Indian_spice_market.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Common Indian spices.jpg** — PilotChicago — [source](https://commons.wikimedia.org/wiki/File:Common_Indian_spices.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Whole Coriander.jpg** — Misterneedlemouse — [source](https://commons.wikimedia.org/wiki/File:Whole_Coriander.jpg) — [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+
+**Attribution note:** The images are embedded without cropping or other alteration. Each figure links to its source file page and applicable licence. Public-domain works are still credited as a courtesy. Verify the file page again before any future image change.
