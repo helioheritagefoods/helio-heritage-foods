@@ -1,0 +1,67 @@
+# Remaining 51 bilingual articles — editorial deepening programme
+
+Scope: 51 English–Marathi article pairs (102 pages). The five Batch 1 benchmark pairs and five Batch 2 pairs are excluded from this pass; their URLs remain unchanged.
+
+## Editorial standard
+- Research-led, subject-specific expansion; target 1,500–2,500 words per edition where the evidence and topic warrant it, never padding.
+- English and Marathi editions receive equivalent reporting depth, not literal line-by-line translation.
+- Verify factual claims against credible primary, academic, government, museum, archive or institutional sources; qualify uncertainty.
+- Remove duplicate bibliography entries and distinguish primary evidence from modern summaries.
+- Preserve canonical URLs, hreflang, JSON-LD, internal links, navigation, image credits and existing site design.
+- No invented interviews, local testimony, photographs, licenses, citations or dates.
+
+## Article pairs
+- [ ] healthy-kolhapur-plate — [English](https://helioheritagefoods.in/blog/healthy-kolhapur-plate.html) · [मराठी](https://helioheritagefoods.in/blog/healthy-kolhapur-plate-mr.html)
+- [ ] how-to-check-turmeric-quality — [English](https://helioheritagefoods.in/blog/how-to-check-turmeric-quality.html) · [मराठी](https://helioheritagefoods.in/blog/how-to-check-turmeric-quality-mr.html)
+- [ ] how-to-use-turmeric-powder — [English](https://helioheritagefoods.in/blog/how-to-use-turmeric-powder.html) · [मराठी](https://helioheritagefoods.in/blog/how-to-use-turmeric-powder-mr.html)
+- [ ] lavangi-mirchi — [English](https://helioheritagefoods.in/blog/lavangi-mirchi.html) · [मराठी](https://helioheritagefoods.in/blog/lavangi-mirchi-mr.html)
+- [ ] maharashtra-forgotten-grains — [English](https://helioheritagefoods.in/blog/maharashtra-forgotten-grains.html) · [मराठी](https://helioheritagefoods.in/blog/maharashtra-forgotten-grains-mr.html)
+- [ ] rivers-southern-maharashtra — [English](https://helioheritagefoods.in/blog/rivers-southern-maharashtra.html) · [मराठी](https://helioheritagefoods.in/blog/rivers-southern-maharashtra-mr.html)
+- [ ] traditional-vs-modern-spice-processing — [English](https://helioheritagefoods.in/blog/traditional-vs-modern-spice-processing.html) · [मराठी](https://helioheritagefoods.in/blog/traditional-vs-modern-spice-processing-mr.html)
+- [ ] maharashtra-ambil-fermented-millet-drink — [English](https://helioheritagefoods.in/blog/maharashtra-ambil-fermented-millet-drink.html) · [मराठी](https://helioheritagefoods.in/blog/maharashtra-ambil-fermented-millet-drink-mr.html)
+- [ ] tambda-pandhra-rassa-kolhapur — [English](https://helioheritagefoods.in/blog/tambda-pandhra-rassa-kolhapur.html) · [मराठी](https://helioheritagefoods.in/blog/tambda-pandhra-rassa-kolhapur-mr.html)
+- [ ] chakli-bhajani-maharashtra — [English](https://helioheritagefoods.in/blog/chakli-bhajani-maharashtra.html) · [मराठी](https://helioheritagefoods.in/blog/chakli-bhajani-maharashtra-mr.html)
+- [ ] turmeric-indian-food-history-uses-science — [English](https://helioheritagefoods.in/blog/turmeric-indian-food-history-uses-science.html) · [मराठी](https://helioheritagefoods.in/blog/turmeric-indian-food-history-uses-science-mr.html)
+- [ ] kolhapur-sugarcane-gur-history — [English](https://helioheritagefoods.in/blog/kolhapur-sugarcane-gur-history.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapur-sugarcane-gur-history-mr.html)
+- [ ] kolhapur-dairy-cooperative-gokul-history — [English](https://helioheritagefoods.in/blog/kolhapur-dairy-cooperative-gokul-history.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapur-dairy-cooperative-gokul-history-mr.html)
+- [ ] maharashtra-bhakri-food-culture — [English](https://helioheritagefoods.in/blog/maharashtra-bhakri-food-culture.html) · [मराठी](https://helioheritagefoods.in/blog/maharashtra-bhakri-food-culture-mr.html)
+- [ ] maharashtra-pulses-dal-usal-food-culture — [English](https://helioheritagefoods.in/blog/maharashtra-pulses-dal-usal-food-culture.html) · [मराठी](https://helioheritagefoods.in/blog/maharashtra-pulses-dal-usal-food-culture-mr.html)
+- [ ] konkan-kokum-food-culture — [English](https://helioheritagefoods.in/blog/konkan-kokum-food-culture.html) · [मराठी](https://helioheritagefoods.in/blog/konkan-kokum-food-culture-mr.html)
+- [ ] kolhapur-rice-farming-western-ghats — [English](https://helioheritagefoods.in/blog/kolhapur-rice-farming-western-ghats.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapur-rice-farming-western-ghats-mr.html)
+- [ ] soybean-farming-kolhapur-varieties-sowing — [English](https://helioheritagefoods.in/blog/soybean-farming-kolhapur-varieties-sowing.html) · [मराठी](https://helioheritagefoods.in/blog/soybean-farming-kolhapur-varieties-sowing-mr.html)
+- [ ] groundnut-farming-kolhapur-growers-cropping-patterns — [English](https://helioheritagefoods.in/blog/groundnut-farming-kolhapur-growers-cropping-patterns.html) · [मराठी](https://helioheritagefoods.in/blog/groundnut-farming-kolhapur-growers-cropping-patterns-mr.html)
+- [ ] kolhapur-horticulture-orchards-fruit-vegetable-farming — [English](https://helioheritagefoods.in/blog/kolhapur-horticulture-orchards-fruit-vegetable-farming.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapur-horticulture-orchards-fruit-vegetable-farming-mr.html)
+- [ ] kolhapur-farming-rainfall-zones-crop-choices — [English](https://helioheritagefoods.in/blog/kolhapur-farming-rainfall-zones-crop-choices.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapur-farming-rainfall-zones-crop-choices-mr.html)
+- [ ] thikpurli-barfi-kolhapur-village-sweet — [English](https://helioheritagefoods.in/blog/thikpurli-barfi-kolhapur-village-sweet.html) · [मराठी](https://helioheritagefoods.in/blog/thikpurli-barfi-kolhapur-village-sweet-mr.html)
+- [ ] kolhapuri-bhadang-history-snack-culture — [English](https://helioheritagefoods.in/blog/kolhapuri-bhadang-history-snack-culture.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapuri-bhadang-history-snack-culture-mr.html)
+- [ ] kolhapur-misal-pav-history-variations — [English](https://helioheritagefoods.in/blog/kolhapur-misal-pav-history-variations.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapur-misal-pav-history-variations-mr.html)
+- [ ] kandi-pedha-kolhapur-milk-sweet — [English](https://helioheritagefoods.in/blog/kandi-pedha-kolhapur-milk-sweet.html) · [मराठी](https://helioheritagefoods.in/blog/kandi-pedha-kolhapur-milk-sweet-mr.html)
+- [ ] panhala-fort-granaries-water-history — [English](https://helioheritagefoods.in/blog/panhala-fort-granaries-water-history.html) · [मराठी](https://helioheritagefoods.in/blog/panhala-fort-granaries-water-history-mr.html)
+- [ ] radhanagari-dam-water-irrigation-kolhapur — [English](https://helioheritagefoods.in/blog/radhanagari-dam-water-irrigation-kolhapur.html) · [मराठी](https://helioheritagefoods.in/blog/radhanagari-dam-water-irrigation-kolhapur-mr.html)
+- [ ] warana-cooperative-movement-rural-life — [English](https://helioheritagefoods.in/blog/warana-cooperative-movement-rural-life.html) · [मराठी](https://helioheritagefoods.in/blog/warana-cooperative-movement-rural-life-mr.html)
+- [ ] kolhapur-weekly-markets-bazaar-history — [English](https://helioheritagefoods.in/blog/kolhapur-weekly-markets-bazaar-history.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapur-weekly-markets-bazaar-history-mr.html)
+- [ ] wild-edible-plants-northern-western-ghats — [English](https://helioheritagefoods.in/blog/wild-edible-plants-northern-western-ghats.html) · [मराठी](https://helioheritagefoods.in/blog/wild-edible-plants-northern-western-ghats-mr.html)
+- [ ] maharashtra-monsoon-pantry-preserved-foods — [English](https://helioheritagefoods.in/blog/maharashtra-monsoon-pantry-preserved-foods.html) · [मराठी](https://helioheritagefoods.in/blog/maharashtra-monsoon-pantry-preserved-foods-mr.html)
+- [ ] ajara-ghansal-rice-landrace — [English](https://helioheritagefoods.in/blog/ajara-ghansal-rice-landrace.html) · [मराठी](https://helioheritagefoods.in/blog/ajara-ghansal-rice-landrace-mr.html)
+- [ ] puran-poli-western-india-food-science — [English](https://helioheritagefoods.in/blog/puran-poli-western-india-food-science.html) · [मराठी](https://helioheritagefoods.in/blog/puran-poli-western-india-food-science-mr.html)
+- [ ] ukadiche-modak-ganeshotsav-tradition — [English](https://helioheritagefoods.in/blog/ukadiche-modak-ganeshotsav-tradition.html) · [मराठी](https://helioheritagefoods.in/blog/ukadiche-modak-ganeshotsav-tradition-mr.html)
+- [ ] kharvas-colostrum-dessert-maharashtra — [English](https://helioheritagefoods.in/blog/kharvas-colostrum-dessert-maharashtra.html) · [मराठी](https://helioheritagefoods.in/blog/kharvas-colostrum-dessert-maharashtra-mr.html)
+- [ ] maharashtra-thalipeeth-bhajani-grain-mix — [English](https://helioheritagefoods.in/blog/maharashtra-thalipeeth-bhajani-grain-mix.html) · [मराठी](https://helioheritagefoods.in/blog/maharashtra-thalipeeth-bhajani-grain-mix-mr.html)
+- [ ] maharashtra-ghavan-amboli-rice-crepes — [English](https://helioheritagefoods.in/blog/maharashtra-ghavan-amboli-rice-crepes.html) · [मराठी](https://helioheritagefoods.in/blog/maharashtra-ghavan-amboli-rice-crepes-mr.html)
+- [ ] south-konkan-bamboo-shoot-food-knowledge — [English](https://helioheritagefoods.in/blog/south-konkan-bamboo-shoot-food-knowledge.html) · [मराठी](https://helioheritagefoods.in/blog/south-konkan-bamboo-shoot-food-knowledge-mr.html)
+- [ ] jackfruit-western-ghats-food-economy — [English](https://helioheritagefoods.in/blog/jackfruit-western-ghats-food-economy.html) · [मराठी](https://helioheritagefoods.in/blog/jackfruit-western-ghats-food-economy-mr.html)
+- [ ] maharashtra-papad-kurdai-summer-food-work — [English](https://helioheritagefoods.in/blog/maharashtra-papad-kurdai-summer-food-work.html) · [मराठी](https://helioheritagefoods.in/blog/maharashtra-papad-kurdai-summer-food-work-mr.html)
+- [ ] traditional-grain-storage-maharashtra-households — [English](https://helioheritagefoods.in/blog/traditional-grain-storage-maharashtra-households.html) · [मराठी](https://helioheritagefoods.in/blog/traditional-grain-storage-maharashtra-households-mr.html)
+- [ ] kolhapur-jaggery-gi-meaning-quality — [English](https://helioheritagefoods.in/blog/kolhapur-jaggery-gi-meaning-quality.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapur-jaggery-gi-meaning-quality-mr.html)
+- [ ] banana-leaf-meal-tradition-india — [English](https://helioheritagefoods.in/blog/banana-leaf-meal-tradition-india.html) · [मराठी](https://helioheritagefoods.in/blog/banana-leaf-meal-tradition-india-mr.html)
+- [ ] traditional-indian-cookware-food-safety — [English](https://helioheritagefoods.in/blog/traditional-indian-cookware-food-safety.html) · [मराठी](https://helioheritagefoods.in/blog/traditional-indian-cookware-food-safety-mr.html)
+- [ ] stone-grinding-chakki-grain-processing — [English](https://helioheritagefoods.in/blog/stone-grinding-chakki-grain-processing.html) · [मराठी](https://helioheritagefoods.in/blog/stone-grinding-chakki-grain-processing-mr.html)
+- [ ] farmyard-manure-soil-health-western-maharashtra — [English](https://helioheritagefoods.in/blog/farmyard-manure-soil-health-western-maharashtra.html) · [मराठी](https://helioheritagefoods.in/blog/farmyard-manure-soil-health-western-maharashtra-mr.html)
+- [ ] western-ghats-home-gardens-food-biodiversity — [English](https://helioheritagefoods.in/blog/western-ghats-home-gardens-food-biodiversity.html) · [मराठी](https://helioheritagefoods.in/blog/western-ghats-home-gardens-food-biodiversity-mr.html)
+- [ ] kolhapur-laterite-soils-landscape-farming — [English](https://helioheritagefoods.in/blog/kolhapur-laterite-soils-landscape-farming.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapur-laterite-soils-landscape-farming-mr.html)
+- [ ] kolhapur-springs-groundwater-western-ghats — [English](https://helioheritagefoods.in/blog/kolhapur-springs-groundwater-western-ghats.html) · [मराठी](https://helioheritagefoods.in/blog/kolhapur-springs-groundwater-western-ghats-mr.html)
+- [ ] women-grain-processing-food-knowledge-maharashtra — [English](https://helioheritagefoods.in/blog/women-grain-processing-food-knowledge-maharashtra.html) · [मराठी](https://helioheritagefoods.in/blog/women-grain-processing-food-knowledge-maharashtra-mr.html)
+- [ ] community-seed-systems-maharashtra-landraces — [English](https://helioheritagefoods.in/blog/community-seed-systems-maharashtra-landraces.html) · [मराठी](https://helioheritagefoods.in/blog/community-seed-systems-maharashtra-landraces-mr.html)
+
+## Release gate
+Publish only after both language versions pass factual/source review, parity and natural-Marathi proofreading, metadata/internal-link checks, HTML/schema checks, and image-credit/license verification.
