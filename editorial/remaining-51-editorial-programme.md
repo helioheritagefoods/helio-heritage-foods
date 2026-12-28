@@ -162,3 +162,14 @@ Completed five further bilingual pairs:
 - `stone-grinding-chakki-grain-processing` — expanded the mechanics of hand grinding, embodied labour, measured comparisons and documentation of tools in use.
 
 Both language editions were updated. Basic HTML structure checks passed across all ten pages. No unsupported nutritional superiority claims or universal ritual rules were added.
+
+
+### Batch 10 — deepened (50 of 51 pairs; 100 pages total completed)
+Completed five further bilingual pairs:
+- `farmyard-manure-soil-health-western-maharashtra` — expanded manure variability, decomposition, nutrient budgeting and field records.
+- `western-ghats-home-gardens-food-biodiversity` — expanded the managed-ecosystem view, household change, seasonal survey method and consent-based knowledge sharing.
+- `kolhapur-laterite-soils-landscape-farming` — expanded laterite formation, slope and rainfall interactions, field-scale soil assessment and land-use history.
+- `kolhapur-springs-groundwater-western-ghats` — expanded seasonal spring monitoring, recharge-area protection, water-quality testing and community records.
+- `women-grain-processing-food-knowledge-maharashtra` — expanded the technical decision-making within household grain work, changing access to tools, attribution and the visibility of unpaid labour.
+
+Both language editions were updated. Basic HTML structure checks passed across all ten files. The final remaining pair is community seed systems in Maharashtra.
