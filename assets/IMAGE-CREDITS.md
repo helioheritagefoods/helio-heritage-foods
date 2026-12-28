@@ -124,7 +124,7 @@ The following image galleries are used on both the English and Marathi editions 
 ### Kolhapuri masala
 - Hero: **Dried Red Chillies Used in Indian Cooking.jpg** — AnsLibFan — [source](https://commons.wikimedia.org/wiki/File:Dried_Red_Chillies_Used_in_Indian_Cooking.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). General ingredient illustration, not a named Kolhapur variety.
 - **Spices in an Indian kitchen.JPG** — Dharmadhyaksha — [source](https://commons.wikimedia.org/wiki/File:Spices_in_an_Indian_kitchen.JPG) — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
-- **Spice market.jpg** — Bhootjholakhia — [source](https://commons.wikimedia.org/wiki/File:Spice_market.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- **Indian spice market.jpg** — The open draft — [source](https://commons.wikimedia.org/wiki/File:Indian_spice_market.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Common Indian spices.jpg** — PilotChicago — [source](https://commons.wikimedia.org/wiki/File:Common_Indian_spices.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **Whole Coriander.jpg** — Misterneedlemouse — [source](https://commons.wikimedia.org/wiki/File:Whole_Coriander.jpg) — [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
 
