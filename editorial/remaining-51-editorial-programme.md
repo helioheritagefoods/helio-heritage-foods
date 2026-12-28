@@ -77,3 +77,14 @@ Completed first-pass editorial expansions for:
 - `maharashtra-forgotten-grains` — expanded the seed-to-market conservation chain and the role of processing and household knowledge.
 
 English and Marathi editions were both updated. The four turmeric pages that use bilingual data attributes were checked for placement within the article's reading flow; the other six pages use separate English/Marathi article files. Basic structural checks found balanced document and article tags where those templates use them. This is an editorial content pass, not a final publication sign-off: references, factual claims, link targets, bilingual parity and rendered layout remain release-gate checks for the full programme.
+
+
+### Batch 2 — deepened (10 of 51 pairs; 20 pages total completed)
+Completed the second five bilingual pairs:
+- `rivers-southern-maharashtra` — expanded catchment-scale thinking, reservoir trade-offs and careful community river-health observations; added Maharashtra water-resources and NWDA references.
+- `traditional-vs-modern-spice-processing` — added hazard-based process design, grinding variables and batch traceability; added FSSAI and Spices Board references.
+- `maharashtra-ambil-fermented-millet-drink` — clarified fermentation variability, household documentation and safe handling; carefully distinguished defined research formulations from all household preparations and added the 2022 Krishikosh thesis record.
+- `tambda-pandhra-rassa-kolhapur` — expanded responsible recipe reconstruction, oral-history method, culinary variation and basic food-safety context without claiming one canonical recipe.
+- `chakli-bhajani-maharashtra` — expanded bhajani variation, roasting, dough texture, frying and household recipe documentation.
+
+Both language editions were updated for all five pairs. Basic HTML structure checks passed: each file retains one opening and closing HTML tag; the separate-article templates retain balanced article tags; expanded sections precede references. This is not a full rendered-browser or final fact-check sign-off.
