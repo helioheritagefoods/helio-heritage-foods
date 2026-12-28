@@ -133,4 +133,41 @@ The following image galleries are used on both the English and Marathi editions 
 
 ## Batch 2 — December 2026
 
-The five Batch 2 research features are text-led. No unverified or merely illustrative photographs have been added. This avoids implying that a generic image documents a specific Kolhapur talim, early film studio, Khidrapur temple detail or Dhangar migration route. Add subject-specific photographs only after creator, source and reuse licence are verified.
+The initial Batch 2 release was text-led. This follow-up adds four individually attributed Wikimedia Commons photographs to each subject, with captions that distinguish contextual illustrations from photographs of the specific Kolhapur place or event.
+
+
+## Batch 2: five bilingual regional heritage features
+
+The five Batch 2 subjects use the following Wikimedia Commons images in both language editions and in the matching homepage cards. Images are illustrative records, not evidence for details that cannot be established from the photograph. Each article displays a caption, creator/source and licence beside each photograph. Files are served from Wikimedia Commons using its Special:FilePath redirect; each caption links to the source file page.
+
+### Inside Kolhapur’s Taleems / कोल्हापूरच्या तालमी
+- **Kusti Sport Maharashtra (1) 01.jpg** — creator/credit: Nikhilmore nimo; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Kusti_Sport_Maharashtra_(1)_01.jpg).
+- **Kusti Sport Maharashtra (1) 04.jpg** — creator/credit: Nikhilmore nimo; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Kusti_Sport_Maharashtra_(1)_04.jpg).
+- **Kusti Sport Maharashtra (1) 08.jpg** — creator/credit: Nikhilmore nimo; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Kusti_Sport_Maharashtra_(1)_08.jpg).
+- **Kusti Sport Maharashtra (1) 10.jpg** — creator/credit: Nikhilmore nimo; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Kusti_Sport_Maharashtra_(1)_10.jpg).
+
+### Baburao Painter and early cinema / बाबुराव पेंटर आणि सुरुवातीचं चित्रपटविश्व
+- **Baburao Painter.jpg** — creator/credit: सुहास बहुळकर and दीपक घारे; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Baburao_Painter.jpg).
+- **Dattatreya - Baburao Painter.jpg** — creator/credit: Baburao Painter; reproduced from शिल्पकार चरित्रकोश, volume 6; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Dattatreya_-_Baburao_Painter.jpg).
+- **Rang Panchami - Baburao Painter.jpg** — creator/credit: Baburao Painter; reproduced from शिल्पकार चरित्रकोश, volume 6; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Rang_Panchami_-_Baburao_Painter.jpg).
+- **To the temple - Baburao Painter.jpg** — creator/credit: Baburao Painter; reproduced from शिल्पकार चरित्रकोश, volume 6; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:To_the_temple_-_Baburao_Painter.jpg).
+
+### Kopeshwar temple / कोपेश्वर मंदिर
+- **Kopeshwar temple at Khidrapur.jpg** — creator/credit: Sangamesh Pallakki; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Kopeshwar_temple_at_Khidrapur.jpg).
+- **KhidrapurTemple.JPG** — creator/credit: Shailesh.patil; licence: CC BY-SA 3.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:KhidrapurTemple.JPG).
+- **Kopeshwar Mandir front view.jpg** — creator/credit: Sneha Jog; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Kopeshwar_Mandir_front_view.jpg).
+- **Sri Krishna Sculpture Khidrapur.jpg** — creator/credit: Sangamesh Pallakki; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Sri_Krishna_Sculpture_Khidrapur.jpg).
+
+### Dhangar pastoral life / धनगर पशुपालकांचं जीवन
+- **Dhangar people in Chinawal 5.jpg** — creator/credit: abhiriksh; licence: CC BY-SA 3.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Dhangar_people_in_Chinawal_5.jpg).
+- **Dhangar people in Chinawal 10.jpg** — creator/credit: abhiriksh; licence: CC BY-SA 3.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Dhangar_people_in_Chinawal_10.jpg).
+- **Dhangar with sheep in Suki river at Chinawal 5.jpg** — creator/credit: abhiriksh; licence: CC BY-SA 3.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Dhangar_with_sheep_in_Suki_river_at_Chinawal_5.jpg).
+- **Edka (sheep).jpg** — creator/credit: शांताराम पंदेरे; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Edka_(sheep).jpg).
+
+### Shahu Maharaj / शाहू महाराज
+- **Maharajah of Kolhapur 1912.jpg** — creator/credit: Devare & Co., Bombay; Royal Collection RCIN 2702181; licence: Public Domain. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Maharajah_of_Kolhapur_1912.jpg).
+- **Maharaja Rajarshi Shahu - Social reformer of his era.jpg** — creator/credit: Apurba Biswas; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Maharaja_Rajarshi_Shahu_-_Social_reformer_of_his_era.jpg).
+- **Chhatrapati Shahu Maharaj of Kolhapur.jpg** — creator/credit: Anonymous; published in Princes and Chiefs of India, 1903; licence: Public Domain. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Chhatrapati_Shahu_Maharaj_of_Kolhapur.jpg).
+- **Bust of Rajarshi Shahu Maharaj 02.jpg** — creator/credit: Pratishkhedekar; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Bust_of_Rajarshi_Shahu_Maharaj_02.jpg).
+
+**Editorial note:** Images are used as illustrative visual records. Captions distinguish the actual photographed subject from the historical subject of the article and do not claim that a photograph was taken in Kolhapur unless the Commons record says so. The Dhangar gallery uses a sheep photograph rather than an identifiable individual portrait. Retain all attribution and share-alike notices when reusing these photographs.
