@@ -65,3 +65,15 @@ Scope: 51 English–Marathi article pairs (102 pages). The five Batch 1 benchmar
 
 ## Release gate
 Publish only after both language versions pass factual/source review, parity and natural-Marathi proofreading, metadata/internal-link checks, HTML/schema checks, and image-credit/license verification.
+
+## Progress log
+
+### Batch 1 — deepened (5 of 51 pairs; 10 pages)
+Completed first-pass editorial expansions for:
+- `healthy-kolhapur-plate` — strengthened evidence literacy, whole-day meal context and careful interpretation of ICMR guidance.
+- `how-to-check-turmeric-quality` — added batch-specific laboratory-report interpretation and responsible steps when adulteration is suspected.
+- `how-to-use-turmeric-powder` — clarified the distinction between culinary turmeric and concentrated curcumin products; added a practical recipe-measurement method.
+- `lavangi-mirchi` — added post-harvest chain context and a research agenda for authenticated regional samples.
+- `maharashtra-forgotten-grains` — expanded the seed-to-market conservation chain and the role of processing and household knowledge.
+
+English and Marathi editions were both updated. The four turmeric pages that use bilingual data attributes were checked for placement within the article's reading flow; the other six pages use separate English/Marathi article files. Basic structural checks found balanced document and article tags where those templates use them. This is an editorial content pass, not a final publication sign-off: references, factual claims, link targets, bilingual parity and rendered layout remain release-gate checks for the full programme.
