@@ -110,7 +110,7 @@ The following image galleries are used on both the English and Marathi editions 
 ### Forgotten trade routes of Kolhapur
 - Hero: **Panhala fort.JPG** — Rupeshpjadhav — [source](https://commons.wikimedia.org/wiki/File:Panhala_fort.JPG) — [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - **Panhala Fort Granary.jpg** — Shvet Mishra — [source](https://commons.wikimedia.org/wiki/File:Panhala_Fort_Granary.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-- **PanchGanga Ghats.jpg** — Madhavrao Bagal — [source](https://commons.wikimedia.org/wiki/File:PanchGanga_Ghats.jpg) — public domain.
+- **Ambarkhana of Fort Panhala.jpg** — Sharvarism — [source](https://commons.wikimedia.org/wiki/File:Ambarkhana_of_Fort_Panhala.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - **PanchgangaRiverAtKolhapur.jpg** — Koolkrazy — [source](https://commons.wikimedia.org/wiki/File:PanchgangaRiverAtKolhapur.jpg) — public domain.
 - **PanchgangaRiverBridges Ichalkaranaji Maharashtra.jpg** — ज्ञानदा गद्रे-फडके — [source](https://commons.wikimedia.org/wiki/File:PanchgangaRiverBridges_Ichalkaranaji_Maharashtra.jpg) — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
