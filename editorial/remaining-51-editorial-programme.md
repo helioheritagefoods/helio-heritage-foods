@@ -121,3 +121,14 @@ Completed the fifth five bilingual pairs:
 - `kandi-pedha-kolhapur-milk-sweet` — expanded milk-reduction craft, shop-history documentation and evidence standards for quality/shelf-life claims.
 
 Both language editions were updated. Basic HTML structure checks passed across all ten files; expanded sections precede references and article/document tags are balanced. The local-sweet articles remain shorter than the target long-form range and will need a deeper source-led history pass, including primary local records and maker interviews, before publication. No unverified origin story has been added.
+
+
+### Batch 6 — deepened (30 of 51 pairs; 60 pages total completed)
+Completed the sixth five bilingual pairs:
+- `panhala-fort-granaries-water-history` — expanded food-security logistics, evidence standards for interpreting storage structures, water-system survey methods and links between fort and countryside.
+- `radhanagari-dam-water-irrigation-kolhapur` — expanded the distinct engineering, irrigation-access, ecological and community histories; emphasised dated operating data and tail-end access.
+- `warana-cooperative-movement-rural-life` — expanded cooperative governance, participation, labour visibility and a balanced method for assessing rural change.
+- `kolhapur-weekly-markets-bazaar-history` — expanded market-day networks, field-survey method and questions of access and exclusion.
+- `wild-edible-plants-northern-western-ghats` — added strong identification-first, conservation, consent and food-safety cautions; no unsafe plant-identification or foraging directions were added.
+
+Both language editions were updated. Basic HTML structure checks passed for all ten files; extensions precede references and article/document tags remain balanced. The fort, dam, cooperative and market pieces still need primary-record review and field interviews before they can be considered fully researched long-form features.
