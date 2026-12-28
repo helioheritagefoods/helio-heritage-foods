@@ -110,3 +110,14 @@ Completed the fourth five bilingual pairs:
 - `kolhapur-horticulture-orchards-fruit-vegetable-farming` — expanded orchard investment, market logistics and record-keeping; added NABARD district planning and APMC market references.
 
 Both language editions were updated. Basic HTML checks passed for all ten files, with extensions before the reference sections and balanced article/document tags. Marathi editions remain somewhat shorter in raw word count; content parity is being assessed by coverage and will receive a separate language-quality pass before release.
+
+
+### Batch 5 — deepened (25 of 51 pairs; 50 pages total completed)
+Completed the fifth five bilingual pairs:
+- `kolhapur-farming-rainfall-zones-crop-choices` — expanded agro-climatic interpretation, crop-portfolio risk and field-level rainfall records; added MPKV zone context.
+- `thikpurli-barfi-kolhapur-village-sweet` — expanded process documentation, dairy-sweet safety and maker-led oral-history/archive methods.
+- `kolhapuri-bhadang-history-snack-culture` — expanded crispness, small-maker supply-chain realities and responsible historical documentation.
+- `kolhapur-misal-pav-history-variations` — expanded dish components, shop-level documentation and the everyday economy behind the dish.
+- `kandi-pedha-kolhapur-milk-sweet` — expanded milk-reduction craft, shop-history documentation and evidence standards for quality/shelf-life claims.
+
+Both language editions were updated. Basic HTML structure checks passed across all ten files; expanded sections precede references and article/document tags are balanced. The local-sweet articles remain shorter than the target long-form range and will need a deeper source-led history pass, including primary local records and maker interviews, before publication. No unverified origin story has been added.
