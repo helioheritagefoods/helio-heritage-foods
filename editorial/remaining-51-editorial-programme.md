@@ -151,3 +151,14 @@ Completed five further bilingual pairs:
 - `maharashtra-papad-kurdai-summer-food-work` — expanded drying science, product distinctions, pre-monsoon labour and responsibilities for commercial sale.
 
 Both English and Marathi editions were updated for each pair. Basic structural checks passed across all 20 files: each retains one opening and closing HTML tag and one balanced article element; added sections appear before the reference list. Marathi versions remain shorter in raw word count than English and require a dedicated language and depth-parity pass. These checks do not replace browser rendering, source-by-source fact-checking or field reporting.
+
+
+### Batch 9 — deepened (45 of 51 pairs; 90 pages total completed)
+Completed five further bilingual pairs:
+- `traditional-grain-storage-maharashtra-households` — expanded harvest preparation, traditional storage materials, inspection and the distinction between seed and food grain.
+- `kolhapur-jaggery-gi-meaning-quality` — clarified what GI registration does and does not certify; expanded process variables, measurable quality questions and producer participation.
+- `banana-leaf-meal-tradition-india` — expanded material handling, regional variation, serving as social practice and life-cycle context without treating one custom as universal.
+- `traditional-indian-cookware-food-safety` — added material-specific food-contact cautions for metals, clay and maintenance; avoided blanket claims that traditional vessels are always safe or unsafe.
+- `stone-grinding-chakki-grain-processing` — expanded the mechanics of hand grinding, embodied labour, measured comparisons and documentation of tools in use.
+
+Both language editions were updated. Basic HTML structure checks passed across all ten pages. No unsupported nutritional superiority claims or universal ritual rules were added.
