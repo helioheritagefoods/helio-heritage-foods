@@ -70,7 +70,7 @@ The following Wikimedia Commons photographs are used on the corresponding Englis
 | Kolhapur jaggery (sugarcane context) | Akshaybapat4 | [Trees and sugarcane fields, Western Ghats, Maharashtra (2013).jpg](https://commons.wikimedia.org/wiki/File:Trees_and_sugarcane_fields,_Western_Ghats,_Maharashtra_(2013).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Banana-leaf meal | Sannidhishetty | [South Indian Banana Leaf Meal.jpg](https://commons.wikimedia.org/wiki/File:South_Indian_Banana_Leaf_Meal.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Traditional cookware (kitchen context) | Anshik Kumar Tiwari | [Spices and spice powders.jpg](https://commons.wikimedia.org/wiki/File:Spices_and_spice_powders.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| Stone grinding (grain-processing context) | Anshik Kumar Tiwari | [Spices and spice powders.jpg](https://commons.wikimedia.org/wiki/File:Spices_and_spice_powders.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Stone grinding (grain-processing context) | Aliva Sahoo | [Traditional Stone Grinding Mill (Chakki).jpg](https://commons.wikimedia.org/wiki/File:Traditional_Stone_Grinding_Mill_(Chakki).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Farmyard manure (agricultural context) | Ankur P | [Blooming sugarcane near Kolhapur (2066168526).jpg](https://commons.wikimedia.org/wiki/File:Blooming_sugarcane_near_Kolhapur_(2066168526).jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | Western Ghats home gardens (landscape context) | iMahesh | [Thick vegetation of Western Ghats captured in Coorg 2.jpg](https://commons.wikimedia.org/wiki/File:Thick_vegetation_of_Western_Ghats_captured_in_Coorg_2.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Laterite landscapes | Dr. Raju Kasambe | [Lateritic Plateau in Goa by Dr. Raju Kasambe DSCN1160 (17).jpg](https://commons.wikimedia.org/wiki/File:Lateritic_Plateau_in_Goa_by_Dr._Raju_Kasambe_DSCN1160_(17).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
@@ -78,7 +78,7 @@ The following Wikimedia Commons photographs are used on the corresponding Englis
 | Women’s work and rural markets (market context) | आर्या जोशी | [कोकणातील गावातील आठवडी बाजार.jpg](https://commons.wikimedia.org/wiki/File:%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A4%A3%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%97%E0%A4%BE%E0%A4%B5%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%86%E0%A4%A0%E0%A4%B5%E0%A4%A1%E0%A5%80_%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BE%E0%A4%B0.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Community seed systems (crop-diversity context) | Jeevakbala | [Indian Pulses.jpg](https://commons.wikimedia.org/wiki/File:Indian_Pulses.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
-**Image-use note:** Some photographs are contextual illustrations rather than direct depictions of the exact local dish, process or place. Their captions state those limits. The same verified image may appear on the English and Marathi editions of its article. The stone-grinding article uses a ground-spice photograph as a general food-processing illustration, not as evidence of a stone mill.
+**Image-use note:** Some photographs are contextual illustrations rather than direct depictions of the exact local dish, process or place. Their captions state those limits. The same verified image may appear on the English and Marathi editions of its article.
 
 
 ## Final QA image replacements — December 2026
@@ -181,3 +181,8 @@ The following Marathi editions now display the same rights-recorded hero photogr
 - blog/maharashtra-forgotten-grains-mr.html — Raghu_Ranavaya, Pexels; [source](https://www.pexels.com/photo/close-up-of-sorghum-plant-in-indian-field-39971848/) · [Pexels License](https://www.pexels.com/license/). Illustrative sorghum field photograph, not identified as a specific Maharashtra farm or landrace.
 - blog/rivers-southern-maharashtra-mr.html — Koolkrazy, Wikimedia Commons; [source](https://commons.wikimedia.org/wiki/File:PanchgangaRiverAtKolhapur.jpg) · public domain.
 - blog/traditional-vs-modern-spice-processing-mr.html — Anil Sharma, Pexels; [source](https://www.pexels.com/photo/hand-using-mortar-and-pestle-with-spices-33428714/) · [Pexels License](https://www.pexels.com/license/).
+
+
+## Stone chakki article hero replacement — 29 December 2026
+
+- `blog/stone-grinding-chakki-grain-processing.html` and `blog/stone-grinding-chakki-grain-processing-mr.html` — **Traditional Stone Grinding Mill (Chakki).jpg**, photograph by **Aliva Sahoo**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Traditional_Stone_Grinding_Mill_(Chakki).jpg), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The photograph directly depicts a traditional stone chakki. Used without modification; attribution and licence are displayed in both article captions.
