@@ -69,7 +69,7 @@ The following Wikimedia Commons photographs are used on the corresponding Englis
 | Grain storage | Raghbirkhanna | [Grain storage container.jpg](https://commons.wikimedia.org/wiki/File:Grain_storage_container.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Kolhapur jaggery (sugarcane context) | Akshaybapat4 | [Trees and sugarcane fields, Western Ghats, Maharashtra (2013).jpg](https://commons.wikimedia.org/wiki/File:Trees_and_sugarcane_fields,_Western_Ghats,_Maharashtra_(2013).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Banana-leaf meal | Sannidhishetty | [South Indian Banana Leaf Meal.jpg](https://commons.wikimedia.org/wiki/File:South_Indian_Banana_Leaf_Meal.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| Traditional cookware (kitchen context) | Anshik Kumar Tiwari | [Spices and spice powders.jpg](https://commons.wikimedia.org/wiki/File:Spices_and_spice_powders.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| Traditional cookware | Poojilsharma07 | [Bhaddu, a brazen cooking pot.jpg](https://commons.wikimedia.org/wiki/File:Bhaddu,_a_brazen_cooking_pot.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Stone grinding (grain-processing context) | Aliva Sahoo | [Traditional Stone Grinding Mill (Chakki).jpg](https://commons.wikimedia.org/wiki/File:Traditional_Stone_Grinding_Mill_(Chakki).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | Farmyard manure (agricultural context) | Ankur P | [Blooming sugarcane near Kolhapur (2066168526).jpg](https://commons.wikimedia.org/wiki/File:Blooming_sugarcane_near_Kolhapur_(2066168526).jpg) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) |
 | Western Ghats home gardens (landscape context) | iMahesh | [Thick vegetation of Western Ghats captured in Coorg 2.jpg](https://commons.wikimedia.org/wiki/File:Thick_vegetation_of_Western_Ghats_captured_in_Coorg_2.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
@@ -186,3 +186,8 @@ The following Marathi editions now display the same rights-recorded hero photogr
 ## Stone chakki article hero replacement — 29 December 2026
 
 - `blog/stone-grinding-chakki-grain-processing.html` and `blog/stone-grinding-chakki-grain-processing-mr.html` — **Traditional Stone Grinding Mill (Chakki).jpg**, photograph by **Aliva Sahoo**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Traditional_Stone_Grinding_Mill_(Chakki).jpg), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The photograph directly depicts a traditional stone chakki. Used without modification; attribution and licence are displayed in both article captions.
+
+
+## Traditional cookware and food safety article hero replacement — 29 December 2026
+
+- `blog/traditional-indian-cookware-food-safety.html` and `blog/traditional-indian-cookware-food-safety-mr.html` — **Bhaddu, a brazen cooking pot.jpg**, photograph by **Poojilsharma07**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Bhaddu,_a_brazen_cooking_pot.jpg), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The photograph depicts a traditional brass Bhaddu cooking pot from Himachal Pradesh; captions explicitly identify its regional context and do not present it as a Kolhapur vessel. Used without modification.
