@@ -11,9 +11,8 @@ from urllib.parse import unquote, urlparse
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_site"
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3686465581284643" crossorigin="anonymous"></script>'
+ROBOTS_NOINDEX = r"<meta[^>]+name=[\"']robots[\"'][^>]+noindex"
 
-# Retired spice-shop-era URLs now point directly to the closest current editorial
-# destination. Unrelated retired pages return readers to the publication homepage.
 LEGACY_REDIRECTS = {
     "authentic-kolhapuri-tambda-rassa.html": "/blog/tambda-pandhra-rassa-kolhapur.html",
     "byadgi-vs-kashmiri-vs-lavangi-chilli.html": "/blog/lavangi-mirchi.html",
@@ -48,6 +47,12 @@ def redirect_page(target: str) -> str:
 </html>
 '''
 
+def local_file(relative_url: str) -> Path:
+    parsed = urlparse(relative_url)
+    rel = unquote(parsed.path.lstrip("/"))
+    target = OUT / (rel or "index.html")
+    return target / "index.html" if target.is_dir() else target
+
 def build() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -57,68 +62,103 @@ def build() -> None:
         ignore=shutil.ignore_patterns(".git", ".github", "_site", "__pycache__", "scripts"),
     )
 
-    # Publish a clean direct redirect for old URLs rather than a two-hop redirect.
     blog_dir = OUT / "blog"
     for old_name, destination in LEGACY_REDIRECTS.items():
         old_page = blog_dir / old_name
         if old_page.exists():
+            if destination != "/" and not local_file(destination).is_file():
+                raise SystemExit(f"Legacy redirect target does not exist: {old_name} -> {destination}")
             old_page.write_text(redirect_page(destination), encoding="utf-8")
     blog_index = blog_dir / "index.html"
     if blog_index.exists():
         blog_index.write_text(redirect_page("/"), encoding="utf-8")
 
-    # Auto ads: apply the loader to indexable editorial pages only. Redirects and
-    # utility pages are excluded. Existing tags are left untouched, preventing duplicates.
-    injected = 0
-    skipped = 0
-    for page in blog_dir.glob("*.html"):
-        html = page.read_text(encoding="utf-8")
-        if re.search(r"<meta[^>]+name=[\"']robots[\"'][^>]+noindex", html, re.I):
-            skipped += 1
-            continue
-        if "adsbygoogle.js?client=ca-pub-3686465581284643" in html:
-            skipped += 1
-            continue
-        if not re.search(r'</head\s*>', html, re.I):
-            raise SystemExit(f"Cannot inject AdSense loader; missing </head>: {page.relative_to(OUT)}")
-        html = re.sub(r'</head\s*>', ADSENSE + "\n</head>", html, count=1, flags=re.I)
-        page.write_text(html, encoding="utf-8")
-        injected += 1
-
-    # Sitemap URLs must resolve to files in the publication artifact.
     sitemap = OUT / "sitemap.xml"
     if not sitemap.exists():
         raise SystemExit("sitemap.xml is missing from the publication artifact")
     root = ET.parse(sitemap).getroot()
+    article_paths = []
     missing = []
-    for loc in root.findall(".//{*}loc"):
-        parsed = urlparse(loc.text or "")
-        rel = unquote(parsed.path.lstrip("/"))
-        target = OUT / (rel or "index.html")
-        if target.is_dir():
-            target = target / "index.html"
+    hreflang_errors = []
+    for url_node in root.findall(".//{*}url"):
+        loc_node = url_node.find("{*}loc")
+        if loc_node is None or not loc_node.text:
+            continue
+        loc = loc_node.text
+        target = local_file(loc)
         if not target.is_file():
-            missing.append(loc.text)
+            missing.append(loc)
+        if "/blog/" in urlparse(loc).path and urlparse(loc).path.endswith(".html"):
+            article_paths.append(target)
+            alternates = {
+                link.attrib.get("hreflang"): link.attrib.get("href")
+                for link in url_node.findall("{*}link")
+            }
+            for code in ("en-IN", "mr-IN", "x-default"):
+                href = alternates.get(code)
+                if not href:
+                    hreflang_errors.append(f"{loc}: missing {code}")
+                elif not local_file(href).is_file():
+                    hreflang_errors.append(f"{loc}: {code} target missing: {href}")
     if missing:
         raise SystemExit("Sitemap references missing files:\\n" + "\\n".join(missing))
+    if hreflang_errors:
+        raise SystemExit("Invalid sitemap language alternates:\\n" + "\\n".join(hreflang_errors))
 
-    # Validate that each non-redirect article page has exactly one AdSense loader.
-    article_pages = [p for p in blog_dir.glob("*.html") if not re.search(
-        r"<meta[^>]+name=[\"']robots[\"'][^>]+noindex", p.read_text(encoding="utf-8"), re.I
-    )]
-    bad_ads = []
-    for page in article_pages:
-        count = page.read_text(encoding="utf-8").count("adsbygoogle.js?client=ca-pub-3686465581284643")
-        if count != 1:
-            bad_ads.append((str(page.relative_to(OUT)), count))
-    if bad_ads:
-        raise SystemExit(f"AdSense loader count is not exactly one: {bad_ads}")
+    # Inject Auto ads loader on every sitemap-listed article/hub page, once only.
+    injected = 0
+    for page in article_paths:
+        html = page.read_text(encoding="utf-8")
+        if not re.search(ROBOTS_NOINDEX, html, re.I) and "adsbygoogle.js?client=ca-pub-3686465581284643" not in html:
+            if not re.search(r"</head\\s*>", html, re.I):
+                raise SystemExit(f"Cannot inject AdSense loader; missing </head>: {page.relative_to(OUT)}")
+            html = re.sub(r"</head\\s*>", ADSENSE + "\\n</head>", html, count=1, flags=re.I)
+            page.write_text(html, encoding="utf-8")
+            injected += 1
+
+    errors = []
+    content_pages = 0
+    for page in article_paths:
+        html = page.read_text(encoding="utf-8")
+        if re.search(ROBOTS_NOINDEX, html, re.I):
+            continue
+        content_pages += 1
+        checks = {
+            "title": bool(re.search(r"<title[^>]*>.*?</title>", html, re.I | re.S)),
+            "description": bool(re.search(r'<meta[^>]+name=["']description["']', html, re.I)),
+            "canonical": bool(re.search(r'<link[^>]+rel=["']canonical["']', html, re.I)),
+            "one H1": len(re.findall(r"<h1\\b", html, re.I)) == 1,
+            "language": bool(re.search(r'<html[^>]+lang=["'][^"']+', html, re.I)),
+            "AdSense loader": html.count("adsbygoogle.js?client=ca-pub-3686465581284643") == 1,
+            "image alt text": not any(
+                not re.search(r'\\balt=["'][^"']*["']', img, re.I)
+                for img in re.findall(r"<img\\b[^>]*>", html, re.I)
+            ),
+        }
+        for label, passed in checks.items():
+            if not passed:
+                errors.append(f"{page.relative_to(OUT)}: {label}")
+        for block in re.findall(r'<script[^>]+type=["']application/ld\\+json["'][^>]*>(.*?)</script>', html, re.I | re.S):
+            try:
+                import json
+                json.loads(block)
+            except Exception as exc:
+                errors.append(f"{page.relative_to(OUT)}: invalid JSON-LD ({exc})")
+
+    ads_txt = OUT / "ads.txt"
+    if not ads_txt.is_file() or "pub-3686465581284643" not in ads_txt.read_text(encoding="utf-8"):
+        errors.append("ads.txt: publisher declaration missing")
+    homepage = (OUT / "index.html").read_text(encoding="utf-8")
+    if homepage.count("adsbygoogle.js?client=ca-pub-3686465581284643") != 1:
+        errors.append("index.html: AdSense loader must appear exactly once")
+    if errors:
+        raise SystemExit("Site QA failed:\\n" + "\\n".join(errors))
 
     print(f"Built {OUT}")
-    print(f"Indexable article pages: {len(article_pages)}")
-    print(f"AdSense loaders injected: {injected}; existing/skipped: {skipped}")
+    print(f"Indexable article/hub pages validated: {content_pages}")
+    print(f"AdSense loaders injected during build: {injected}")
     print(f"Legacy redirects normalised: {len(LEGACY_REDIRECTS) + int(blog_index.exists())}")
-    print("Sitemap file targets: all valid")
+    print("Sitemap targets, hreflang pairs, SEO metadata, H1, image alt, JSON-LD and ads.txt: PASS")
 
 if __name__ == "__main__":
     build()
