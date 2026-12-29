@@ -430,3 +430,22 @@ article img{max-width:100%;height:auto}
   .editorial-grid>.card>.card-image-link img{height:clamp(190px,62vw,235px)!important}
   .editorial-grid>.card>.card-copy{padding:15px 16px 17px}
 }
+
+
+/* Editorial photo framing: preserve the complete photograph in story cards.
+   Different source aspect ratios should create neutral letterboxing, not crop the subject. */
+.editorial-grid>.card>.card-image-link{
+  background:#eeeae1;
+}
+.editorial-grid>.card>.card-image-link img{
+  object-fit:contain!important;
+  object-position:center center!important;
+  background:#eeeae1;
+}
+@media(max-width:640px){
+  .editorial-grid>.card>.card-image-link img{
+    object-fit:contain!important;
+    object-position:center center!important;
+    background:#eeeae1;
+  }
+}
