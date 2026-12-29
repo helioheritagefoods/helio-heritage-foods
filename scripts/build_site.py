@@ -73,7 +73,7 @@ def build() -> None:
     skipped = 0
     for page in blog_dir.glob("*.html"):
         html = page.read_text(encoding="utf-8")
-        if re.search(r'<meta[^>]+name=["']robots["'][^>]+noindex', html, re.I):
+        if re.search(r"<meta[^>]+name=[\"']robots[\"'][^>]+noindex", html, re.I):
             skipped += 1
             continue
         if "adsbygoogle.js?client=ca-pub-3686465581284643" in html:
@@ -81,7 +81,7 @@ def build() -> None:
             continue
         if not re.search(r'</head\s*>', html, re.I):
             raise SystemExit(f"Cannot inject AdSense loader; missing </head>: {page.relative_to(OUT)}")
-        html = re.sub(r'</head\s*>', ADSENSE + "\\n</head>", html, count=1, flags=re.I)
+        html = re.sub(r'</head\s*>', ADSENSE + "\n</head>", html, count=1, flags=re.I)
         page.write_text(html, encoding="utf-8")
         injected += 1
 
@@ -104,7 +104,7 @@ def build() -> None:
 
     # Validate that each non-redirect article page has exactly one AdSense loader.
     article_pages = [p for p in blog_dir.glob("*.html") if not re.search(
-        r'<meta[^>]+name=["']robots["'][^>]+noindex', p.read_text(encoding="utf-8"), re.I
+        r"<meta[^>]+name=[\"']robots[\"'][^>]+noindex", p.read_text(encoding="utf-8"), re.I
     )]
     bad_ads = []
     for page in article_pages:
