@@ -2,6 +2,7 @@
 """Build and validate the static Helio Heritage Foods site for GitHub Pages."""
 from __future__ import annotations
 
+import json
 import re
 import shutil
 import xml.etree.ElementTree as ET
@@ -11,7 +12,7 @@ from urllib.parse import unquote, urlparse
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_site"
 ADSENSE = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3686465581284643" crossorigin="anonymous"></script>'
-ROBOTS_NOINDEX = r"<meta[^>]+name=[\"']robots[\"'][^>]+noindex"
+ROBOTS_NOINDEX = r'<meta[^>]+name="robots"[^>]+noindex'
 
 LEGACY_REDIRECTS = {
     "authentic-kolhapuri-tambda-rassa.html": "/blog/tambda-pandhra-rassa-kolhapur.html",
@@ -101,18 +102,18 @@ def build() -> None:
                 elif not local_file(href).is_file():
                     hreflang_errors.append(f"{loc}: {code} target missing: {href}")
     if missing:
-        raise SystemExit("Sitemap references missing files:\\n" + "\\n".join(missing))
+        raise SystemExit("Sitemap references missing files:\n" + "\n".join(missing))
     if hreflang_errors:
-        raise SystemExit("Invalid sitemap language alternates:\\n" + "\\n".join(hreflang_errors))
+        raise SystemExit("Invalid sitemap language alternates:\n" + "\n".join(hreflang_errors))
 
     # Inject Auto ads loader on every sitemap-listed article/hub page, once only.
     injected = 0
     for page in article_paths:
         html = page.read_text(encoding="utf-8")
         if not re.search(ROBOTS_NOINDEX, html, re.I) and "adsbygoogle.js?client=ca-pub-3686465581284643" not in html:
-            if not re.search(r"</head\\s*>", html, re.I):
+            if not re.search(r'</head\s*>', html, re.I):
                 raise SystemExit(f"Cannot inject AdSense loader; missing </head>: {page.relative_to(OUT)}")
-            html = re.sub(r"</head\\s*>", ADSENSE + "\\n</head>", html, count=1, flags=re.I)
+            html = re.sub(r'</head\s*>', ADSENSE + "\n</head>", html, count=1, flags=re.I)
             page.write_text(html, encoding="utf-8")
             injected += 1
 
@@ -125,22 +126,21 @@ def build() -> None:
         content_pages += 1
         checks = {
             "title": bool(re.search(r"<title[^>]*>.*?</title>", html, re.I | re.S)),
-            "description": bool(re.search(r'<meta[^>]+name=["']description["']', html, re.I)),
-            "canonical": bool(re.search(r'<link[^>]+rel=["']canonical["']', html, re.I)),
-            "one H1": len(re.findall(r"<h1\\b", html, re.I)) == 1,
-            "language": bool(re.search(r'<html[^>]+lang=["'][^"']+', html, re.I)),
+            "description": bool(re.search(r'<meta[^>]+name="description"', html, re.I)),
+            "canonical": bool(re.search(r'<link[^>]+rel="canonical"', html, re.I)),
+            "one H1": len(re.findall(r"<h1\b", html, re.I)) == 1,
+            "language": bool(re.search(r'<html[^>]+lang="[^"]+', html, re.I)),
             "AdSense loader": html.count("adsbygoogle.js?client=ca-pub-3686465581284643") == 1,
             "image alt text": not any(
-                not re.search(r'\\balt=["'][^"']*["']', img, re.I)
-                for img in re.findall(r"<img\\b[^>]*>", html, re.I)
+                not re.search(r'\balt="[^"]*"', img, re.I)
+                for img in re.findall(r"<img\b[^>]*>", html, re.I)
             ),
         }
         for label, passed in checks.items():
             if not passed:
                 errors.append(f"{page.relative_to(OUT)}: {label}")
-        for block in re.findall(r'<script[^>]+type=["']application/ld\\+json["'][^>]*>(.*?)</script>', html, re.I | re.S):
+        for block in re.findall(r'<script[^>]+type="application/ld\+json"[^>]*>(.*?)</script>', html, re.I | re.S):
             try:
-                import json
                 json.loads(block)
             except Exception as exc:
                 errors.append(f"{page.relative_to(OUT)}: invalid JSON-LD ({exc})")
@@ -152,7 +152,7 @@ def build() -> None:
     if homepage.count("adsbygoogle.js?client=ca-pub-3686465581284643") != 1:
         errors.append("index.html: AdSense loader must appear exactly once")
     if errors:
-        raise SystemExit("Site QA failed:\\n" + "\\n".join(errors))
+        raise SystemExit("Site QA failed:\n" + "\n".join(errors))
 
     print(f"Built {OUT}")
     print(f"Indexable article/hub pages validated: {content_pages}")
