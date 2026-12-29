@@ -4,9 +4,9 @@ Editorial images are a mix of locally stored files and externally hosted photogr
 
 - `logo.png` and `helio-logo.jpg` — brand artwork supplied for Helio Heritage Foods.
 - `turmeric.jpg` — iKshana Productions, [Turmeric root, slices, and powder on wood](https://unsplash.com/photos/turmeric-root-slices-and-powder-on-wood-rbPMN9UMtkg), used under the Unsplash License.
-- `turmeric-powder.jpg` — turmeric product image used on the homepage. Original source/ownership should be confirmed by the business owner before publication.
-- `turmeric-roots.jpg` — turmeric roots image used on the product section. Original source/ownership should be confirmed by the business owner before publication.
-- `turambe-farmland.jpg` — local farmland image used in the story section. Original source/ownership should be confirmed by the business owner before publication.
+- `turmeric-powder.jpg` — archived original image; removed from the live homepage because its source/ownership could not be confirmed.
+- `turmeric-roots.jpg` — archived original image; removed from the live homepage because its source/ownership could not be confirmed.
+- `turambe-farmland.jpg` — archived image not currently referenced by the live homepage; verify source/permission before any future use.
 
 Older spice-product photographs remain in the repository for historical asset retention; they are not part of the publication’s editorial image set. Reuse them only when relevant to an article and when image rights are documented.
 
@@ -20,9 +20,9 @@ The following checks are **not yet confirmed**. A file being present in this rep
 
 | Image / placement | Current record | Required before treating as cleared |
 |---|---|---|
-| `assets/turmeric-powder.jpg` | Original source/ownership not confirmed | Identify creator/source and retain the applicable licence or written permission. |
-| `assets/turmeric-roots.jpg` | Original source/ownership not confirmed | Identify creator/source and retain the applicable licence or written permission. |
-| `assets/turambe-farmland.jpg` | Original source/ownership not confirmed | Confirm whether it is an original business photograph or obtain permission from its photographer/owner. |
+| `assets/turmeric-powder.jpg` | Archived; no longer used on live pages | Do not reuse unless source and commercial-use permission are verified. |
+| `assets/turmeric-roots.jpg` | Archived; no longer used on live pages | Do not reuse unless source and commercial-use permission are verified. |
+| `assets/turambe-farmland.jpg` | Not referenced by current live homepage | Keep archived; verify photographer/owner permission before future publication. |
 | `blog/history-of-food-culture-kolhapur.html` hero | Replaced with dried red chillies photograph by AnsLibFan, Wikimedia Commons | Cleared for reuse under CC BY-SA 4.0; attribution and licence link displayed on page. |
 | `blog/kolhapur-jatra-urus-utsav.html` and Journal card | Replaced with Jyotiba-temple-palkhi-view.jpg by Lovelitjadhav, Wikimedia Commons | Cleared for reuse under CC BY-SA 4.0; attribution and licence link displayed on page. |
 | `assets/turmeric.jpg` | Unsplash source recorded in the list above | Keep a copy of the applicable licence/source details with the project records. |
@@ -191,3 +191,9 @@ The following Marathi editions now display the same rights-recorded hero photogr
 ## Traditional cookware and food safety article hero replacement — 29 December 2026
 
 - `blog/traditional-indian-cookware-food-safety.html` and `blog/traditional-indian-cookware-food-safety-mr.html` — **Bhaddu, a brazen cooking pot.jpg**, photograph by **Poojilsharma07**, [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Bhaddu,_a_brazen_cooking_pot.jpg), licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The photograph depicts a traditional brass Bhaddu cooking pot from Himachal Pradesh; captions explicitly identify its regional context and do not present it as a Kolhapur vessel. Used without modification.
+
+
+## Homepage turmeric editorial-card replacements (29 December 2026)
+
+- Turmeric powder card — [Grounded turmeric.jpg](https://commons.wikimedia.org/wiki/File:Grounded_turmeric.jpg), photograph by **Barbara-Ingeborg**, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The image is credited on the homepage card.
+- Turmeric rhizome card — [Turmeric rhizomes.jpg](https://commons.wikimedia.org/wiki/File:Turmeric_rhizomes.jpg), photograph by **Lavinia Engelbrecht**, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The image is credited on the homepage card.

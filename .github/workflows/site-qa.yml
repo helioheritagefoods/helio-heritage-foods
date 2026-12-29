@@ -1,0 +1,22 @@
+name: Site QA
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [qa/complete-site-repair]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+      - name: Check build script syntax
+        run: python -m py_compile scripts/build_site.py
+      - name: Build and validate publication
+        run: python scripts/build_site.py
