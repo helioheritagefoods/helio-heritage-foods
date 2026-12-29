@@ -1,6 +1,6 @@
 # Image credits and ownership notes
 
-Most existing site images are stored locally in the repository. The five new research-feature hero images are loaded from their source providers; their photographers, source pages and applicable licences are recorded below.
+Editorial images are a mix of locally stored files and externally hosted photographs from Wikimedia Commons and Pexels. The photographer, source-file page and applicable licence or permission record are documented below; article captions retain the corresponding attribution.
 
 - `logo.png` and `helio-logo.jpg` — brand artwork supplied for Helio Heritage Foods.
 - `turmeric.jpg` — iKshana Productions, [Turmeric root, slices, and powder on wood](https://unsplash.com/photos/turmeric-root-slices-and-powder-on-wood-rbPMN9UMtkg), used under the Unsplash License.
@@ -8,7 +8,7 @@ Most existing site images are stored locally in the repository. The five new res
 - `turmeric-roots.jpg` — turmeric roots image used on the product section. Original source/ownership should be confirmed by the business owner before publication.
 - `turambe-farmland.jpg` — local farmland image used in the story section. Original source/ownership should be confirmed by the business owner before publication.
 
-Older spice-product photographs remain in the repository for historical asset retention but are not used to promote products on the turmeric-only website. Do not reintroduce them without an explicit business decision.
+Older spice-product photographs remain in the repository for historical asset retention; they are not part of the publication’s editorial image set. Reuse them only when relevant to an article and when image rights are documented.
 
 See the [Unsplash License](https://unsplash.com/license) for the stock image listed above.
 - `blog/kolhapur-jatra-urus-utsav.html` and the Journal card — Jyotiba Chaitra Yatra photograph sourced from [Shree Jyotirling Devasthan](https://shreejyotiba.com/festchitra.php); source attribution is displayed with the article image. Confirm permission/usage terms with the source before any wider commercial reuse.
@@ -30,7 +30,7 @@ The following checks are **not yet confirmed**. A file being present in this rep
 **Release rule:** For entries that remain unconfirmed, do not mark them as rights-cleared until the business owner has verified the source and retained evidence of the applicable licence or permission. Where permission cannot be confirmed, replace the image with an owned or properly licensed alternative. No original image files were modified in this update; the two active article placements were switched to the licensed Commons photographs listed below.
 
 
-## Roots & Reasons: five new research features
+## Five early research features (originally published under Roots & Reasons)
 
 The five new article pages use the following free-to-use images. Credits are displayed next to the photographs on the article pages. Pexels images are used under the Pexels License; Wikimedia Commons images retain the individual licence stated on their file pages.
 
@@ -171,3 +171,13 @@ The five Batch 2 subjects use the following Wikimedia Commons images in both lan
 - **Bust of Rajarshi Shahu Maharaj 02.jpg** — creator/credit: Pratishkhedekar; licence: CC BY-SA 4.0. Source: [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:Bust_of_Rajarshi_Shahu_Maharaj_02.jpg).
 
 **Editorial note:** Images are used as illustrative visual records. Captions distinguish the actual photographed subject from the historical subject of the article and do not claim that a photograph was taken in Kolhapur unless the Commons record says so. The Dhangar gallery uses a sheep photograph rather than an identifiable individual portrait. Retain all attribution and share-alike notices when reusing these photographs.
+
+
+## Marathi edition hero-image parity — 29 December 2026
+
+The following Marathi editions now display the same rights-recorded hero photographs as their English counterparts. Captions and alternative text are written in Marathi; photographer, source page and licence remain linked on the article itself.
+
+- blog/lavangi-mirchi-mr.html — Fer Martinez Gonzalez, Pexels; [source](https://www.pexels.com/photo/red-dried-chilies-in-the-market-12028962/) · [Pexels License](https://www.pexels.com/license/). Illustrative dried-chilli market photograph, not identified as Lavangi.
+- blog/maharashtra-forgotten-grains-mr.html — Raghu_Ranavaya, Pexels; [source](https://www.pexels.com/photo/close-up-of-sorghum-plant-in-indian-field-39971848/) · [Pexels License](https://www.pexels.com/license/). Illustrative sorghum field photograph, not identified as a specific Maharashtra farm or landrace.
+- blog/rivers-southern-maharashtra-mr.html — Koolkrazy, Wikimedia Commons; [source](https://commons.wikimedia.org/wiki/File:PanchgangaRiverAtKolhapur.jpg) · public domain.
+- blog/traditional-vs-modern-spice-processing-mr.html — Anil Sharma, Pexels; [source](https://www.pexels.com/photo/hand-using-mortar-and-pestle-with-spices-33428714/) · [Pexels License](https://www.pexels.com/license/).
