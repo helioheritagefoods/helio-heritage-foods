@@ -151,6 +151,24 @@ def build() -> None:
     homepage = (OUT / "index.html").read_text(encoding="utf-8")
     if homepage.count("adsbygoogle.js?client=ca-pub-3686465581284643") != 1:
         errors.append("index.html: AdSense loader must appear exactly once")
+    if "/assets/turmeric-powder.jpg" in homepage or "/assets/turmeric-roots.jpg" in homepage:
+        errors.append("index.html: unverified turmeric images are still referenced")
+    grid_match = re.search(r'<div[^>]+id="storyGrid"[^>]*>([\\s\\S]*?)</div>\\s*</section>', homepage, re.I)
+    if not grid_match:
+        errors.append("index.html: story grid not found for mobile-card QA")
+    else:
+        grid_html = grid_match.group(1)
+        pairs = dict(re.findall(r"'(/blog/[^']+\\.html)':'(/blog/[^']+\\.html)'", homepage))
+        if len(pairs) != 62:
+            errors.append(f"index.html: expected 62 bilingual article mappings, found {len(pairs)}")
+        cards = re.findall(r'<article\\b([^>]*)>([\\s\\S]*?)</article>', grid_html, re.I)
+        for number, (attrs, body) in enumerate(cards, start=1):
+            if "batch2" not in attrs and 'class="card-image-link"' not in body:
+                errors.append(f"index.html: story card {number} is missing its responsive media wrapper")
+            for href in re.findall(r'href="(/blog/[^"]+\\.html)"', body):
+                english_href = href[:-8] + ".html" if href.endswith("-mr.html") else href
+                if pairs.get(english_href) != (english_href[:-5] + "-mr.html" if href.endswith("-mr.html") else href.replace(".html", "-mr.html")):
+                    errors.append(f"index.html: story card {number} has no matching language route for {href}")
     if errors:
         raise SystemExit("Site QA failed:\n" + "\n".join(errors))
 
