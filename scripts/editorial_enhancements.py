@@ -482,7 +482,7 @@ def enhance_site() -> None:
     # Every public HTML page receives a social image, using the publication mark as fallback.
     for page in pages:
         text = page.read_text(encoding="utf-8")
-        if not re.search(r'<meta[^>]+property=["\\']og:image["\\']', text, re.I):
+        if not re.search(r'<meta[^>]+property=["\']og:image["\']', text, re.I):
             first = re.search(r'<img\b[^>]*\bsrc=["\']([^"\']+)', text, re.I)
             src = first.group(1) if first else "/assets/logo.png"
             image_url = urllib.parse.urljoin(BASE + "/", src)
@@ -498,7 +498,7 @@ def enhance_site() -> None:
         rel = page.relative_to(OUT).as_posix()
         base_story = re.sub(r"-mr(?=\.html$)", "", rel)
         source_html = page.read_text(encoding="utf-8")
-        for src in re.findall(r'<img\\b[^>]*\\bsrc=["\\']([^"\\']+)', source_html, re.I):
+        for src in re.findall(r'<img\b[^>]*\bsrc=["\']([^"\']+)', source_html, re.I):
             source_uses.setdefault(canonical_source(html.unescape(src)), set()).add(base_story)
     for source, stories in source_uses.items():
         if len(stories) > 1:
