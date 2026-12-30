@@ -199,3 +199,8 @@ The following Marathi editions now display the same rights-recorded hero photogr
 - Turmeric rhizome card — [Turmeric rhizomes.jpg](https://commons.wikimedia.org/wiki/File:Turmeric_rhizomes.jpg), photograph by **Lavinia Engelbrecht**, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The image is credited on the homepage card.
 
 - `maharashtra-monsoon-pantry-preserved-foods` article hero and homepage card — Jakub Hałun, [Sun-drying papads on a rooftop near the spice market in Old Delhi](https://commons.wikimedia.org/wiki/File:20191205_Ciasta_suszone_w_s%C5%82o%C5%84cu,_dach_w_Starym_Delhi_0715_6766.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Used as an illustrative image of seasonal food preservation; it is not a photograph from Maharashtra.
+
+
+## Shahu Maharaj education and social reform article photo update — 30 December 2026
+
+- `blog/shahu-maharaj-education-social-reform-kolhapur.html`, `blog/shahu-maharaj-education-social-reform-kolhapur-mr.html` and the homepage article card — **The Rajaram College Kolhapur.jpg**, photograph by **C. C. Dyson**, 1913, from *From a Punjaub pomegranate grove* (1913), [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:The_Rajaram_College_Kolhapur.jpg), public domain in India. The caption identifies the historic college building and does not imply that the photograph depicts a hostel.
