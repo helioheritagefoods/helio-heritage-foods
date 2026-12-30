@@ -204,3 +204,10 @@ The following Marathi editions now display the same rights-recorded hero photogr
 ## Shahu Maharaj education and social reform article photo update — 30 December 2026
 
 - `blog/shahu-maharaj-education-social-reform-kolhapur.html`, `blog/shahu-maharaj-education-social-reform-kolhapur-mr.html` and the homepage article card — **The Rajaram College Kolhapur.jpg**, photograph by **C. C. Dyson**, 1913, from *From a Punjaub pomegranate grove* (1913), [Wikimedia Commons file page](https://commons.wikimedia.org/wiki/File:The_Rajaram_College_Kolhapur.jpg), public domain in India. The caption identifies the historic college building and does not imply that the photograph depicts a hostel.
+
+
+### Healthy Kolhapur Plate — replacement image
+- **Photo:** Kunal Lakhotia, *Delicious Indian Dal and Rice with Herbs* (Pexels, photo 28674708).
+- **Source:** https://www.pexels.com/photo/delicious-indian-dal-and-rice-with-herbs-28674708/
+- **Licence:** Pexels License — https://www.pexels.com/license/
+- **Use:** English and Marathi versions of `healthy-kolhapur-plate`; representative everyday dal-and-rice meal, not a claim that this exact meal is uniquely Kolhapuri.
