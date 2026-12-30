@@ -432,6 +432,16 @@ def enhance_site() -> None:
         caption_issues(page, text, issue_list)
         page.write_text(text, encoding="utf-8")
 
+    # Refresh the source-caption map after any licence wording corrections above.
+    caption_by_source = {}
+    for page in article_pages:
+        source_html = page.read_text(encoding="utf-8")
+        for figure in re.findall(r"<figure\\b[\\s\\S]*?</figure>", source_html, re.I):
+            img = re.search(r'<img\\b[^>]*\\bsrc=["\\']([^"\\']+)', figure, re.I)
+            cap = re.search(r"<figcaption\\b[^>]*>([\\s\\S]*?)</figcaption>", figure, re.I)
+            if img and cap:
+                caption_by_source[canonical_source(html.unescape(img.group(1)))] = cap.group(1)
+
     # Enhance homepage cards, category taxonomy, story count and descriptive links.
     homepage = OUT / "index.html"
     if homepage.exists():
@@ -521,6 +531,7 @@ def enhance_site() -> None:
             text = inject_head(text, f'<meta property="og:image" content="{image_url}">')
             page.write_text(text, encoding="utf-8")
 
+    issue_list.append("Licence text has been aligned with explicit caption licence URLs where unambiguous, but each URL still requires confirmation against its Wikimedia/Pexels source record.")
     issue_list.append("Historical claims have not been independently fact-checked by this technical build; retain source-level editorial review.")
     issue_list.append("The Kolhapur Agricultural Produce Market image caption/source could not be matched to the current image-credit register; verify the actual photograph and caption before publication.")
 
