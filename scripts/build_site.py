@@ -200,6 +200,13 @@ def inject_article_ad_slots(page: Path, html_text: str) -> str:
 GLOBAL_FOOTER = '''<nav class="hh-global-footer-links" aria-label="Publication information"><a href="/#about">About</a><a href="/contact/">Contact</a><a href="/privacy.html">Privacy Policy</a><a href="/disclaimer/">Disclaimer</a><a href="/terms.html">Terms</a></nav>'''
 GLOBAL_FOOTER_STYLE = '''<style id="hh-global-footer-style">.hh-global-footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 20px;width:100%;margin:18px auto 0;padding:16px 8px 0;border-top:1px solid #ded8ca}.hh-global-footer-links a{color:inherit;font-size:12px;text-decoration:underline;text-underline-offset:3px}.hh-ad-slot{display:block;width:100%;min-height:280px;min-width:0;clear:both;margin:30px 0;background:transparent;contain:layout style}@media(max-width:640px){.hh-ad-slot{min-height:250px;margin:24px 0}}@media(prefers-reduced-motion:reduce){.hh-ad-slot{scroll-behavior:auto}}</style>'''
 
+def inject_head(html_text: str, markup: str) -> str:
+    """Insert markup into the document head, failing clearly if no head exists."""
+    if not re.search(r"</head\\s*>", html_text, re.I):
+        raise SystemExit("Cannot inject head markup: document is missing </head>")
+    return re.sub(r"</head\\s*>", markup + "\\n</head>", html_text, count=1, flags=re.I)
+
+
 def inject_global_footer(page: Path) -> None:
     html_text = page.read_text(encoding='utf-8')
     if re.search(ROBOTS_NOINDEX, html_text, re.I):
