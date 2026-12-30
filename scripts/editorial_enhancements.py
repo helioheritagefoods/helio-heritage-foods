@@ -472,7 +472,7 @@ def enhance_site() -> None:
     for page in pages:
         text = page.read_text(encoding="utf-8")
         if not re.search(r'<meta[^>]+property=["\\']og:image["\\']', text, re.I):
-            first = re.search(r'<img\\b[^>]*\\bsrc=["\\']([^"\\']+)', text, re.I)
+            first = re.search(r'<img\b[^>]*\bsrc=["\']([^"\']+)', text, re.I)
             src = first.group(1) if first else "/assets/logo.png"
             image_url = urllib.parse.urljoin(BASE + "/", src)
             text = inject_head(text, f'<meta property="og:image" content="{image_url}">')
