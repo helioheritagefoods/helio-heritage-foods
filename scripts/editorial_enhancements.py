@@ -226,7 +226,7 @@ def caption_issues(page: Path, content: str, issues: list[str]) -> None:
             issues.append(f"{page.relative_to(OUT)} figure {n}: missing caption/credit")
             continue
         body = caption.group(1)
-        if not re.search(r"(?:Photo|Photograph|Artwork|Image)\s*(?::|by\b)|(?:छायाचित्र|फोटो|चित्र)\s*[:：]?", body, re.I):
+        if not re.search(r"(?:Photo|Photograph|Artwork|Artwork reproduction|Image)\s*(?::|by\b)|(?:छायाचित्र|फोटो|चित्र)\s*[:：]?", body, re.I):
             issues.append(f"{page.relative_to(OUT)} figure {n}: photographer/creator credit not explicit")
         licence_links = re.findall(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>([\s\S]*?)</a>', body, re.I)
         labels = [(licence_label(href), clean_text(label)) for href, label in licence_links if licence_label(href)]
