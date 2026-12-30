@@ -24,3 +24,10 @@ jobs:
         run: python -m py_compile scripts/build_site.py scripts/editorial_enhancements.py
       - name: Build and validate publication
         run: python scripts/build_site.py
+      - name: Upload editorial audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-site-audit
+          path: _site/EDITORIAL_AUDIT.md
+          if-no-files-found: warn
