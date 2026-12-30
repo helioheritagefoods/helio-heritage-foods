@@ -114,11 +114,22 @@ def optimize_image(src: str, page: Path, issues: list[str]) -> tuple[str, int | 
         if not target.exists():
             try:
                 host = parsed.netloc.lower()
-                if "wikimedia.org" in host:
-                    rate_limit_host(host, 0.6)
-                request = urllib.request.Request(src, headers={"User-Agent": "HelioHeritageFoodsEditorial/1.0 (+https://helioheritagefoods.in/; mailto:info@helioheritagefoods.com)"})
-                with urllib.request.urlopen(request, timeout=25) as response:
-                    raw = response.read()
+                raw = None
+                for attempt in range(3):
+                    if "wikimedia.org" in host:
+                        rate_limit_host(host, 1.2)
+                    request = urllib.request.Request(src, headers={"User-Agent": "HelioHeritageFoodsEditorial/1.0 (+https://helioheritagefoods.in/; mailto:info@helioheritagefoods.com)"})
+                    try:
+                        with urllib.request.urlopen(request, timeout=25) as response:
+                            raw = response.read()
+                        break
+                    except urllib.error.HTTPError as exc:
+                        if exc.code == 429 and attempt < 2:
+                            time.sleep(3 * (attempt + 1))
+                            continue
+                        raise
+                if raw is None:
+                    raise RuntimeError("image download returned no data")
                 target.parent.mkdir(parents=True, exist_ok=True)
                 temp = target.with_suffix(".download")
                 temp.write_bytes(raw)
