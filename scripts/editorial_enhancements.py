@@ -337,15 +337,19 @@ def check_internal_links(page: Path, text: str, issues: list[str]) -> set[str]:
 def check_external(url: str) -> tuple[str, str]:
     try:
         req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "HelioHeritageFoodsLinkCheck/1.0"})
-        with urllib.request.urlopen(req, timeout=10) as response:
+        with urllib.request.urlopen(req, timeout=6) as response:
             return url, str(response.status)
+    except urllib.error.HTTPError as head_error:
+        if head_error.code not in (405, 501):
+            return url, str(head_error.code)
     except Exception as head_error:
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "HelioHeritageFoodsLinkCheck/1.0", "Range": "bytes=0-0"})
-            with urllib.request.urlopen(req, timeout=10) as response:
-                return url, str(response.status)
-        except Exception as get_error:
-            return url, f"unverified ({type(get_error).__name__}: {get_error})"
+        return url, f"unverified ({type(head_error).__name__}: {head_error})"
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "HelioHeritageFoodsLinkCheck/1.0", "Range": "bytes=0-0"})
+        with urllib.request.urlopen(req, timeout=6) as response:
+            return url, str(response.status)
+    except Exception as get_error:
+        return url, f"unverified ({type(get_error).__name__}: {get_error})"
 
 def enhance_site() -> None:
     pages = sorted(p for p in OUT.rglob("*.html") if p.is_file())
@@ -526,7 +530,7 @@ def enhance_site() -> None:
             continue
         external_urls.update(check_internal_links(page, page.read_text(encoding="utf-8"), issue_list))
     statuses = {}
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=32) as pool:
         futures = [pool.submit(check_external, url) for url in sorted(external_urls)]
         for future in as_completed(futures):
             url, status = future.result()
