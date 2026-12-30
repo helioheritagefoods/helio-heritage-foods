@@ -169,14 +169,14 @@ def licence_label(href: str) -> str | None:
     return None
 
 def normalize_caption_licences(content: str, page: Path, issues: list[str]) -> str:
-    """When a single licence URL is explicit, make its visible caption label agree with that URL."""
+    """Align caption wording with a single explicit licence URL; the URL itself still needs source verification."""
     def fix_figure(match: re.Match) -> str:
         figure = match.group(0)
-        cap = re.search(r"(<figcaption\\b[^>]*>)([\\s\\S]*?)(</figcaption>)", figure, re.I)
+        cap = re.search(r"(<figcaption\b[^>]*>)([\s\S]*?)(</figcaption>)", figure, re.I)
         if not cap:
             return figure
         body = cap.group(2)
-        links = re.findall(r'<a\\b[^>]*href=["\\']([^"\\']+)["\\'][^>]*>([\\s\\S]*?)</a>', body, re.I)
+        links = re.findall(r"<a\b[^>]*href=[\"']([^\"']+)[\"'][^>]*>([\s\S]*?)</a>", body, re.I)
         licences = [(href, licence_label(href)) for href, _ in links if licence_label(href)]
         if len(licences) != 1:
             return figure
@@ -185,14 +185,14 @@ def normalize_caption_licences(content: str, page: Path, issues: list[str]) -> s
             return figure
         names = re.findall(r"CC BY-SA [0-9.]+|CC BY [0-9.]+|CC0 [0-9.]+|Public domain|Pexels License|Unsplash License", clean_text(body), re.I)
         if any(name.lower() != expected.lower() for name in names):
-            issues.append(f"{page.relative_to(OUT)}: normalized caption licence wording to match its explicit licence URL ({expected}); verify URL against source file.")
+            issues.append(f"{page.relative_to(OUT)}: caption licence wording aligned to its explicit licence URL ({expected}); verify that URL against the source file.")
             for name in set(names):
                 if name.lower() != expected.lower():
                     body = re.sub(re.escape(name), expected, body, flags=re.I)
-        link_pattern = re.compile(r'(<a\\b[^>]*href=["\\']' + re.escape(href) + r'["\\'][^>]*>)([\\s\\S]*?)(</a>)', re.I)
+        link_pattern = re.compile(r"(<a\b[^>]*href=[\"']" + re.escape(href) + r"[\"'][^>]*>)([\s\S]*?)(</a>)", re.I)
         body = link_pattern.sub(lambda m: m.group(1) + html.escape(expected) + m.group(3), body, count=1)
-        return cap.group(1) + body + cap.group(3) if False else figure.replace(cap.group(0), cap.group(1) + body + cap.group(3), 1)
-    return re.sub(r"<figure\\b[\\s\\S]*?</figure>", fix_figure, content, flags=re.I)
+        return figure.replace(cap.group(0), cap.group(1) + body + cap.group(3), 1)
+    return re.sub(r"<figure\b[\s\S]*?</figure>", fix_figure, content, flags=re.I)
 
 def caption_issues(page: Path, content: str, issues: list[str]) -> None:
     figures = re.findall(r"<figure\b[\s\S]*?</figure>", content, re.I)
