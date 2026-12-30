@@ -436,9 +436,9 @@ def enhance_site() -> None:
     caption_by_source = {}
     for page in article_pages:
         source_html = page.read_text(encoding="utf-8")
-        for figure in re.findall(r"<figure\\b[\\s\\S]*?</figure>", source_html, re.I):
-            img = re.search(r'<img\\b[^>]*\\bsrc=["\\']([^"\\']+)', figure, re.I)
-            cap = re.search(r"<figcaption\\b[^>]*>([\\s\\S]*?)</figcaption>", figure, re.I)
+        for figure in re.findall(r"<figure\b[\s\S]*?</figure>", source_html, re.I):
+            img = re.search(r'<img\b[^>]*\bsrc=["\']([^"\']+)', figure, re.I)
+            cap = re.search(r"<figcaption\b[^>]*>([\s\S]*?)</figcaption>", figure, re.I)
             if img and cap:
                 caption_by_source[canonical_source(html.unescape(img.group(1)))] = cap.group(1)
 
