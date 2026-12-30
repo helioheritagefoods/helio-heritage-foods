@@ -303,7 +303,7 @@ def build_story_card_metadata(index: str, story_meta: dict[str, dict]) -> str:
         reviewed_mr = format_marathi_date(reviewed)
         meta = (f'<p class="card-meta"><span data-en="Published {date_en}" data-mr="प्रकाशित {date_mr}">Published {date_en}</span> · '
                 f'<span data-en="Reviewed {reviewed}" data-mr="पुनरावलोकन {reviewed_mr}">Reviewed {reviewed}</span> · '
-                f'<span data-en="By {AUTHOR}" data-mr="लेखन: हेलिओ हेरिटेज फूड्स संपादकीय विभाग">By {AUTHOR}</span></p>')
+                f'<span data-en="By {AUTHOR}" data-mr="लेखन: Er. S. S. Khot">By {AUTHOR}</span></p>')
         if 'class="card-meta"' not in body:
             body = re.sub(r'(<a\b[^>]*class=["\'][^"\']*\bread\b)', meta + r'\1', body, count=1, flags=re.I)
         updated.append(f"<article{attrs}>{body}</article>")
