@@ -240,21 +240,24 @@ def build_story_card_metadata(index: str, story_meta: dict[str, dict]) -> str:
         published = info.get("published") or ""
         attrs += f' data-published="{published}"'
         tag_re = re.compile(r'(<span\b[^>]*class=["\'][^"\']*\btag\b[^"\']*["\'][^>]*>)([\s\S]*?)(</span>)', re.I)
-        body = tag_re.sub(lambda m: re.sub(r'\sdata-en=["\'][^"\']*["\']', '', m.group(1)) .replace(">", f' data-en="{html.escape(en, quote=True)}" data-mr="{html.escape(mr, quote=True)}">') + en + m.group(3), body, count=1)
+        def replace_tag_label(m: re.Match) -> str:
+            opening = re.sub(r'\sdata-(?:en|mr)=["\'][^"\']*["\']', '', m.group(1), flags=re.I)
+            opening = opening[:-1] + f' data-en="{html.escape(en, quote=True)}" data-mr="{html.escape(mr, quote=True)}">'
+            return opening + html.escape(en) + m.group(3)
+        body = tag_re.sub(replace_tag_label, body, count=1)
         title_match = re.search(r'<h3\b[^>]*>\s*<a\b([^>]*)>([\s\S]*?)</a>', body, re.I)
         title_en = clean_text(title_match.group(2)) if title_match else article_title("")
         title_mr = re.search(r'\bdata-mr=["\']([^"\']+)["\']', title_match.group(1), re.I).group(1) if title_match and re.search(r'\bdata-mr=["\']([^"\']+)["\']', title_match.group(1), re.I) else title_en
         read_re = re.compile(r'(<a\b[^>]*class=["\'][^"\']*\bread\b[^"\']*["\'][^>]*>)([\s\S]*?)(</a>)', re.I)
         body = read_re.sub(lambda m: m.group(1) + f'<span data-en="Read: {html.escape(title_en, quote=True)}" data-mr="संपूर्ण लेख: {html.escape(title_mr, quote=True)}">Read: {html.escape(title_en)}</span> →' + m.group(3), body, count=1)
-        if published:
-            reviewed = REVIEWED_ON
-            date_en = datetime.fromisoformat(published).strftime("%d %b %Y")
-            date_mr = datetime.fromisoformat(published).strftime("%d %b %Y")
-            meta = (f'<p class="card-meta"><span data-en="Published {date_en}" data-mr="प्रकाशित {date_mr}">Published {date_en}</span> · '
-                    f'<span data-en="Reviewed {reviewed}" data-mr="पुनरावलोकन {reviewed}">Reviewed {reviewed}</span> · '
-                    f'<span data-en="By {AUTHOR}" data-mr="लेखक: {AUTHOR}">By {AUTHOR}</span></p>')
-            if 'class="card-meta"' not in body:
-                body = re.sub(r'(<a\b[^>]*class=["\'][^"\']*\bread\b)', meta + r'\1', body, count=1, flags=re.I)
+        reviewed = REVIEWED_ON
+        date_en = datetime.fromisoformat(published).strftime("%d %b %Y") if published else "Date not recorded"
+        date_mr = datetime.fromisoformat(published).strftime("%d %b %Y") if published else "तारीख नोंदलेली नाही"
+        meta = (f'<p class="card-meta"><span data-en="Published {date_en}" data-mr="प्रकाशित {date_mr}">Published {date_en}</span> · '
+                f'<span data-en="Reviewed {reviewed}" data-mr="पुनरावलोकन {reviewed}">Reviewed {reviewed}</span> · '
+                f'<span data-en="By {AUTHOR}" data-mr="लेखक: {AUTHOR}">By {AUTHOR}</span></p>')
+        if 'class="card-meta"' not in body:
+            body = re.sub(r'(<a\b[^>]*class=["\'][^"\']*\bread\b)', meta + r'\1', body, count=1, flags=re.I)
         updated.append(f"<article{attrs}>{body}</article>")
     iterator = iter(updated)
     return card_re.sub(lambda _: next(iterator), index)
@@ -283,7 +286,7 @@ def check_internal_links(page: Path, text: str, issues: list[str]) -> set[str]:
         p = urllib.parse.urlsplit(href)
         if p.scheme in ("http", "https"):
             if p.netloc.lower() not in ("helioheritagefoods.in", "www.helioheritagefoods.in"):
-                if p.scheme == "https":
+                if p.scheme in ("http", "https"):
                     external.add(urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, p.query, "")))
             else:
                 href = p.path
@@ -399,14 +402,22 @@ def enhance_site() -> None:
     if homepage.exists():
         text = homepage.read_text(encoding="utf-8")
         text = enhance_homepage(text, story_meta)
-        # Add an image credit below a card image when the matching article caption is available.
-        def card_credit(match: re.Match) -> str:
-            tag = match.group(0)
-            src = re.search(r'\bsrc=["\']([^"\']+)', tag, re.I)
-            if not src: return tag
-            caption = caption_by_source.get(canonical_source(html.unescape(src.group(1))))
-            return tag + (f'<span class="image-credit">{caption}</span>' if caption and "image-credit" not in tag else "")
-        text = re.sub(r'<img\b[^>]*>', card_credit, text, flags=re.I)
+        # Add matching photographer/licence credits outside the linked card-image wrapper.
+        def add_card_credit(match: re.Match) -> str:
+            card = match.group(0)
+            img = re.search(r'<img\b[^>]*\bsrc=["\']([^"\']+)', card, re.I)
+            if not img or "image-credit" in card:
+                return card
+            caption = caption_by_source.get(canonical_source(html.unescape(img.group(1))))
+            if not caption:
+                issue_list.append("Homepage card image has no matching article caption/credit: " + html.unescape(img.group(1)))
+                return card
+            credit = '<span class="image-credit">' + caption + '</span>'
+            linked = re.search(r'(<a\b[^>]*class=["\'][^"\']*card-image-link[^"\']*["\'][\s\S]*?</a>)', card, re.I)
+            if linked:
+                return card[:linked.end()] + credit + card[linked.end():]
+            return re.sub(r'(<img\b[^>]*>)', r'\1' + credit, card, count=1, flags=re.I)
+        text = re.sub(r'<article\b[^>]*>[\s\S]*?</article>', add_card_credit, text, flags=re.I)
         if not re.search(r'<meta[^>]+property=["\']og:image["\']', text, re.I):
             first = re.search(r'<img\b[^>]*\bsrc=["\']([^"\']+)', text, re.I)
             src = first.group(1) if first else "/assets/logo.png"
@@ -470,12 +481,24 @@ def enhance_site() -> None:
     issue_list.append("Historical claims have not been independently fact-checked by this technical build; retain source-level editorial review.")
     issue_list.append("The Kolhapur Agricultural Produce Market image caption/source could not be matched to the current image-credit register; verify the actual photograph and caption before publication.")
 
+    # Detect image reuse across different English stories; paired translations are intentional.
+    source_uses: dict[str, set[str]] = {}
+    for page in article_pages:
+        rel = page.relative_to(OUT).as_posix()
+        base_story = re.sub(r"-mr(?=\.html$)", "", rel)
+        source_html = page.read_text(encoding="utf-8")
+        for src in re.findall(r'<img\\b[^>]*\\bsrc=["\\']([^"\\']+)', source_html, re.I):
+            source_uses.setdefault(canonical_source(html.unescape(src)), set()).add(base_story)
+    for source, stories in source_uses.items():
+        if len(stories) > 1:
+            issue_list.append("Image reused across different stories; confirm intentional or replace: " + source + " (" + ", ".join(sorted(stories)) + ")")
+
     # Person schema is only emitted when a real individual author is present in source metadata.
     if not any(re.search(r'<meta[^>]+name=["\']author["\']', p.read_text(encoding="utf-8"), re.I) for p in article_pages):
         issue_list.append("Person author schema not emitted: no individual author names are recorded; editorial-desk byline is represented honestly as an Organization.")
 
     homepage_text = (OUT / "index.html").read_text(encoding="utf-8") if (OUT / "index.html").exists() else ""
-    homepage_story_count = len(re.findall(r"<article\\b[^>]*\\bdata-category=", homepage_text, re.I))
+    homepage_story_count = len(re.findall(r"<article\b[^>]*\bdata-category=", homepage_text, re.I))
     report = [
         "# Editorial site audit — 30 December 2026", "",
         f"- Article pages processed: {len(article_pages)}",
