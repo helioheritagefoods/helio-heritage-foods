@@ -202,9 +202,9 @@ GLOBAL_FOOTER_STYLE = '''<style id="hh-global-footer-style">.hh-global-footer-li
 
 def inject_head(html_text: str, markup: str) -> str:
     """Insert markup into the document head, failing clearly if no head exists."""
-    if not re.search(r"</head\\s*>", html_text, re.I):
+    if not re.search(r"</head\s*>", html_text, re.I):
         raise SystemExit("Cannot inject head markup: document is missing </head>")
-    return re.sub(r"</head\\s*>", markup + "\\n</head>", html_text, count=1, flags=re.I)
+    return re.sub(r"</head\s*>", markup + "\n</head>", html_text, count=1, flags=re.I)
 
 
 def inject_global_footer(page: Path) -> None:
