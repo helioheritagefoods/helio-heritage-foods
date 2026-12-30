@@ -36,14 +36,15 @@ TOPICS = {
 def topic_keys(slug: str) -> list[str]:
     s = slug.lower()
     rules = [
+        ("history", ("history", "heritage", "temple", "fort", "shahu", "baburao", "turambe", "cinema")),
         ("festivals", ("jatra", "urus", "yatra", "utsav", "modak", "ganeshotsav")),
         ("markets", ("market", "bazaar", "trade", "route", "cooperative", "pastoral", "dhangar", "women-grain")),
-        ("landscape", ("river", "dam", "spring", "groundwater", "laterite", "western-ghats", "panhala", "soil", "water")),
+        ("landscape", ("river", "dam", "spring", "groundwater", "laterite", "western-ghats", "panhala", "soil", "water", "wild-edible")),
         ("agriculture", ("farm", "crop", "rice", "grain", "seed", "orchard", "manure", "soybean", "groundnut", "horticulture", "storage")),
         ("ingredients", ("spice", "masala", "chilli", "mirchi", "turmeric", "kokum", "jaggery", "bamboo", "jackfruit", "pulse")),
         ("food", ("food", "dish", "rassa", "misal", "bhakri", "poli", "kharvas", "pedha", "barfi", "bhadang", "thalipeeth", "ghavan", "ambil", "papad", "chakli", "cookware", "cooking", "banana-leaf")),
         ("communities", ("community", "women", "dhangar", "talim", "kushti", "warana", "dairy", "cinema", "shahu")),
-        ("history", ("history", "heritage", "temple", "fort", "shahu", "baburao", "kolhapur-jatra", "turambe")),
+        ("history", ("kolhapur-jatra",)),
     ]
     found = [key for key, words in rules if any(word in s for word in words)]
     if not found:
@@ -79,7 +80,7 @@ def image_dimensions(path: Path) -> tuple[int, int]:
 def optimize_image(src: str, page: Path, issues: list[str]) -> tuple[str, int | None, int | None]:
     parsed = urllib.parse.urlsplit(src)
     if parsed.scheme in ("http", "https"):
-        if not any(host in parsed.netloc.lower() for host in ("wikimedia.org", "wikipedia.org", "pexels.com", "images.pexels.com")):
+        if not any(host in parsed.netloc.lower() for host in ("wikimedia.org", "wikipedia.org", "pexels.com", "images.pexels.com", "unsplash.com", "images.unsplash.com")):
             return src, None, None
         key = canonical_source(src)
         digest = hashlib.sha256(key.encode("utf-8")).hexdigest()[:20]
@@ -185,9 +186,10 @@ def caption_issues(page: Path, content: str, issues: list[str]) -> None:
         if not labels:
             issues.append(f"{page.relative_to(OUT)} figure {n}: licence link not verified")
         else:
+            names = re.findall(r"CC BY-SA [0-9.]+|CC BY [0-9.]+|CC0 [0-9.]+|Public domain|Pexels License|Unsplash License", clean_text(body), re.I)
             for expected, visible in labels:
-                if expected and expected.lower() not in visible.lower() and expected.lower() not in clean_text(body).lower():
-                    issues.append(f"{page.relative_to(OUT)} figure {n}: licence text/link mismatch ({visible} vs {expected})")
+                if expected and (expected.lower() not in visible.lower() or any(name.lower() != expected.lower() for name in names)):
+                    issues.append(f"{page.relative_to(OUT)} figure {n}: licence text/link mismatch ({visible} vs {expected}; caption names {names})")
         plain = clean_text(body).lower()
         if re.search(r"\bnot (?:a |an |the )?(?:photograph|photo|image|picture|depiction|sample)\b", plain) and not re.search(r"representative|illustrative|context", plain):
             issues.append(f"{page.relative_to(OUT)} figure {n}: says image is not the subject without a representative-context label")
