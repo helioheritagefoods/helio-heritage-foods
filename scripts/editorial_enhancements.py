@@ -8,6 +8,8 @@ import json
 import os
 import re
 import subprocess
+import threading
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -77,6 +79,20 @@ def image_dimensions(path: Path) -> tuple[int, int]:
     with Image.open(path) as im:
         return im.size
 
+_HOST_GUARD = threading.Lock()
+_HOST_LOCKS: dict[str, threading.Lock] = {}
+_HOST_LAST: dict[str, float] = {}
+FAILED_IMAGE_SOURCES: set[str] = set()
+
+def rate_limit_host(host: str, interval: float = 0.5) -> None:
+    with _HOST_GUARD:
+        lock = _HOST_LOCKS.setdefault(host, threading.Lock())
+    with lock:
+        elapsed = time.monotonic() - _HOST_LAST.get(host, 0.0)
+        if elapsed < interval:
+            time.sleep(interval - elapsed)
+        _HOST_LAST[host] = time.monotonic()
+
 def optimize_image(src: str, page: Path, issues: list[str]) -> tuple[str, int | None, int | None]:
     parsed = urllib.parse.urlsplit(src)
     if parsed.scheme in ("http", "https"):
@@ -84,9 +100,14 @@ def optimize_image(src: str, page: Path, issues: list[str]) -> tuple[str, int | 
         key = canonical_source(src)
         digest = hashlib.sha256(key.encode("utf-8")).hexdigest()[:20]
         target = OUT / "assets" / "editorial" / (digest + ".webp")
+        if key in FAILED_IMAGE_SOURCES:
+            return src, None, None
         if not target.exists():
             try:
-                request = urllib.request.Request(src, headers={"User-Agent": "HelioHeritageFoodsEditorial/1.0 (image optimization)"})
+                host = parsed.netloc.lower()
+                if "wikimedia.org" in host:
+                    rate_limit_host(host, 0.6)
+                request = urllib.request.Request(src, headers={"User-Agent": "HelioHeritageFoodsEditorial/1.0 (+https://helioheritagefoods.in/; mailto:info@helioheritagefoods.com)"})
                 with urllib.request.urlopen(request, timeout=25) as response:
                     raw = response.read()
                 target.parent.mkdir(parents=True, exist_ok=True)
@@ -98,6 +119,7 @@ def optimize_image(src: str, page: Path, issues: list[str]) -> tuple[str, int | 
                     im.convert("RGBA" if "A" in im.getbands() else "RGB").save(target, "WEBP", quality=84, method=6)
                 temp.unlink(missing_ok=True)
             except Exception as exc:
+                FAILED_IMAGE_SOURCES.add(key)
                 issues.append(f"Image download/convert failed: {src} ({exc})")
                 target.unlink(missing_ok=True)
                 return src, None, None
@@ -306,17 +328,17 @@ def enhance_homepage(index: str, story_meta: dict[str, dict]) -> str:
 
 def check_internal_links(page: Path, text: str, issues: list[str]) -> set[str]:
     external = set()
-    for href in re.findall(r'\b(?:href|src)=["\']([^"\']+)["\']', text, re.I):
+    for href in re.findall(r'\\b(?:href|src)=["\\']([^"\\']+)["\\']', text, re.I):
         href = html.unescape(href.strip())
         if not href or href.startswith(("#", "mailto:", "tel:", "javascript:", "data:")):
             continue
         p = urllib.parse.urlsplit(href)
         if p.scheme in ("http", "https"):
             if p.netloc.lower() not in ("helioheritagefoods.in", "www.helioheritagefoods.in"):
-                if p.scheme in ("http", "https"):
+                if p.netloc.lower() not in ("fonts.googleapis.com", "fonts.gstatic.com") or p.path not in ("", "/"):
                     external.add(urllib.parse.urlunsplit((p.scheme, p.netloc, p.path, p.query, "")))
-            else:
-                href = p.path
+                continue
+            href = p.path
         elif p.scheme:
             continue
         else:
@@ -335,8 +357,11 @@ def check_internal_links(page: Path, text: str, issues: list[str]) -> set[str]:
     return external
 
 def check_external(url: str) -> tuple[str, str]:
+    host = urllib.parse.urlsplit(url).netloc.lower()
+    if "wikimedia.org" in host or "creativecommons.org" in host:
+        rate_limit_host(host, 0.5)
     try:
-        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "HelioHeritageFoodsLinkCheck/1.0"})
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "HelioHeritageFoodsEditorial/1.0 (+https://helioheritagefoods.in/; mailto:info@helioheritagefoods.com)"})
         with urllib.request.urlopen(req, timeout=6) as response:
             return url, str(response.status)
     except urllib.error.HTTPError as head_error:
@@ -345,7 +370,7 @@ def check_external(url: str) -> tuple[str, str]:
     except Exception as head_error:
         return url, f"unverified ({type(head_error).__name__}: {head_error})"
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "HelioHeritageFoodsLinkCheck/1.0", "Range": "bytes=0-0"})
+        req = urllib.request.Request(url, headers={"User-Agent": "HelioHeritageFoodsEditorial/1.0 (+https://helioheritagefoods.in/; mailto:info@helioheritagefoods.com)", "Range": "bytes=0-0"})
         with urllib.request.urlopen(req, timeout=6) as response:
             return url, str(response.status)
     except Exception as get_error:
