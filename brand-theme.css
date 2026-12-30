@@ -449,3 +449,39 @@ article img{max-width:100%;height:auto}
     background:#eeeae1;
   }
 }
+
+
+/* Keep copied figure captions valid and visually compact in homepage cards.
+   Captions may contain block-level markup; use a div wrapper and normalize all
+   descendants so global article typography cannot enlarge source/licence links. */
+.publication-home .editorial-grid .card .image-credit{
+  display:block!important;
+  position:static!important;
+  width:100%!important;
+  margin:0!important;
+  padding:8px 14px 9px!important;
+  border-top:1px solid var(--hh-line)!important;
+  background:var(--hh-card)!important;
+  color:var(--hh-muted)!important;
+  font:400 10px/1.5 var(--hh-sans)!important;
+  overflow-wrap:anywhere;
+}
+.publication-home .editorial-grid .card .image-credit *{
+  font:inherit!important;
+  line-height:inherit!important;
+}
+.publication-home .editorial-grid .card .image-credit p{
+  display:inline!important;
+  margin:0!important;
+  padding:0!important;
+}
+.publication-home .editorial-grid .card .image-credit a{
+  display:inline!important;
+  color:var(--hh-green)!important;
+  font:inherit!important;
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+@media(max-width:640px){
+  .publication-home .editorial-grid .card .image-credit{padding:7px 12px!important}
+}

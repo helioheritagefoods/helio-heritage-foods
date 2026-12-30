@@ -507,7 +507,7 @@ def enhance_site() -> None:
             if not caption:
                 issue_list.append("Homepage card image has no matching article caption/credit: " + html.unescape(img.group(1)))
                 return card
-            credit = '<span class="image-credit">' + caption + '</span>'
+            credit = '<div class="image-credit">' + caption + '</div>'
             linked = re.search(r'(<a\b[^>]*class=["\'][^"\']*card-image-link[^"\']*["\'][\s\S]*?</a>)', card, re.I)
             if linked:
                 return card[:linked.end()] + credit + card[linked.end():]
