@@ -136,12 +136,12 @@ def ad_slot_markup(position: str) -> str:
     return f'<aside class="hh-ad-slot" data-ad-position="{position}" aria-label="Advertisement"></aside>'
 
 def matching_div_block(content: str, language: str):
-    pattern = re.compile(r'<div\\b[^>]*class=["\\'][^"\\']*\\b' + re.escape(language) + r'\\b[^"\\']*["\\'][^>]*>', re.I)
+    pattern = re.compile(r'<div\b[^>]*class=["\'][^"\']*\b' + re.escape(language) + r'\b[^"\']*["\'][^>]*>', re.I)
     match = pattern.search(content)
     if not match:
         return None
     depth = 1
-    for token in re.finditer(r'</?div\\b[^>]*>', content[match.end():], re.I):
+    for token in re.finditer(r'</?div\b[^>]*>', content[match.end():], re.I):
         if token.group(0).startswith('</'):
             depth -= 1
             if depth == 0:
@@ -156,14 +156,14 @@ def add_slots_to_block(content: str, language: str) -> str:
         return content
     _, body_start, body_end, _ = bounds
     body = content[body_start:body_end]
-    paragraphs = list(re.finditer(r'</p\\s*>', body, re.I))
-    headings = list(re.finditer(r'</h2\\s*>', body, re.I))
+    paragraphs = list(re.finditer(r'</p\s*>', body, re.I))
+    headings = list(re.finditer(r'</h2\s*>', body, re.I))
     if len(paragraphs) < 3:
         return content
     intro_at = paragraphs[1].end()
     if len(headings) >= 5:
         heading_at = headings[4].end()
-        next_para = re.search(r'</p\\s*>', body[heading_at:], re.I)
+        next_para = re.search(r'</p\s*>', body[heading_at:], re.I)
         mid_at = heading_at + next_para.end() if next_para else paragraphs[len(paragraphs)//2].end()
     else:
         mid_at = paragraphs[max(2, len(paragraphs)//2)].end()
@@ -171,11 +171,11 @@ def add_slots_to_block(content: str, language: str) -> str:
         mid_at = paragraphs[min(len(paragraphs)-1, 3)].end()
     positions = [(intro_at, 'below-intro'), (mid_at, 'mid-article'), (len(body), 'article-end')]
     for offset, position in sorted(positions, reverse=True):
-        body = body[:offset] + '\\n' + ad_slot_markup(position) + '\\n' + body[offset:]
+        body = body[:offset] + '\n' + ad_slot_markup(position) + '\n' + body[offset:]
     return content[:body_start] + body + content[body_end:]
 
 def inject_article_ad_slots(page: Path, html_text: str) -> str:
-    if not re.search(r'<article\\b[^>]*class=["\\'][^"\\']*\\barticle\\b', html_text, re.I):
+    if not re.search(r'<article\b[^>]*class=["\'][^"\']*\barticle\b', html_text, re.I):
         return html_text
     if 'data-ad-position="below-intro"' in html_text:
         return html_text
@@ -185,15 +185,15 @@ def inject_article_ad_slots(page: Path, html_text: str) -> str:
     updated = add_slots_to_block(updated, 'mr')
     if updated == html_text:
         # Fallback for a single-language article template.
-        article = re.search(r'<article\\b[^>]*class=["\\'][^"\\']*\\barticle\\b[^>]*>([\\s\\S]*?)</article>', html_text, re.I)
+        article = re.search(r'<article\b[^>]*class=["\'][^"\']*\barticle\b[^>]*>([\s\S]*?)</article>', html_text, re.I)
         if article:
             body = article.group(1)
-            paras = list(re.finditer(r'</p\\s*>', body, re.I))
-            headings = list(re.finditer(r'</h2\\s*>', body, re.I))
+            paras = list(re.finditer(r'</p\s*>', body, re.I))
+            headings = list(re.finditer(r'</h2\s*>', body, re.I))
             if len(paras) >= 3:
                 positions = [(paras[1].end(), 'below-intro'), (paras[len(paras)//2].end(), 'mid-article'), (len(body), 'article-end')]
                 for offset, position in sorted(positions, reverse=True):
-                    body = body[:offset] + '\\n' + ad_slot_markup(position) + '\\n' + body[offset:]
+                    body = body[:offset] + '\n' + ad_slot_markup(position) + '\n' + body[offset:]
                 updated = html_text[:article.start(1)] + body + html_text[article.end(1):]
     return updated
 
@@ -205,10 +205,10 @@ def inject_global_footer(page: Path) -> None:
     if re.search(ROBOTS_NOINDEX, html_text, re.I):
         return
     if 'class="hh-global-footer-links"' not in html_text:
-        if re.search(r'</footer\\s*>', html_text, re.I):
-            html_text = re.sub(r'</footer\\s*>', GLOBAL_FOOTER + '\\n</footer>', html_text, count=1, flags=re.I)
-        elif re.search(r'</body\\s*>', html_text, re.I):
-            html_text = re.sub(r'</body\\s*>', '<footer class="hh-global-footer">' + GLOBAL_FOOTER + '</footer>\\n</body>', html_text, count=1, flags=re.I)
+        if re.search(r'</footer\s*>', html_text, re.I):
+            html_text = re.sub(r'</footer\s*>', GLOBAL_FOOTER + '\n</footer>', html_text, count=1, flags=re.I)
+        elif re.search(r'</body\s*>', html_text, re.I):
+            html_text = re.sub(r'</body\s*>', '<footer class="hh-global-footer">' + GLOBAL_FOOTER + '</footer>\n</body>', html_text, count=1, flags=re.I)
     if 'id="hh-global-footer-style"' not in html_text:
         html_text = inject_head(html_text, GLOBAL_FOOTER_STYLE)
     page.write_text(html_text, encoding='utf-8')
