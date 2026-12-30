@@ -197,3 +197,5 @@ The following Marathi editions now display the same rights-recorded hero photogr
 
 - Turmeric powder card — [Grounded turmeric.jpg](https://commons.wikimedia.org/wiki/File:Grounded_turmeric.jpg), photograph by **Barbara-Ingeborg**, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The image is credited on the homepage card.
 - Turmeric rhizome card — [Turmeric rhizomes.jpg](https://commons.wikimedia.org/wiki/File:Turmeric_rhizomes.jpg), photograph by **Lavinia Engelbrecht**, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The image is credited on the homepage card.
+
+- `maharashtra-monsoon-pantry-preserved-foods` article hero and homepage card — Jakub Hałun, [Sun-drying papads on a rooftop near the spice market in Old Delhi](https://commons.wikimedia.org/wiki/File:20191205_Ciasta_suszone_w_s%C5%82o%C5%84cu,_dach_w_Starym_Delhi_0715_6766.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Used as an illustrative image of seasonal food preservation; it is not a photograph from Maharashtra.
