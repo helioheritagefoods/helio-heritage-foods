@@ -238,7 +238,7 @@ def caption_issues(page: Path, content: str, issues: list[str]) -> None:
                 if expected and (expected.lower() not in visible.lower() or any(name.lower() != expected.lower() for name in names)):
                     issues.append(f"{page.relative_to(OUT)} figure {n}: licence text/link mismatch ({visible} vs {expected}; caption names {names})")
         plain = clean_text(body).lower()
-        if re.search(r"\bnot (?:a |an |the )?(?:photograph|photo|image|picture|depiction|sample)\b", plain) and not re.search(r"representative|illustrative|context", plain):
+        if re.search(r"\bnot (?:a |an |the )?(?:photograph|photo|image|picture|depiction|sample)\b", plain) and not re.search(r"representative|illustrative|context|प्रतिनिधिक|संदर्भ", plain):
             issues.append(f"{page.relative_to(OUT)} figure {n}: says image is not the subject without a representative-context label")
 
 def metadata_for(page: Path) -> tuple[str | None, str | None]:
@@ -387,6 +387,8 @@ def enhance_site() -> None:
     pages = sorted(p for p in OUT.rglob("*.html") if p.is_file())
     article_pages = [p for p in pages if p.relative_to(OUT).as_posix().startswith("blog/") and p.name not in ("index.html",)]
     issue_list: list[str] = []
+    correction_list: list[str] = []
+    intentional_reuse_items: list[str] = []
     story_meta: dict[str, dict] = {}
     caption_by_source: dict[str, str] = {}
 
@@ -464,7 +466,7 @@ def enhance_site() -> None:
         # Add an OG image to every article page.
         if not re.search(r'<meta[^>]+property=["\']og:image["\']', text, re.I):
             text = inject_head(text, f'<meta property="og:image" content="{image_url}">')
-        text = normalize_caption_licences(text, page, issue_list)
+        text = normalize_caption_licences(text, page, correction_list)
         caption_issues(page, text, issue_list)
         figure_image_count = sum(len(re.findall(r"<img\b", fig, re.I)) for fig in re.findall(r"<figure\b[\s\S]*?</figure>", text, re.I))
         total_image_count = len(re.findall(r"<img\b", text, re.I))
@@ -585,7 +587,17 @@ def enhance_site() -> None:
     issue_list.append("Historical claims have not been independently fact-checked by this technical build; retain source-level editorial review.")
     issue_list.append("The Kolhapur Agricultural Produce Market image caption/source could not be matched to the current image-credit register; verify the actual photograph and caption before publication.")
 
-    # Detect image reuse across different English stories; paired translations are intentional.
+    # Record image reuse only when it is not one of the explicitly intentional editorial contexts.
+    intentional_reuse = {
+        "commons.wikimedia.org/wiki/Special:FilePath/Indian_Pulses.jpg": "pulses are the shared subject in the seed-systems and pulses-food stories",
+        "upload.wikimedia.org/wikipedia/commons/1/10/Dried_Red_Chillies_Used_in_Indian_Cooking.jpg": "dried chillies are a shared ingredient context in regional food history and masala history",
+        "/assets/turmeric.jpg": "the same turmeric reference image is intentionally reused in the two practical turmeric guides",
+        "commons.wikimedia.org/wiki/Special:FilePath/Milk_Collection_Center_in_Kolhapur_District.jpg": "representative dairy-sector context shared by the kharvas and dairy-cooperative stories",
+        "commons.wikimedia.org/wiki/Special:FilePath/Radhanagari_dam_maharashtra.jpg": "representative water-infrastructure context shared by the springs and dam stories",
+        "commons.wikimedia.org/wiki/Special:FilePath/PanchgangaRiverAtKolhapur.jpg": "the same river view is intentionally used for river geography and historic movement context",
+        "commons.wikimedia.org/wiki/Special:FilePath/%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A4%A3%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%97%E0%A4%BE%E0%A4%B5%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%86%E0%A4%A0%E0%A4%B5%E0%A4%A1%E0%A5%80_%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BE%E0%A4%B0.jpg": "representative weekly-market and rural-economy context; both captions identify the image as representative",
+        "commons.wikimedia.org/wiki/Special:FilePath/Thick_vegetation_of_Western_Ghats_captured_in_Coorg_2.jpg": "representative Western Ghats habitat context shared by biodiversity and wild-edible-plant stories",
+    }
     source_uses: dict[str, set[str]] = {}
     for page in article_pages:
         rel = page.relative_to(OUT).as_posix()
@@ -595,7 +607,12 @@ def enhance_site() -> None:
             source_uses.setdefault(canonical_source(html.unescape(src)), set()).add(base_story)
     for source, stories in source_uses.items():
         if len(stories) > 1:
-            issue_list.append("Image reused across different stories; confirm intentional or replace: " + source + " (" + ", ".join(sorted(stories)) + ")")
+            reason = intentional_reuse.get(source)
+            detail = source + " (" + ", ".join(sorted(stories)) + ")"
+            if reason:
+                intentional_reuse_items.append(detail + " — " + reason)
+            else:
+                issue_list.append("Unclassified image reuse; confirm intentional or replace: " + detail)
 
     # Person schema is only emitted when a real individual author is present in source metadata.
     if not any(re.search(r'<meta[^>]+name=["\']author["\']', p.read_text(encoding="utf-8"), re.I) for p in article_pages):
@@ -609,9 +626,13 @@ def enhance_site() -> None:
         f"- Homepage stories counted from cards: {homepage_story_count}",
         f"- Image instances rewritten/optimized: {optimized}",
         f"- External URLs checked: {len(statuses)}",
-        f"- Internal/external/metadata/image issues: {len(issue_list)}", "",
-        "## Items requiring human verification", ""
+        f"- Unresolved issues: {len(issue_list)}", "",
+        "## Corrections applied", ""
     ]
+    report.extend(f"- {item}" for item in correction_list)
+    report.extend(["", "## Intentional image reuse documented", ""])
+    report.extend(f"- {item}" for item in intentional_reuse_items)
+    report.extend(["", "## Items requiring human verification", ""])
     report.extend(f"- {item}" for item in issue_list)
     (OUT / "EDITORIAL_AUDIT.md").write_text("\n".join(report) + "\n", encoding="utf-8")
     print(f"Editorial enhancements: {len(article_pages)} article pages, {optimized} image instances optimized, {len(statuses)} external URLs checked, {len(issue_list)} items need review.")
