@@ -430,7 +430,7 @@ def enhance_site() -> None:
             text = inject_head(text, f'<meta property="og:image" content="{image_url}">')
         text = normalize_caption_licences(text, page, issue_list)
         caption_issues(page, text, issue_list)
-        figure_image_count = sum(len(re.findall(r"<img\\b", fig, re.I)) for fig in re.findall(r"<figure\\b[\\s\\S]*?</figure>", text, re.I))
+        figure_image_count = sum(len(re.findall(r"<img\b", fig, re.I)) for fig in re.findall(r"<figure\b[\s\S]*?</figure>", text, re.I))
         total_image_count = len(re.findall(r"<img\\b", text, re.I))
         if total_image_count > figure_image_count:
             issue_list.append(f"{page.relative_to(OUT)}: {total_image_count - figure_image_count} image(s) are outside captioned figure blocks and need credit review.")
@@ -488,8 +488,18 @@ def enhance_site() -> None:
             src = html.unescape(src_match.group(1))
             alt_match = re.search(r'\balt=["\']([^"\']*)["\']', tag, re.I)
             alt = html.unescape(alt_match.group(1)) if alt_match else ""
+            if not alt.strip():
+                fig_start = text.rfind("<figure", 0, match.start())
+                fig_end = text.find("</figure>", match.end())
+                if fig_start >= 0 and fig_end >= 0:
+                    figure = text[fig_start:fig_end + 9]
+                    caption = re.search(r"<figcaption\b[^>]*>([\s\S]*?)</figcaption>", figure, re.I)
+                    if caption:
+                        alt = re.split(r"\b(?:Photo|Photograph|Artwork|Image)\s*(?::|by\b)", clean_text(caption.group(1)), maxsplit=1, flags=re.I)[0].strip(" .;,:")
             new_src, width, height = optimize_image(src, page, issue_list)
             if new_src != src: optimized += 1
+            if not width or not height:
+                issue_list.append(f"{page.relative_to(OUT)}: image dimensions could not be verified for {src}")
             if not alt.strip():
                 alt = "Editorial photograph for " + article_title(text)
             return add_image_attributes(tag, new_src, width, height, alt)
