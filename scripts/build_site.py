@@ -54,6 +54,82 @@ def local_file(relative_url: str) -> Path:
     target = OUT / (rel or "index.html")
     return target / "index.html" if target.is_dir() else target
 
+def share_button_markup(language: str) -> str:
+    """Accessible, dependency-free native share button with a copy-link fallback."""
+    marathi = language.lower().startswith("mr")
+    label = "लेख शेअर करा" if marathi else "Share article"
+    copied = "लेखाची लिंक कॉपी झाली." if marathi else "Article link copied."
+    failed = "लिंक कॉपी करता आली नाही. कृपया URL कॉपी करा." if marathi else "Could not copy the link. Please copy the URL manually."
+    return f"""
+<div class="hh-share-wrap">
+  <button class="hh-share-button" id="hh-share-article" type="button">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4M8.7 13.3l6.6 4.4"></path></svg>
+    <span>{label}</span>
+  </button>
+  <span class="hh-share-status" id="hh-share-status" role="status" aria-live="polite"></span>
+</div>
+<style>
+.hh-share-wrap{{position:fixed;right:22px;bottom:22px;z-index:1000;display:flex;flex-direction:column;align-items:flex-end;gap:7px;max-width:calc(100vw - 28px)}}
+.hh-share-button{{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:0 17px;border:1px solid #344a3b;border-radius:999px;background:#344a3b;color:#fff;font:600 13px/1.2 Arial,sans-serif;box-shadow:0 3px 14px rgba(0,0,0,.18);cursor:pointer}}
+.hh-share-button:hover{{background:#26392e}}
+.hh-share-button:focus-visible{{outline:3px solid #a87b31;outline-offset:3px}}
+.hh-share-status{{padding:6px 10px;border-radius:4px;background:#24231f;color:#fff;font:12px/1.4 Arial,sans-serif;max-width:100%;text-align:right}}
+.hh-share-status:empty{{display:none}}
+@media(max-width:520px){{.hh-share-wrap{{right:14px;bottom:14px}}.hh-share-button{{min-height:44px;padding:0 15px}}}}
+@media(prefers-reduced-motion:reduce){{.hh-share-button{{transition:none}}}}
+</style>
+<script>
+(function(){{
+  const button = document.getElementById("hh-share-article");
+  const status = document.getElementById("hh-share-status");
+  if (!button || button.dataset.ready === "true") return;
+  button.dataset.ready = "true";
+  const copiedMessage = {json.dumps(copied, ensure_ascii=False)};
+  const failedMessage = {json.dumps(failed, ensure_ascii=False)};
+  async function copyArticleLink(){{
+    try {{
+      if (navigator.clipboard && window.isSecureContext) {{
+        await navigator.clipboard.writeText(window.location.href);
+      }} else {{
+        const field = document.createElement("textarea");
+        field.value = window.location.href;
+        field.setAttribute("readonly", "");
+        field.style.position = "fixed";
+        field.style.opacity = "0";
+        document.body.appendChild(field);
+        field.select();
+        const copied = document.execCommand("copy");
+        field.remove();
+        if (!copied) throw new Error("Clipboard copy was not available");
+      }}
+      status.textContent = copiedMessage;
+    }} catch (error) {{
+      status.textContent = failedMessage;
+      window.prompt(failedMessage, window.location.href);
+    }}
+  }}
+  button.addEventListener("click", async function(){{
+    const description = document.querySelector('meta[name="description"]');
+    const shareData = {{
+      title: document.title,
+      text: description ? description.content : document.title,
+      url: window.location.href
+    }};
+    if (navigator.share) {{
+      try {{
+        await navigator.share(shareData);
+        status.textContent = "";
+        return;
+      }} catch (error) {{
+        if (error && error.name === "AbortError") return;
+      }}
+    }}
+    await copyArticleLink();
+  }});
+}})();
+</script>
+"""
+
 def build() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -109,16 +185,30 @@ def build() -> None:
     if hreflang_errors:
         raise SystemExit("Invalid sitemap language alternates:\n" + "\n".join(hreflang_errors))
 
-    # Inject Auto ads loader on every sitemap-listed article/hub page, once only.
+    # Inject Auto ads and the share control on every indexable sitemap-listed article, once only.
     injected = 0
+    share_injected = 0
     for page in article_paths:
         html = page.read_text(encoding="utf-8")
-        if not re.search(ROBOTS_NOINDEX, html, re.I) and "adsbygoogle.js?client=ca-pub-3686465581284643" not in html:
-            if not re.search(r'</head\s*>', html, re.I):
+        changed = False
+        indexable = not re.search(ROBOTS_NOINDEX, html, re.I)
+        if indexable and "adsbygoogle.js?client=ca-pub-3686465581284643" not in html:
+            if not re.search(r'</head\\s*>', html, re.I):
                 raise SystemExit(f"Cannot inject AdSense loader; missing </head>: {page.relative_to(OUT)}")
-            html = re.sub(r'</head\s*>', ADSENSE + "\n</head>", html, count=1, flags=re.I)
-            page.write_text(html, encoding="utf-8")
+            html = re.sub(r'</head\\s*>', ADSENSE + "\\n</head>", html, count=1, flags=re.I)
             injected += 1
+            changed = True
+        if indexable and 'id="hh-share-article"' not in html:
+            language_match = re.search(r'<html[^>]+lang=["\\']([^"\\']+)', html, re.I)
+            language = language_match.group(1) if language_match else "en"
+            if not re.search(r'</body\\s*>', html, re.I):
+                raise SystemExit(f"Cannot inject share control; missing </body>: {page.relative_to(OUT)}")
+            widget = share_button_markup(language)
+            html = re.sub(r'</body\\s*>', widget + "\\n</body>", html, count=1, flags=re.I)
+            share_injected += 1
+            changed = True
+        if changed:
+            page.write_text(html, encoding="utf-8")
 
     errors = []
     content_pages = 0
@@ -134,6 +224,7 @@ def build() -> None:
             "one H1": len(re.findall(r"<h1\b", html, re.I)) == 1,
             "language": bool(re.search(r'<html[^>]+lang="[^"]+', html, re.I)),
             "AdSense loader": html.count("adsbygoogle.js?client=ca-pub-3686465581284643") == 1,
+            "share button": html.count('id="hh-share-article"') == 1 and "navigator.share" in html and "copyArticleLink" in html,
             "image alt text": not any(
                 not re.search(r'\balt="[^"]*"', img, re.I)
                 for img in re.findall(r"<img\b[^>]*>", html, re.I)
@@ -179,6 +270,7 @@ def build() -> None:
     print(f"Built {OUT}")
     print(f"Indexable article/hub pages validated: {content_pages}")
     print(f"AdSense loaders injected during build: {injected}")
+    print(f"Article share buttons injected during build: {share_injected}; verified on {content_pages} indexable pages")
     print(f"Legacy redirects normalised: {len(LEGACY_REDIRECTS) + int(blog_index.exists())}")
     print("Sitemap targets, hreflang pairs, SEO metadata, H1, image alt, JSON-LD and ads.txt: PASS")
 
