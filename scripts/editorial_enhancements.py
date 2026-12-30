@@ -158,15 +158,41 @@ def add_image_attributes(tag: str, src: str, width: int | None, height: int | No
 
 def licence_label(href: str) -> str | None:
     u = href.lower()
-    if "creativecommons.org/licenses/by-sa/4.0" in u: return "CC BY-SA 4.0"
-    if "creativecommons.org/licenses/by-sa/3.0" in u: return "CC BY-SA 3.0"
-    if "creativecommons.org/licenses/by/4.0" in u: return "CC BY 4.0"
-    if "creativecommons.org/licenses/by/3.0" in u: return "CC BY 3.0"
+    for version in ("4.0", "3.0", "2.5", "2.0"):
+        if f"creativecommons.org/licenses/by-sa/{version}" in u: return "CC BY-SA " + version
+    for version in ("4.0", "3.0", "2.5", "2.0"):
+        if f"creativecommons.org/licenses/by/{version}" in u: return "CC BY " + version
     if "creativecommons.org/publicdomain/zero/1.0" in u: return "CC0 1.0"
     if "creativecommons.org/publicdomain/mark/1.0" in u: return "Public domain"
     if "pexels.com/license" in u: return "Pexels License"
     if "unsplash.com/license" in u: return "Unsplash License"
     return None
+
+def normalize_caption_licences(content: str, page: Path, issues: list[str]) -> str:
+    """When a single licence URL is explicit, make its visible caption label agree with that URL."""
+    def fix_figure(match: re.Match) -> str:
+        figure = match.group(0)
+        cap = re.search(r"(<figcaption\\b[^>]*>)([\\s\\S]*?)(</figcaption>)", figure, re.I)
+        if not cap:
+            return figure
+        body = cap.group(2)
+        links = re.findall(r'<a\\b[^>]*href=["\\']([^"\\']+)["\\'][^>]*>([\\s\\S]*?)</a>', body, re.I)
+        licences = [(href, licence_label(href)) for href, _ in links if licence_label(href)]
+        if len(licences) != 1:
+            return figure
+        href, expected = licences[0]
+        if not expected:
+            return figure
+        names = re.findall(r"CC BY-SA [0-9.]+|CC BY [0-9.]+|CC0 [0-9.]+|Public domain|Pexels License|Unsplash License", clean_text(body), re.I)
+        if any(name.lower() != expected.lower() for name in names):
+            issues.append(f"{page.relative_to(OUT)}: normalized caption licence wording to match its explicit licence URL ({expected}); verify URL against source file.")
+            for name in set(names):
+                if name.lower() != expected.lower():
+                    body = re.sub(re.escape(name), expected, body, flags=re.I)
+        link_pattern = re.compile(r'(<a\\b[^>]*href=["\\']' + re.escape(href) + r'["\\'][^>]*>)([\\s\\S]*?)(</a>)', re.I)
+        body = link_pattern.sub(lambda m: m.group(1) + html.escape(expected) + m.group(3), body, count=1)
+        return cap.group(1) + body + cap.group(3) if False else figure.replace(cap.group(0), cap.group(1) + body + cap.group(3), 1)
+    return re.sub(r"<figure\\b[\\s\\S]*?</figure>", fix_figure, content, flags=re.I)
 
 def caption_issues(page: Path, content: str, issues: list[str]) -> None:
     figures = re.findall(r"<figure\b[\s\S]*?</figure>", content, re.I)
@@ -402,6 +428,7 @@ def enhance_site() -> None:
         # Add an OG image to every article page.
         if not re.search(r'<meta[^>]+property=["\']og:image["\']', text, re.I):
             text = inject_head(text, f'<meta property="og:image" content="{image_url}">')
+        text = normalize_caption_licences(text, page, issue_list)
         caption_issues(page, text, issue_list)
         page.write_text(text, encoding="utf-8")
 
