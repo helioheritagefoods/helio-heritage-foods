@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_site"
 BASE = "https://helioheritagefoods.in"
 REVIEWED_ON = "2026-12-30"
-AUTHOR = "Helio Heritage Foods Editorial Desk"
+AUTHOR = "Er. S. S. Khot"
 TOPICS = {
     "history": ("History & heritage", "इतिहास आणि वारसा"),
     "food": ("Food & cooking", "अन्न आणि पाककला"),
@@ -440,9 +440,8 @@ def enhance_site() -> None:
                 first_image = html.unescape(src_match.group(1))
                 break
         image_url = urllib.parse.urljoin(BASE + "/", first_image or "/assets/logo.png")
-        author_meta = re.search(r'<meta[^>]+name=["\']author["\'][^>]+content=["\']([^"\']+)', text, re.I)
-        author_name = html.unescape(author_meta.group(1)).strip() if author_meta else AUTHOR
-        author_schema = ({"@type": "Person", "name": author_name} if author_meta else {"@type": "Organization", "name": AUTHOR, "url": BASE + "/"})
+        # Use the publication’s confirmed byline consistently on every story.
+        author_schema = {"@type": "Person", "name": AUTHOR}
         publisher_schema = {"@type": "Organization", "name": "Helio Heritage Foods", "url": BASE + "/"}
         article_schema = {
             "@context": "https://schema.org", "@type": "Article", "headline": title,
@@ -625,9 +624,6 @@ def enhance_site() -> None:
             else:
                 issue_list.append("Unclassified image reuse; confirm intentional or replace: " + detail)
 
-    # Person schema is only emitted when a real individual author is present in source metadata.
-    if not any(re.search(r'<meta[^>]+name=["\']author["\']', p.read_text(encoding="utf-8"), re.I) for p in article_pages):
-        issue_list.append("Person author schema not emitted: no individual author names are recorded; editorial-desk byline is represented honestly as an Organization.")
 
     homepage_text = (OUT / "index.html").read_text(encoding="utf-8") if (OUT / "index.html").exists() else ""
     homepage_story_count = len(re.findall(r"<article\b[^>]*\bdata-category=", homepage_text, re.I))
