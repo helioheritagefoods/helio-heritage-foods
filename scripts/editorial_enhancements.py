@@ -457,6 +457,19 @@ def enhance_site() -> None:
         if status != "200" and not status.startswith("2") and not status.startswith("3"):
             issue_list.append(f"External link requires review: {url} — {status}")
 
+    # Every public HTML page receives a social image, using the publication mark as fallback.
+    for page in pages:
+        text = page.read_text(encoding="utf-8")
+        if not re.search(r'<meta[^>]+property=["\\']og:image["\\']', text, re.I):
+            first = re.search(r'<img\\b[^>]*\\bsrc=["\\']([^"\\']+)', text, re.I)
+            src = first.group(1) if first else "/assets/logo.png"
+            image_url = urllib.parse.urljoin(BASE + "/", src)
+            text = inject_head(text, f'<meta property="og:image" content="{image_url}">')
+            page.write_text(text, encoding="utf-8")
+
+    issue_list.append("Historical claims have not been independently fact-checked by this technical build; retain source-level editorial review.")
+    issue_list.append("The Kolhapur Agricultural Produce Market image caption/source could not be matched to the current image-credit register; verify the actual photograph and caption before publication.")
+
     # Person schema is only emitted when a real individual author is present in source metadata.
     if not any(re.search(r'<meta[^>]+name=["\']author["\']', p.read_text(encoding="utf-8"), re.I) for p in article_pages):
         issue_list.append("Person author schema not emitted: no individual author names are recorded; editorial-desk byline is represented honestly as an Organization.")
