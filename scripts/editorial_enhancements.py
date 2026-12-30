@@ -231,7 +231,7 @@ def caption_issues(page: Path, content: str, issues: list[str]) -> None:
         if not labels:
             issues.append(f"{page.relative_to(OUT)} figure {n}: licence link not verified")
         else:
-            names = re.findall(r"CC BY-SA [0-9.]+|CC BY [0-9.]+|CC0 [0-9.]+|Public domain|Pexels License|Unsplash License", clean_text(body), re.I)
+            names = [name.rstrip(".") for name in re.findall(r"CC BY-SA [0-9.]+|CC BY [0-9.]+|CC0 [0-9.]+|Public domain|Pexels License|Unsplash License", clean_text(body), re.I)]
             for expected, visible in labels:
                 if expected and (expected.lower() not in visible.lower() or any(name.lower() != expected.lower() for name in names)):
                     issues.append(f"{page.relative_to(OUT)} figure {n}: licence text/link mismatch ({visible} vs {expected}; caption names {names})")
