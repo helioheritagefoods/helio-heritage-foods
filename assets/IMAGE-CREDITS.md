@@ -218,3 +218,16 @@ The following Marathi editions now display the same rights-recorded hero photogr
 - **Source:** https://www.pexels.com/photo/food-on-plate-17223836/
 - **Licence:** Pexels License — https://www.pexels.com/license/
 - **Use:** English and Marathi versions of `kolhapur-misal-pav-history-variations`; caption identifies it as a representative misal-pav image, not a Kolhapur-specific serving.
+
+
+## Intentional image reuse register — 30 December 2026
+
+These photographs are intentionally reused across the paired English/Marathi features listed below. The article captions identify each image as documentary context or an illustrative reference, not as proof of a different subject.
+
+- **Indian pulses:** Jeevakbala, [Indian Pulses.jpg](https://commons.wikimedia.org/wiki/File:Indian_Pulses.jpg), CC BY-SA 4.0. Shared by `community-seed-systems-maharashtra-landraces` and `maharashtra-pulses-dal-usal-food-culture` as crop-diversity context.
+- **Dried red chillies:** AnsLibFan, [Dried Red Chillies Used in Indian Cooking.jpg](https://commons.wikimedia.org/wiki/File:Dried_Red_Chillies_Used_in_Indian_Cooking.jpg), CC BY-SA 4.0. Shared by `history-of-food-culture-kolhapur` and `kolhapuri-masala-history` as general ingredient context.
+- **Turmeric roots and powder:** iKshana Productions, [Unsplash source record](https://unsplash.com/photos/turmeric-root-slices-and-powder-on-wood-rbPMN9UMtkg), Unsplash License. Shared by `how-to-check-turmeric-quality` and `how-to-use-turmeric-powder`.
+- **Kolhapur dairy collection centre:** Phadke09, [Milk Collection Center in Kolhapur District.jpg](https://commons.wikimedia.org/wiki/File:Milk_Collection_Center_in_Kolhapur_District.jpg), CC BY-SA 4.0. Shared by `kharvas-colostrum-dessert-maharashtra` and `kolhapur-dairy-cooperative-gokul-history`; captions state that it is dairy-sector context, not a photograph of kharvas.
+- **Radhanagari Dam:** Omkar d. chavan, [Radhanagari dam maharashtra.jpg](https://commons.wikimedia.org/wiki/File:Radhanagari_dam_maharashtra.jpg), CC BY-SA 4.0. Shared by `kolhapur-springs-groundwater-western-ghats` and `radhanagari-dam-water-irrigation-kolhapur`; captions distinguish water infrastructure from natural springs.
+- **Panchganga River:** Koolkrazy, [PanchgangaRiverAtKolhapur.jpg](https://commons.wikimedia.org/wiki/File:PanchgangaRiverAtKolhapur.jpg), Public Domain Mark 1.0. Shared by `kolhapur-trade-routes` and `rivers-southern-maharashtra` as river geography and movement context.
+- **Weekly market in a Konkan village:** आर्या जोशी, [कोकणातील गावातील आठवडी बाजार.jpg](https://commons.wikimedia.org/wiki/File:%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A4%A3%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%97%E0%A4%BE%E0%A4%B5%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%86%E0%A4%A0%E0%A4%B5%E0%A4%A1%E0%A5%80_%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BE%E0%A4%B0.jpg), CC BY-SA 4.0. Shared by `kolhapur-weekly-markets-bazaar-history` and `women-grain-processing-food-knowledge-maharashtra`; captions explicitly identify it as a Konkan village market and representative regional context, not the Kolhapur Agricultural Produce Market.

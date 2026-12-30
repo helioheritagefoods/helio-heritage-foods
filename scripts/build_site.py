@@ -130,6 +130,131 @@ def share_button_markup(language: str) -> str:
 </script>
 """
 
+
+
+def ad_slot_markup(position: str) -> str:
+    return f'<aside class="hh-ad-slot" data-ad-position="{position}" aria-label="Advertisement"></aside>'
+
+def matching_div_block(content: str, language: str):
+    pattern = re.compile(r'<div\b[^>]*class=["\'][^"\']*\b' + re.escape(language) + r'\b[^"\']*["\'][^>]*>', re.I)
+    match = pattern.search(content)
+    if not match:
+        return None
+    depth = 1
+    for token in re.finditer(r'</?div\b[^>]*>', content[match.end():], re.I):
+        if token.group(0).startswith('</'):
+            depth -= 1
+            if depth == 0:
+                return (match.start(), match.end(), match.end() + token.start(), match.end() + token.end())
+        elif not token.group(0).rstrip().endswith('/>'):
+            depth += 1
+    return None
+
+def add_slots_to_block(content: str, language: str) -> str:
+    bounds = matching_div_block(content, language)
+    if not bounds:
+        return content
+    _, body_start, body_end, _ = bounds
+    body = content[body_start:body_end]
+    paragraphs = list(re.finditer(r'</p\s*>', body, re.I))
+    headings = list(re.finditer(r'</h2\s*>', body, re.I))
+    if len(paragraphs) < 3:
+        return content
+    intro_at = paragraphs[1].end()
+    if len(headings) >= 5:
+        heading_at = headings[4].end()
+        next_para = re.search(r'</p\s*>', body[heading_at:], re.I)
+        mid_at = heading_at + next_para.end() if next_para else paragraphs[len(paragraphs)//2].end()
+    else:
+        mid_at = paragraphs[max(2, len(paragraphs)//2)].end()
+    if mid_at <= intro_at:
+        mid_at = paragraphs[min(len(paragraphs)-1, 3)].end()
+    positions = [(intro_at, 'below-intro'), (mid_at, 'mid-article'), (len(body), 'article-end')]
+    for offset, position in sorted(positions, reverse=True):
+        body = body[:offset] + '\n' + ad_slot_markup(position) + '\n' + body[offset:]
+    return content[:body_start] + body + content[body_end:]
+
+def inject_slots_into_body(body: str) -> str:
+    """Place one responsive reserved slot at each editorial position."""
+    paragraphs = list(re.finditer(r'</p\s*>', body, re.I))
+    if not paragraphs:
+        return body
+    intro_at = paragraphs[min(1, len(paragraphs) - 1)].end()
+    mid_at = paragraphs[min(max(2, len(paragraphs) // 2), len(paragraphs) - 1)].end()
+    if mid_at <= intro_at and len(paragraphs) > 1:
+        mid_at = paragraphs[-1].end()
+    positions = [
+        (intro_at, "below-intro"),
+        (mid_at, "mid-article"),
+        (len(body), "article-end"),
+    ]
+    for offset, position in sorted(positions, reverse=True):
+        marker = f'data-ad-position="{position}"'
+        if marker not in body:
+            body = body[:offset] + "\n" + ad_slot_markup(position) + "\n" + body[offset:]
+    return body
+
+
+def inject_article_ad_slots(page: Path, html_text: str) -> str:
+    """Inject three slots into each available language edition, including standalone pages."""
+    if not re.search(r'<article\b[^>]*class=["\'][^"\']*\barticle\b', html_text, re.I):
+        return html_text
+
+    editions = []
+    for language in ("en", "mr"):
+        bounds = matching_div_block(html_text, language)
+        if bounds:
+            editions.append(language)
+
+    if editions:
+        updated = html_text
+        for language in editions:
+            bounds = matching_div_block(updated, language)
+            if not bounds:
+                continue
+            _, body_start, body_end, _ = bounds
+            body = updated[body_start:body_end]
+            changed = inject_slots_into_body(body)
+            updated = updated[:body_start] + changed + updated[body_end:]
+        return updated
+
+    # Many newer article files are standalone language editions rather than
+    # two editions wrapped in .en/.mr containers. Put one set inside the article.
+    article = re.search(
+        r'<article\b[^>]*class=["\'][^"\']*\barticle\b[^>]*>([\s\S]*?)</article>',
+        html_text,
+        re.I,
+    )
+    if not article:
+        return html_text
+    body = article.group(1)
+    changed = inject_slots_into_body(body)
+    return html_text[:article.start(1)] + changed + html_text[article.end(1):]
+
+GLOBAL_FOOTER = '''<nav class="hh-global-footer-links" aria-label="Publication information"><a href="/#about">About</a><a href="/contact/">Contact</a><a href="/privacy.html">Privacy Policy</a><a href="/disclaimer/">Disclaimer</a><a href="/terms.html">Terms</a></nav>'''
+GLOBAL_FOOTER_STYLE = '''<style id="hh-global-footer-style">.hh-global-footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 20px;width:100%;margin:18px auto 0;padding:16px 8px 0;border-top:1px solid #ded8ca}.hh-global-footer-links a{color:inherit;font-size:12px;text-decoration:underline;text-underline-offset:3px}.hh-ad-slot{display:block;width:100%;min-height:280px;min-width:0;clear:both;margin:30px 0;background:transparent;contain:layout style}@media(max-width:640px){.hh-ad-slot{min-height:250px;margin:24px 0}}@media(prefers-reduced-motion:reduce){.hh-ad-slot{scroll-behavior:auto}}</style>'''
+
+def inject_head(html_text: str, markup: str) -> str:
+    """Insert markup into the document head, failing clearly if no head exists."""
+    if not re.search(r"</head\s*>", html_text, re.I):
+        raise SystemExit("Cannot inject head markup: document is missing </head>")
+    return re.sub(r"</head\s*>", markup + "\n</head>", html_text, count=1, flags=re.I)
+
+
+def inject_global_footer(page: Path) -> None:
+    html_text = page.read_text(encoding='utf-8')
+    if re.search(ROBOTS_NOINDEX, html_text, re.I):
+        return
+    if 'class="hh-global-footer-links"' not in html_text:
+        if re.search(r'</footer\s*>', html_text, re.I):
+            html_text = re.sub(r'</footer\s*>', GLOBAL_FOOTER + '\n</footer>', html_text, count=1, flags=re.I)
+        elif re.search(r'</body\s*>', html_text, re.I):
+            html_text = re.sub(r'</body\s*>', '<footer class="hh-global-footer">' + GLOBAL_FOOTER + '</footer>\n</body>', html_text, count=1, flags=re.I)
+    if 'id="hh-global-footer-style"' not in html_text:
+        html_text = inject_head(html_text, GLOBAL_FOOTER_STYLE)
+    page.write_text(html_text, encoding='utf-8')
+
+
 def build() -> None:
     if OUT.exists():
         shutil.rmtree(OUT)
@@ -210,6 +335,17 @@ def build() -> None:
         if changed:
             page.write_text(html, encoding="utf-8")
 
+    # Inject responsive reserved ad positions into each bilingual article body.
+    for page in article_paths:
+        html = page.read_text(encoding="utf-8")
+        updated = inject_article_ad_slots(page, html)
+        if updated != html:
+            page.write_text(updated, encoding="utf-8")
+
+    # All public pages share the same five essential publication links.
+    for page in OUT.rglob("*.html"):
+        inject_global_footer(page)
+
     errors = []
     content_pages = 0
     for page in article_paths:
@@ -264,6 +400,48 @@ def build() -> None:
                 expected = english_href[:-5] + "-mr.html"
                 if pairs.get(english_href) != expected:
                     errors.append(f"index.html: story card {number} has no matching language route for {href}")
+    # Site-wide navigation and article layout checks.
+    for page in OUT.rglob("*.html"):
+        html = page.read_text(encoding="utf-8")
+        if re.search(ROBOTS_NOINDEX, html, re.I):
+            continue
+        if len(re.findall(r"<h1\b", html, re.I)) != 1:
+            errors.append(f"{page.relative_to(OUT)}: expected exactly one H1")
+        if page.parent.name == "blog" and re.search(r'<article\b[^>]*class=["\'][^"\']*\barticle\b', html, re.I):
+            has_english = matching_div_block(html, "en") is not None
+            has_marathi = matching_div_block(html, "mr") is not None
+            expected_editions = 2 if has_english and has_marathi else 1
+            for position in ("below-intro", "mid-article", "article-end"):
+                actual = html.count(f'data-ad-position="{position}"')
+                if actual != expected_editions:
+                    errors.append(
+                        f"{page.relative_to(OUT)}: expected {expected_editions} {position} slot(s), found {actual}"
+                    )
+        if 'class="hh-global-footer-links"' not in html:
+            errors.append(f"{page.relative_to(OUT)}: global footer links missing")
+        for href in re.findall(r'\bhref=["\']([^"\']+)["\']', html, re.I):
+            parsed = urlparse(href)
+            if parsed.scheme or parsed.netloc or href.startswith(("mailto:", "tel:", "javascript:")):
+                continue
+            if href.startswith("#"):
+                target = page
+            elif parsed.path:
+                target = local_file(parsed.path) if parsed.path.startswith("/") else (page.parent / unquote(parsed.path)).resolve()
+            else:
+                target = page
+            if target.is_dir():
+                target = target / "index.html"
+            if not target.is_file():
+                errors.append(f"{page.relative_to(OUT)}: broken internal link {href}")
+
+    filter_values = set(re.findall(r'data-filter=["\']([^"\']+)["\']', homepage))
+    available_categories = set()
+    for value in re.findall(r'data-categories=["\']([^"\']+)["\']', homepage):
+        available_categories.update(value.split())
+    available_categories.update(re.findall(r'data-category=["\']([^"\']+)["\']', homepage))
+    empty_filters = sorted(value for value in filter_values if value != "all" and value not in available_categories)
+    if empty_filters:
+        errors.append("index.html: empty category filters: " + ", ".join(empty_filters))
     if errors:
         raise SystemExit("Site QA failed:\n" + "\n".join(errors))
 

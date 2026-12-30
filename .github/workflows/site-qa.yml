@@ -24,6 +24,14 @@ jobs:
         run: python -m py_compile scripts/build_site.py scripts/editorial_enhancements.py
       - name: Build and validate publication
         run: python scripts/build_site.py
+      - name: Print editorial audit report
+        if: always()
+        run: |
+          if [ -f _site/EDITORIAL_AUDIT.md ]; then
+            cat _site/EDITORIAL_AUDIT.md
+          else
+            echo "Editorial audit report was not generated."
+          fi
       - name: Upload editorial audit report
         if: always()
         uses: actions/upload-artifact@v4
