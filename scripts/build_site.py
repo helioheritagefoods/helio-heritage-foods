@@ -193,18 +193,18 @@ def build() -> None:
         changed = False
         indexable = not re.search(ROBOTS_NOINDEX, html, re.I)
         if indexable and "adsbygoogle.js?client=ca-pub-3686465581284643" not in html:
-            if not re.search(r'</head\\s*>', html, re.I):
+            if not re.search(r'</head\s*>', html, re.I):
                 raise SystemExit(f"Cannot inject AdSense loader; missing </head>: {page.relative_to(OUT)}")
-            html = re.sub(r'</head\\s*>', ADSENSE + "\\n</head>", html, count=1, flags=re.I)
+            html = re.sub(r'</head\s*>', ADSENSE + "\n</head>", html, count=1, flags=re.I)
             injected += 1
             changed = True
         if indexable and 'id="hh-share-article"' not in html:
-            language_match = re.search(r'<html[^>]+lang=["\\']([^"\\']+)', html, re.I)
+            language_match = re.search(r"""<html[^>]+lang=["']([^"']+)""", html, re.I)
             language = language_match.group(1) if language_match else "en"
-            if not re.search(r'</body\\s*>', html, re.I):
+            if not re.search(r'</body\s*>', html, re.I):
                 raise SystemExit(f"Cannot inject share control; missing </body>: {page.relative_to(OUT)}")
             widget = share_button_markup(language)
-            html = re.sub(r'</body\\s*>', widget + "\\n</body>", html, count=1, flags=re.I)
+            html = re.sub(r'</body\s*>', widget + "\n</body>", html, count=1, flags=re.I)
             share_injected += 1
             changed = True
         if changed:
