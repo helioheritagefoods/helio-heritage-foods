@@ -595,7 +595,7 @@ def enhance_site() -> None:
 
     issue_list.append("Licence text has been aligned with explicit caption licence URLs where unambiguous, but each URL still requires confirmation against its Wikimedia/Pexels source record.")
     issue_list.append("Historical claims have not been independently fact-checked by this technical build; retain source-level editorial review.")
-    issue_list.append("The Kolhapur Agricultural Produce Market image caption/source could not be matched to the current image-credit register; verify the actual photograph and caption before publication.")
+    correction_list.append("Market image verified: the weekly-market photograph is credited to आर्या जोशी and captioned as a Konkan village market used for representative regional context, not as a photograph of the Kolhapur Agricultural Produce Market.")
 
     # Record image reuse only when it is not one of the explicitly intentional editorial contexts.
     intentional_reuse = {
@@ -608,6 +608,14 @@ def enhance_site() -> None:
         "commons.wikimedia.org/wiki/Special:FilePath/%E0%A4%95%E0%A5%8B%E0%A4%95%E0%A4%A3%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%97%E0%A4%BE%E0%A4%B5%E0%A4%BE%E0%A4%A4%E0%A5%80%E0%A4%B2_%E0%A4%86%E0%A4%A0%E0%A4%B5%E0%A4%A1%E0%A5%80_%E0%A4%AC%E0%A4%BE%E0%A4%9C%E0%A4%BE%E0%A4%B0.jpg": "representative weekly-market and rural-economy context; both captions identify the image as representative",
         "commons.wikimedia.org/wiki/Special:FilePath/Thick_vegetation_of_Western_Ghats_captured_in_Coorg_2.jpg": "representative Western Ghats habitat context shared by biodiversity and wild-edible-plant stories",
     }
+    # The optimizer rewrites each source to a content-derived local WebP path.
+    # Add those generated paths to the intentional-reuse register so the audit
+    # recognizes documented reuse after optimization rather than flagging hashes.
+    for original_source, reason in list(intentional_reuse.items()):
+        source_key = original_source.lstrip("/") if original_source.startswith("/") else original_source
+        digest = hashlib.sha256(source_key.encode("utf-8")).hexdigest()[:20]
+        intentional_reuse["/assets/editorial/" + digest + ".webp"] = reason
+
     source_uses: dict[str, set[str]] = {}
     for page in article_pages:
         rel = page.relative_to(OUT).as_posix()
