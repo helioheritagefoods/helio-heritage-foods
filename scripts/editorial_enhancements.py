@@ -382,18 +382,23 @@ def enhance_site() -> None:
         jsonld = '<script type="application/ld+json">' + json.dumps(article_schema, ensure_ascii=False) + "</script>"
         if not re.search(r'"@type"\s*:\s*"Article"', text):
             text = inject_head(text, '<style>.editorial-meta{max-width:900px;margin:18px 0 0;color:#625f56;font:12px/1.7 "Noto Sans",Arial,sans-serif}.editorial-meta time{font-variant-numeric:tabular-nums}</style>' + jsonld)
-        # Ensure paired language alternates exist in the page head.
+        # Ensure each alternate is present independently on both language editions.
         pair = page_pair(rel)
         if pair:
             en_path, mr_path = pair
             if (OUT / en_path).is_file() and (OUT / mr_path).is_file():
-                alternates = (
-                    f'<link rel="alternate" hreflang="en-IN" href="{BASE}/{en_path}">'
-                    f'<link rel="alternate" hreflang="mr-IN" href="{BASE}/{mr_path}">'
-                    f'<link rel="alternate" hreflang="x-default" href="{BASE}/{en_path}">'
-                )
-                if not re.search(r'rel=["\']alternate["\'][^>]+hreflang=["\']en-IN', text, re.I):
-                    text = inject_head(text, alternates)
+                alternates = {
+                    "en-IN": f"{BASE}/{en_path}",
+                    "mr-IN": f"{BASE}/{mr_path}",
+                    "x-default": f"{BASE}/{en_path}",
+                }
+                missing_alternates = []
+                for code, href in alternates.items():
+                    pattern = rf'<link\b(?=[^>]*rel=["\']alternate["\'])(?=[^>]*hreflang=["\']{re.escape(code)}["\'])[^>]*>'
+                    if not re.search(pattern, text, re.I):
+                        missing_alternates.append(f'<link rel="alternate" hreflang="{code}" href="{href}">')
+                if missing_alternates:
+                    text = inject_head(text, "".join(missing_alternates))
         # Add an OG image to every article page.
         if not re.search(r'<meta[^>]+property=["\']og:image["\']', text, re.I):
             text = inject_head(text, f'<meta property="og:image" content="{image_url}">')
