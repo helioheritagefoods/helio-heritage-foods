@@ -71,6 +71,15 @@ def git_date(path: str, first: bool) -> str | None:
 def clean_text(value: str) -> str:
     return html.unescape(re.sub(r"<[^>]+>", " ", value)).replace("\u00a0", " ").strip()
 
+def format_marathi_date(value: str) -> str:
+    dt = datetime.fromisoformat(value)
+    months = {
+        "Jan": "जानेवारी", "Feb": "फेब्रुवारी", "Mar": "मार्च", "Apr": "एप्रिल",
+        "May": "मे", "Jun": "जून", "Jul": "जुलै", "Aug": "ऑगस्ट",
+        "Sep": "सप्टेंबर", "Oct": "ऑक्टोबर", "Nov": "नोव्हेंबर", "Dec": "डिसेंबर",
+    }
+    return f"{dt.day} {months[dt.strftime('%b')]} {dt.year}"
+
 def canonical_source(src: str) -> str:
     p = urllib.parse.urlsplit(src)
     return (p.netloc.lower() + p.path).rstrip("/")
@@ -301,10 +310,11 @@ def build_story_card_metadata(index: str, story_meta: dict[str, dict]) -> str:
         body = read_re.sub(lambda m: m.group(1) + f'<span data-en="Read: {html.escape(title_en, quote=True)}" data-mr="संपूर्ण लेख: {html.escape(title_mr, quote=True)}">Read: {html.escape(title_en)}</span> →' + m.group(3), body, count=1)
         reviewed = REVIEWED_ON
         date_en = datetime.fromisoformat(published).strftime("%d %b %Y") if published else "Date not recorded"
-        date_mr = datetime.fromisoformat(published).strftime("%d %b %Y") if published else "तारीख नोंदलेली नाही"
+        date_mr = format_marathi_date(published) if published else "तारीख नोंदलेली नाही"
+        reviewed_mr = format_marathi_date(reviewed)
         meta = (f'<p class="card-meta"><span data-en="Published {date_en}" data-mr="प्रकाशित {date_mr}">Published {date_en}</span> · '
-                f'<span data-en="Reviewed {reviewed}" data-mr="पुनरावलोकन {reviewed}">Reviewed {reviewed}</span> · '
-                f'<span data-en="By {AUTHOR}" data-mr="लेखक: {AUTHOR}">By {AUTHOR}</span></p>')
+                f'<span data-en="Reviewed {reviewed}" data-mr="पुनरावलोकन {reviewed_mr}">Reviewed {reviewed}</span> · '
+                f'<span data-en="By {AUTHOR}" data-mr="लेखन: हेलिओ हेरिटेज फूड्स संपादकीय विभाग">By {AUTHOR}</span></p>')
         if 'class="card-meta"' not in body:
             body = re.sub(r'(<a\b[^>]*class=["\'][^"\']*\bread\b)', meta + r'\1', body, count=1, flags=re.I)
         updated.append(f"<article{attrs}>{body}</article>")
@@ -412,12 +422,21 @@ def enhance_site() -> None:
             issue_list.append(f"{rel}: publication date unavailable from Git history")
         if not re.search(r'class=["\'][^"\']*\beditorial-meta\b', text, re.I):
             title = article_title(text)
-            pub_label = published or "Publication date not recorded"
             pub_iso = published or ""
-            date_markup = f'<time datetime="{pub_iso}">{pub_label}</time>' if pub_iso else pub_label
-            meta = (f'<div class="editorial-meta"><span>Published: {date_markup}</span> · '
-                    f'<span>Last reviewed: <time datetime="{REVIEWED_ON}">{REVIEWED_ON}</time></span> · '
-                    f'<span>By {AUTHOR}</span></div>')
+            is_marathi = page.name.endswith("-mr.html")
+            if is_marathi:
+                pub_label = format_marathi_date(published) if published else "प्रकाशन दिनांक नोंदलेला नाही"
+                reviewed_label = format_marathi_date(REVIEWED_ON)
+                date_markup = f'<time datetime="{pub_iso}">{pub_label}</time>' if pub_iso else pub_label
+                meta = (f'<div class="editorial-meta"><span>प्रकाशित: {date_markup}</span> · '
+                        f'<span>शेवटचे पुनरावलोकन: <time datetime="{REVIEWED_ON}">{reviewed_label}</time></span> · '
+                        f'<span>लेखन: हेलिओ हेरिटेज फूड्स संपादकीय विभाग</span></div>')
+            else:
+                pub_label = published or "Publication date not recorded"
+                date_markup = f'<time datetime="{pub_iso}">{pub_label}</time>' if pub_iso else pub_label
+                meta = (f'<div class="editorial-meta"><span>Published: {date_markup}</span> · '
+                        f'<span>Last reviewed: <time datetime="{REVIEWED_ON}">{REVIEWED_ON}</time></span> · '
+                        f'<span>By {AUTHOR}</span></div>')
             if re.search(r"</h1>", text, re.I):
                 text = re.sub(r"</h1>", "</h1>\n" + meta, text, count=1, flags=re.I)
             else:
