@@ -431,7 +431,7 @@ def enhance_site() -> None:
         text = normalize_caption_licences(text, page, issue_list)
         caption_issues(page, text, issue_list)
         figure_image_count = sum(len(re.findall(r"<img\b", fig, re.I)) for fig in re.findall(r"<figure\b[\s\S]*?</figure>", text, re.I))
-        total_image_count = len(re.findall(r"<img\\b", text, re.I))
+        total_image_count = len(re.findall(r"<img\b", text, re.I))
         if total_image_count > figure_image_count:
             issue_list.append(f"{page.relative_to(OUT)}: {total_image_count - figure_image_count} image(s) are outside captioned figure blocks and need credit review.")
         page.write_text(text, encoding="utf-8")
