@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Helio Heritage Foods</title>
+<meta name="description" content="Contact the Helio Heritage Foods editorial team with corrections, research leads, local food memories and publication enquiries.">
+<link rel="canonical" href="https://helioheritagefoods.in/contact/">
+<link rel="stylesheet" href="/brand-theme.css">
+<style>
+body{margin:0;background:#f8f6f0;color:#24231f;font:16px/1.8 "Noto Sans","Noto Sans Devanagari",Arial,sans-serif}.wrap{max-width:850px;margin:auto;padding:30px 22px 70px}header,footer{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-bottom:1px solid #ded8ca;padding-bottom:18px}footer{border:0;border-top:1px solid #ded8ca;padding-top:18px;margin-top:40px}.brand{font-weight:800;letter-spacing:.12em;text-decoration:none;color:inherit}.lang{padding:8px 12px;background:transparent;border:1px solid #87775d;cursor:pointer;color:inherit;font:inherit}h1{font-size:clamp(30px,5vw,42px);line-height:1.2;margin:32px 0 14px}h2{font-size:21px;margin:28px 0 8px}p,label,small{color:#514d44}a{color:#80530d;text-underline-offset:3px}.contact-form{display:grid;gap:16px;margin-top:26px}.field{display:grid;gap:6px}.field label{font-weight:700}.field input,.field textarea{width:100%;padding:12px;border:1px solid #bdb5a7;background:#fffdf8;color:#24231f;font:inherit;border-radius:2px}.field textarea{min-height:150px;resize:vertical}.send{justify-self:start;padding:12px 20px;border:0;background:#344a3b;color:#fff;font:700 14px inherit;cursor:pointer}.send:focus-visible,.lang:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #8f570d;outline-offset:3px}.notice{font-size:13px;background:#eee9de;padding:12px 15px}.location{margin:18px 0;padding:14px 17px;background:#eee9de}
+</style>
+</head>
+<body><main class="wrap">
+<header><a class="brand" href="/">HELIO HERITAGE FOODS</a><button class="lang" type="button" aria-label="Switch language">मराठी</button></header>
+<h1 data-en="Contact the editorial team" data-mr="संपादकीय टीमशी संपर्क साधा">Contact the editorial team</h1>
+<p data-en="We welcome thoughtful questions, corrections, local food memories, research leads, archival material and suggestions for future stories. Please include sources or context wherever possible." data-mr="वाचकांचे प्रश्न, लेखांतील दुरुस्त्या, स्थानिक खाद्यस्मृती, संशोधनासाठी धागेदोरे, जुनी कागदपत्रे आणि नव्या लेखांसाठी सूचना यांचे स्वागत आहे. शक्य असल्यास संबंधित संदर्भ किंवा पार्श्वभूमीही पाठवा.">We welcome thoughtful questions, corrections, local food memories, research leads, archival material and suggestions for future stories. Please include sources or context wherever possible.</p>
+<div class="location"><strong data-en="Editorial base" data-mr="संपादकीय केंद्र">Editorial base</strong><br><span>Turambe, Kolhapur, Maharashtra, India</span></div>
+<h2 data-en="Write to us" data-mr="आम्हाला लिहा">Write to us</h2>
+<p><a href="mailto:info@helioheritagefoods.com">info@helioheritagefoods.com</a></p>
+<form class="contact-form" id="contactForm">
+<div class="field"><label for="contactName" data-en="Your name" data-mr="तुमचे नाव">Your name</label><input id="contactName" name="name" autocomplete="name" required></div>
+<div class="field"><label for="contactEmail" data-en="Your email address" data-mr="तुमचा ईमेल पत्ता">Your email address</label><input id="contactEmail" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="contactSubject" data-en="Subject" data-mr="विषय">Subject</label><input id="contactSubject" name="subject" required></div>
+<div class="field"><label for="contactMessage" data-en="Message" data-mr="संदेश">Message</label><textarea id="contactMessage" name="message" required></textarea></div>
+<button class="send" type="submit" data-en="Prepare email" data-mr="ईमेल तयार करा">Prepare email</button>
+<p class="notice" data-en="This form opens your email application with your message prepared. It does not send or store your information on this website. You must review and send the email yourself." data-mr="हा फॉर्म तुमच्या ईमेल ॲपमध्ये संदेश तयार करतो. या वेबसाइटवर तुमची माहिती पाठवली किंवा साठवली जात नाही. ईमेल तपासून स्वतः पाठवणे आवश्यक आहे.">This form opens your email application with your message prepared. It does not send or store your information on this website. You must review and send the email yourself.</p>
+</form>
+<footer><a href="/" data-en="← Back to the publication" data-mr="← मुख्य प्रकाशनाकडे परत जा">← Back to the publication</a><span>© 2026 Helio Heritage Foods</span></footer>
+</main>
+<script>
+(()=>{const b=document.querySelector('.lang');let lang='en';try{lang=localStorage.getItem('hhf-language')==='mr'?'mr':'en'}catch(e){}function setLanguage(next){lang=next;document.documentElement.lang=next;document.querySelectorAll('[data-en][data-mr]').forEach(el=>{el.textContent=el.dataset[next]});b.textContent=next==='en'?'मराठी':'English';b.setAttribute('aria-label',next==='en'?'Switch to Marathi':'Switch to English');try{localStorage.setItem('hhf-language',next)}catch(e){}}b.addEventListener('click',()=>setLanguage(lang==='en'?'mr':'en'));document.getElementById('contactForm').addEventListener('submit',event=>{event.preventDefault();const f=event.currentTarget;const subject=encodeURIComponent(f.elements.subject.value.trim());const body=encodeURIComponent('Name: '+f.elements.name.value.trim()+'\nEmail: '+f.elements.email.value.trim()+'\n\n'+f.elements.message.value.trim());window.location.href='mailto:info@helioheritagefoods.com?subject='+subject+'&body='+body});setLanguage(lang)})();
+</script>
+</body></html>
