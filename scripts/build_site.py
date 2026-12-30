@@ -63,6 +63,9 @@ def build() -> None:
         ignore=shutil.ignore_patterns(".git", ".github", "_site", "__pycache__", "scripts"),
     )
 
+    from editorial_enhancements import enhance_site
+    enhance_site()
+
     blog_dir = OUT / "blog"
     for old_name, destination in LEGACY_REDIRECTS.items():
         old_page = blog_dir / old_name
