@@ -364,15 +364,15 @@ def build() -> None:
         html = page.read_text(encoding="utf-8")
         if re.search(ROBOTS_NOINDEX, html, re.I):
             continue
-        if len(re.findall(r"<h1\\b", html, re.I)) != 1:
+        if len(re.findall(r"<h1\b", html, re.I)) != 1:
             errors.append(f"{page.relative_to(OUT)}: expected exactly one H1")
-        if page.parent.name == "blog" and re.search(r'<article\\b[^>]*class=["\\'][^"\\']*\\barticle\\b', html, re.I):
+        if page.parent.name == "blog" and re.search(r'<article\b[^>]*class=["\'][^"\']*\barticle\b', html, re.I):
             for position in ("below-intro", "mid-article", "article-end"):
                 if html.count(f'data-ad-position="{position}"') != 2:
                     errors.append(f"{page.relative_to(OUT)}: expected one {position} slot per language edition")
         if 'class="hh-global-footer-links"' not in html:
             errors.append(f"{page.relative_to(OUT)}: global footer links missing")
-        for href in re.findall(r'\\bhref=["\\']([^"\\']+)["\\']', html, re.I):
+        for href in re.findall(r'\bhref=["\']([^"\']+)["\']', html, re.I):
             parsed = urlparse(href)
             if parsed.scheme or parsed.netloc or href.startswith(("mailto:", "tel:", "javascript:")):
                 continue
@@ -387,11 +387,11 @@ def build() -> None:
             if not target.is_file():
                 errors.append(f"{page.relative_to(OUT)}: broken internal link {href}")
 
-    filter_values = set(re.findall(r'data-filter=["\\']([^"\\']+)["\\']', homepage))
+    filter_values = set(re.findall(r'data-filter=["\']([^"\']+)["\']', homepage))
     available_categories = set()
-    for value in re.findall(r'data-categories=["\\']([^"\\']+)["\\']', homepage):
+    for value in re.findall(r'data-categories=["\']([^"\']+)["\']', homepage):
         available_categories.update(value.split())
-    available_categories.update(re.findall(r'data-category=["\\']([^"\\']+)["\\']', homepage))
+    available_categories.update(re.findall(r'data-category=["\']([^"\']+)["\']', homepage))
     empty_filters = sorted(value for value in filter_values if value != "all" and value not in available_categories)
     if empty_filters:
         errors.append("index.html: empty category filters: " + ", ".join(empty_filters))
