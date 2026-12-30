@@ -80,8 +80,7 @@ def image_dimensions(path: Path) -> tuple[int, int]:
 def optimize_image(src: str, page: Path, issues: list[str]) -> tuple[str, int | None, int | None]:
     parsed = urllib.parse.urlsplit(src)
     if parsed.scheme in ("http", "https"):
-        if not any(host in parsed.netloc.lower() for host in ("wikimedia.org", "wikipedia.org", "pexels.com", "images.pexels.com", "unsplash.com", "images.unsplash.com")):
-            return src, None, None
+        # All remote editorial images are downloaded locally; the caption audit separately checks rights evidence.
         key = canonical_source(src)
         digest = hashlib.sha256(key.encode("utf-8")).hexdigest()[:20]
         target = OUT / "assets" / "editorial" / (digest + ".webp")
@@ -96,7 +95,7 @@ def optimize_image(src: str, page: Path, issues: list[str]) -> tuple[str, int | 
                 with Image.open(temp) as im:
                     if im.format not in ("JPEG", "PNG", "WEBP", "TIFF", "BMP"):
                         raise ValueError("unsupported or animated image format: " + str(im.format))
-                    im.convert("RGB").save(target, "WEBP", quality=84, method=6)
+                    im.convert("RGBA" if "A" in im.getbands() else "RGB").save(target, "WEBP", quality=84, method=6)
                 temp.unlink(missing_ok=True)
             except Exception as exc:
                 issues.append(f"Image download/convert failed: {src} ({exc})")
@@ -130,7 +129,7 @@ def optimize_image(src: str, page: Path, issues: list[str]) -> tuple[str, int | 
         try:
             target.parent.mkdir(parents=True, exist_ok=True)
             with Image.open(source) as im:
-                im.convert("RGB").save(target, "WEBP", quality=84, method=6)
+                im.convert("RGBA" if "A" in im.getbands() else "RGB").save(target, "WEBP", quality=84, method=6)
         except Exception as exc:
             issues.append(f"Local image conversion failed: {source} ({exc})")
             return src, None, None
@@ -368,7 +367,9 @@ def enhance_site() -> None:
                 first_image = html.unescape(src_match.group(1))
                 break
         image_url = urllib.parse.urljoin(BASE + "/", first_image or "/assets/logo.png")
-        author_schema = {"@type": "Organization", "name": AUTHOR, "url": BASE + "/"}
+        author_meta = re.search(r'<meta[^>]+name=["\']author["\'][^>]+content=["\']([^"\']+)', text, re.I)
+        author_name = html.unescape(author_meta.group(1)).strip() if author_meta else AUTHOR
+        author_schema = ({"@type": "Person", "name": author_name} if author_meta else {"@type": "Organization", "name": AUTHOR, "url": BASE + "/"})
         publisher_schema = {"@type": "Organization", "name": "Helio Heritage Foods", "url": BASE + "/"}
         article_schema = {
             "@context": "https://schema.org", "@type": "Article", "headline": title,
@@ -380,7 +381,7 @@ def enhance_site() -> None:
         if modified: article_schema["dateModified"] = modified
         jsonld = '<script type="application/ld+json">' + json.dumps(article_schema, ensure_ascii=False) + "</script>"
         if not re.search(r'"@type"\s*:\s*"Article"', text):
-            text = inject_head(text, jsonld)
+            text = inject_head(text, '<style>.editorial-meta{max-width:900px;margin:18px 0 0;color:#625f56;font:12px/1.7 "Noto Sans",Arial,sans-serif}.editorial-meta time{font-variant-numeric:tabular-nums}</style>' + jsonld)
         # Ensure paired language alternates exist in the page head.
         pair = page_pair(rel)
         if pair:
@@ -447,12 +448,20 @@ def enhance_site() -> None:
                 alt = "Editorial photograph for " + article_title(text)
             return add_image_attributes(tag, new_src, width, height, alt)
         text = re.sub(r"<img\b[^>]*>", replace_img, text, flags=re.I)
-        # Update OG image to the local WebP where the first content image was optimized.
+        # Update social and Article schema images to the optimized local WebP.
         first = re.search(r'<img\b[^>]*\bsrc=["\']([^"\']+)', text, re.I)
-        if first and re.search(r'<meta[^>]+property=["\']og:image["\']', text, re.I):
+        if first:
             og = urllib.parse.urljoin(BASE + "/", first.group(1))
             text = re.sub(r'(<meta[^>]+property=["\']og:image["\'][^>]+content=["\'])[^"\']*(["\'])', r'\g<1>' + og + r'\2', text, count=1, flags=re.I)
-        page.write_text(text, encoding="utf-8")
+            def update_article_image(match: re.Match) -> str:
+                try:
+                    data = json.loads(match.group(1))
+                    if data.get("@type") == "Article":
+                        data["image"] = [og]
+                    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + '</script>'
+                except Exception:
+                    return match.group(0)
+            text = re.sub(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>([\s\S]*?)</script>', update_article_image, text, flags=re.I)
 
     # Check local links on every HTML page and collect external links for a bounded HEAD/GET pass.
     external_urls: set[str] = set()
