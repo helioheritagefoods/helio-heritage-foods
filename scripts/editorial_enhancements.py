@@ -270,8 +270,8 @@ def enhance_homepage(index: str, story_meta: dict[str, dict]) -> str:
     count = len(re.findall(r'<article\b[^>]*\bdata-category=', index, re.I))
     index = re.sub(r'(<p class="section-note" id="storyCount">)[\s\S]*?(</p>)', rf'\g<1>{count} STORIES\2', index, count=1, flags=re.I)
     index = re.sub(r"const cat=active==='all'\|\|card\.dataset\.category===active;", "const cat=active==='all'||(card.dataset.categories||card.dataset.category||'').split(/\\s+/).includes(active);", index)
-    index = re.sub(r"count\.textContent=lang==='mr'\?visible\+' लेख':visible\\+' '\\+\\(visible===1\\?'STORY':'STORIES'\\);", "count.textContent=lang==='mr'?cards.length+' लेख':cards.length+' STORIES';", index)
-    index = re.sub(r"function sortCards\\(\\)\\{const sorted=\\[\\.\\.\\.cards\\];if\\(sort\\.value==='az'\\)\\{", "function sortCards(){const sorted=[...cards];if(sort.value==='latest'){sorted.sort((a,b)=>(b.dataset.published||'').localeCompare(a.dataset.published||''))}else if(sort.value==='az'){", index)
+    index = re.sub(r"count\.textContent=lang==='mr'\?visible\+' लेख':visible\+' '\+\(visible===1\?'STORY':'STORIES'\);", "count.textContent=lang==='mr'?cards.length+' लेख':cards.length+' STORIES';", index)
+    index = re.sub(r"function sortCards\(\)\{const sorted=\[\.\.\.cards\];if\(sort\.value==='az'\)\{", "function sortCards(){const sorted=[...cards];if(sort.value==='latest'){sorted.sort((a,b)=>(b.dataset.published||'').localeCompare(a.dataset.published||''))}else if(sort.value==='az'){", index)
     return index
 
 def check_internal_links(page: Path, text: str, issues: list[str]) -> set[str]:
@@ -474,10 +474,12 @@ def enhance_site() -> None:
     if not any(re.search(r'<meta[^>]+name=["\']author["\']', p.read_text(encoding="utf-8"), re.I) for p in article_pages):
         issue_list.append("Person author schema not emitted: no individual author names are recorded; editorial-desk byline is represented honestly as an Organization.")
 
+    homepage_text = (OUT / "index.html").read_text(encoding="utf-8") if (OUT / "index.html").exists() else ""
+    homepage_story_count = len(re.findall(r"<article\\b[^>]*\\bdata-category=", homepage_text, re.I))
     report = [
         "# Editorial site audit — 30 December 2026", "",
         f"- Article pages processed: {len(article_pages)}",
-        f"- Homepage stories counted from cards: {len(re.findall(r'<article\\b[^>]*\\bdata-category=', (OUT / 'index.html').read_text(encoding='utf-8'), re.I)) if (OUT / 'index.html').exists() else 0}",
+        f"- Homepage stories counted from cards: {homepage_story_count}",
         f"- Image instances rewritten/optimized: {optimized}",
         f"- External URLs checked: {len(statuses)}",
         f"- Internal/external/metadata/image issues: {len(issue_list)}", "",
