@@ -174,28 +174,62 @@ def add_slots_to_block(content: str, language: str) -> str:
         body = body[:offset] + '\n' + ad_slot_markup(position) + '\n' + body[offset:]
     return content[:body_start] + body + content[body_end:]
 
+def inject_slots_into_body(body: str) -> str:
+    """Place one responsive reserved slot at each editorial position."""
+    paragraphs = list(re.finditer(r'</p\s*>', body, re.I))
+    if not paragraphs:
+        return body
+    intro_at = paragraphs[min(1, len(paragraphs) - 1)].end()
+    mid_at = paragraphs[min(max(2, len(paragraphs) // 2), len(paragraphs) - 1)].end()
+    if mid_at <= intro_at and len(paragraphs) > 1:
+        mid_at = paragraphs[-1].end()
+    positions = [
+        (intro_at, "below-intro"),
+        (mid_at, "mid-article"),
+        (len(body), "article-end"),
+    ]
+    for offset, position in sorted(positions, reverse=True):
+        marker = f'data-ad-position="{position}"'
+        if marker not in body:
+            body = body[:offset] + "\n" + ad_slot_markup(position) + "\n" + body[offset:]
+    return body
+
+
 def inject_article_ad_slots(page: Path, html_text: str) -> str:
+    """Inject three slots into each available language edition, including standalone pages."""
     if not re.search(r'<article\b[^>]*class=["\'][^"\']*\barticle\b', html_text, re.I):
         return html_text
-    if 'data-ad-position="below-intro"' in html_text:
+
+    editions = []
+    for language in ("en", "mr"):
+        bounds = matching_div_block(html_text, language)
+        if bounds:
+            editions.append(language)
+
+    if editions:
+        updated = html_text
+        for language in editions:
+            bounds = matching_div_block(updated, language)
+            if not bounds:
+                continue
+            _, body_start, body_end, _ = bounds
+            body = updated[body_start:body_end]
+            changed = inject_slots_into_body(body)
+            updated = updated[:body_start] + changed + updated[body_end:]
+        return updated
+
+    # Many newer article files are standalone language editions rather than
+    # two editions wrapped in .en/.mr containers. Put one set inside the article.
+    article = re.search(
+        r'<article\b[^>]*class=["\'][^"\']*\barticle\b[^>]*>([\s\S]*?)</article>',
+        html_text,
+        re.I,
+    )
+    if not article:
         return html_text
-    # Each language edition receives the same three reserved positions; the existing
-    # language switch hides the inactive edition, so readers see exactly three slots.
-    updated = add_slots_to_block(html_text, 'en')
-    updated = add_slots_to_block(updated, 'mr')
-    if updated == html_text:
-        # Fallback for a single-language article template.
-        article = re.search(r'<article\b[^>]*class=["\'][^"\']*\barticle\b[^>]*>([\s\S]*?)</article>', html_text, re.I)
-        if article:
-            body = article.group(1)
-            paras = list(re.finditer(r'</p\s*>', body, re.I))
-            headings = list(re.finditer(r'</h2\s*>', body, re.I))
-            if len(paras) >= 3:
-                positions = [(paras[1].end(), 'below-intro'), (paras[len(paras)//2].end(), 'mid-article'), (len(body), 'article-end')]
-                for offset, position in sorted(positions, reverse=True):
-                    body = body[:offset] + '\n' + ad_slot_markup(position) + '\n' + body[offset:]
-                updated = html_text[:article.start(1)] + body + html_text[article.end(1):]
-    return updated
+    body = article.group(1)
+    changed = inject_slots_into_body(body)
+    return html_text[:article.start(1)] + changed + html_text[article.end(1):]
 
 GLOBAL_FOOTER = '''<nav class="hh-global-footer-links" aria-label="Publication information"><a href="/#about">About</a><a href="/contact/">Contact</a><a href="/privacy.html">Privacy Policy</a><a href="/disclaimer/">Disclaimer</a><a href="/terms.html">Terms</a></nav>'''
 GLOBAL_FOOTER_STYLE = '''<style id="hh-global-footer-style">.hh-global-footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 20px;width:100%;margin:18px auto 0;padding:16px 8px 0;border-top:1px solid #ded8ca}.hh-global-footer-links a{color:inherit;font-size:12px;text-decoration:underline;text-underline-offset:3px}.hh-ad-slot{display:block;width:100%;min-height:280px;min-width:0;clear:both;margin:30px 0;background:transparent;contain:layout style}@media(max-width:640px){.hh-ad-slot{min-height:250px;margin:24px 0}}@media(prefers-reduced-motion:reduce){.hh-ad-slot{scroll-behavior:auto}}</style>'''
@@ -374,9 +408,15 @@ def build() -> None:
         if len(re.findall(r"<h1\b", html, re.I)) != 1:
             errors.append(f"{page.relative_to(OUT)}: expected exactly one H1")
         if page.parent.name == "blog" and re.search(r'<article\b[^>]*class=["\'][^"\']*\barticle\b', html, re.I):
+            has_english = matching_div_block(html, "en") is not None
+            has_marathi = matching_div_block(html, "mr") is not None
+            expected_editions = 2 if has_english and has_marathi else 1
             for position in ("below-intro", "mid-article", "article-end"):
-                if html.count(f'data-ad-position="{position}"') != 2:
-                    errors.append(f"{page.relative_to(OUT)}: expected one {position} slot per language edition")
+                actual = html.count(f'data-ad-position="{position}"')
+                if actual != expected_editions:
+                    errors.append(
+                        f"{page.relative_to(OUT)}: expected {expected_editions} {position} slot(s), found {actual}"
+                    )
         if 'class="hh-global-footer-links"' not in html:
             errors.append(f"{page.relative_to(OUT)}: global footer links missing")
         for href in re.findall(r'\bhref=["\']([^"\']+)["\']', html, re.I):
