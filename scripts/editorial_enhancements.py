@@ -360,19 +360,26 @@ def check_external(url: str) -> tuple[str, str]:
     host = urllib.parse.urlsplit(url).netloc.lower()
     if "wikimedia.org" in host or "creativecommons.org" in host:
         rate_limit_host(host, 0.5)
+    headers = {"User-Agent": "HelioHeritageFoodsEditorial/1.0 (+https://helioheritagefoods.in/; mailto:info@helioheritagefoods.com)"}
     try:
-        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "HelioHeritageFoodsEditorial/1.0 (+https://helioheritagefoods.in/; mailto:info@helioheritagefoods.com)"})
+        req = urllib.request.Request(url, method="HEAD", headers=headers)
         with urllib.request.urlopen(req, timeout=6) as response:
             return url, str(response.status)
     except urllib.error.HTTPError as head_error:
-        if head_error.code not in (405, 501):
+        if head_error.code in (401, 403, 429):
+            return url, f"unverified (HTTP {head_error.code}; access restricted or rate-limited)"
+        if head_error.code not in (404, 405, 501):
             return url, str(head_error.code)
     except Exception as head_error:
         return url, f"unverified ({type(head_error).__name__}: {head_error})"
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "HelioHeritageFoodsEditorial/1.0 (+https://helioheritagefoods.in/; mailto:info@helioheritagefoods.com)", "Range": "bytes=0-0"})
+        req = urllib.request.Request(url, headers={**headers, "Range": "bytes=0-0"})
         with urllib.request.urlopen(req, timeout=6) as response:
             return url, str(response.status)
+    except urllib.error.HTTPError as get_error:
+        if get_error.code in (401, 403, 429):
+            return url, f"unverified (HTTP {get_error.code}; access restricted or rate-limited)"
+        return url, str(get_error.code)
     except Exception as get_error:
         return url, f"unverified ({type(get_error).__name__}: {get_error})"
 
