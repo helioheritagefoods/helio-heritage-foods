@@ -200,30 +200,8 @@ def licence_label(href: str) -> str | None:
     return None
 
 def normalize_caption_licences(content: str, page: Path, issues: list[str]) -> str:
-    """Align caption wording with a single explicit licence URL; the URL itself still needs source verification."""
-    def fix_figure(match: re.Match) -> str:
-        figure = match.group(0)
-        cap = re.search(r"(<figcaption\b[^>]*>)([\s\S]*?)(</figcaption>)", figure, re.I)
-        if not cap:
-            return figure
-        body = cap.group(2)
-        links = re.findall(r"<a\b[^>]*href=[\"']([^\"']+)[\"'][^>]*>([\s\S]*?)</a>", body, re.I)
-        licences = [(href, licence_label(href)) for href, _ in links if licence_label(href)]
-        if len(licences) != 1:
-            return figure
-        href, expected = licences[0]
-        if not expected:
-            return figure
-        names = re.findall(r"CC BY-SA [0-9.]+|CC BY [0-9.]+|CC0 [0-9.]+|Public domain|Pexels License|Unsplash License", clean_text(body), re.I)
-        if any(name.lower() != expected.lower() for name in names):
-            issues.append(f"{page.relative_to(OUT)}: caption licence wording aligned to its explicit licence URL ({expected}); verify that URL against the source file.")
-            for name in set(names):
-                if name.lower() != expected.lower():
-                    body = re.sub(re.escape(name), expected, body, flags=re.I)
-        link_pattern = re.compile(r"(<a\b[^>]*href=[\"']" + re.escape(href) + r"[\"'][^>]*>)([\s\S]*?)(</a>)", re.I)
-        body = link_pattern.sub(lambda m: m.group(1) + html.escape(expected) + m.group(3), body, count=1)
-        return figure.replace(cap.group(0), cap.group(1) + body + cap.group(3), 1)
-    return re.sub(r"<figure\b[\s\S]*?</figure>", fix_figure, content, flags=re.I)
+    """Never rewrite licence claims automatically; leave mismatches visible for human verification."""
+    return content
 
 def caption_issues(page: Path, content: str, issues: list[str]) -> None:
     figures = re.findall(r"<figure\b[\s\S]*?</figure>", content, re.I)
@@ -332,7 +310,8 @@ def enhance_homepage(index: str, story_meta: dict[str, dict]) -> str:
     count = len(re.findall(r'<article\b[^>]*\bdata-category=', index, re.I))
     index = re.sub(r'(<p class="section-note" id="storyCount">)[\s\S]*?(</p>)', rf'\g<1>{count} STORIES\2', index, count=1, flags=re.I)
     index = re.sub(r"const cat=active==='all'\|\|card\.dataset\.category===active;", lambda _: "const cat=active==='all'||(card.dataset.categories||card.dataset.category||'').split(/\\s+/).includes(active);", index)
-    index = re.sub(r"count\.textContent=lang==='mr'\?visible\+' लेख':visible\+' '\+\(visible===1\?'STORY':'STORIES'\);", "count.textContent=lang==='mr'?cards.length+' लेख':cards.length+' STORIES';", index)
+    # apply() already counts only cards visible after topic/search filtering.
+    # Keep that live count; never replace it with the total card count.
     index = re.sub(r"function sortCards\(\)\{const sorted=\[\.\.\.cards\];if\(sort\.value==='az'\)\{", "function sortCards(){const sorted=[...cards];if(sort.value==='latest'){sorted.sort((a,b)=>(b.dataset.published||'').localeCompare(a.dataset.published||''))}else if(sort.value==='az'){", index)
     return index
 
@@ -575,6 +554,8 @@ def enhance_site() -> None:
                 except Exception:
                     return match.group(0)
             text = re.sub(r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>([\s\S]*?)</script>', update_article_image, text, flags=re.I)
+        # Persist the optimized image tags and matching social/schema image URL.
+        page.write_text(text, encoding="utf-8")
 
     # Check local links on every HTML page and collect external links for a bounded HEAD/GET pass.
     external_urls: set[str] = set()
