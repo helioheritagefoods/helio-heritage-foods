@@ -273,7 +273,7 @@ def enhance_homepage(index: str, story_meta: dict[str, dict]) -> str:
     index = re.sub(r'(<div class="topic-filters" id="storyFilters"[^>]*>)[\s\S]*?(</div>)', r'\1' + filters + r'\2', index, count=1, flags=re.I)
     count = len(re.findall(r'<article\b[^>]*\bdata-category=', index, re.I))
     index = re.sub(r'(<p class="section-note" id="storyCount">)[\s\S]*?(</p>)', rf'\g<1>{count} STORIES\2', index, count=1, flags=re.I)
-    index = re.sub(r"const cat=active==='all'\|\|card\.dataset\.category===active;", "const cat=active==='all'||(card.dataset.categories||card.dataset.category||'').split(/\\s+/).includes(active);", index)
+    index = re.sub(r"const cat=active==='all'\|\|card\.dataset\.category===active;", lambda _: "const cat=active==='all'||(card.dataset.categories||card.dataset.category||'').split(/\\s+/).includes(active);", index)
     index = re.sub(r"count\.textContent=lang==='mr'\?visible\+' लेख':visible\+' '\+\(visible===1\?'STORY':'STORIES'\);", "count.textContent=lang==='mr'?cards.length+' लेख':cards.length+' STORIES';", index)
     index = re.sub(r"function sortCards\(\)\{const sorted=\[\.\.\.cards\];if\(sort\.value==='az'\)\{", "function sortCards(){const sorted=[...cards];if(sort.value==='latest'){sorted.sort((a,b)=>(b.dataset.published||'').localeCompare(a.dataset.published||''))}else if(sort.value==='az'){", index)
     return index
