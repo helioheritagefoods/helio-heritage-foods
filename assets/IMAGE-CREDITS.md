@@ -211,3 +211,10 @@ The following Marathi editions now display the same rights-recorded hero photogr
 - **Source:** https://www.pexels.com/photo/delicious-indian-dal-and-rice-with-herbs-28674708/
 - **Licence:** Pexels License — https://www.pexels.com/license/
 - **Use:** English and Marathi versions of `healthy-kolhapur-plate`; representative everyday dal-and-rice meal, not a claim that this exact meal is uniquely Kolhapuri.
+
+
+### Misal in Kolhapur — replacement image
+- **Photo:** Aditya Mara, *Food on Plate* (Pexels photo 17223836), photographed in Pune.
+- **Source:** https://www.pexels.com/photo/food-on-plate-17223836/
+- **Licence:** Pexels License — https://www.pexels.com/license/
+- **Use:** English and Marathi versions of `kolhapur-misal-pav-history-variations`; caption identifies it as a representative misal-pav image, not a Kolhapur-specific serving.
